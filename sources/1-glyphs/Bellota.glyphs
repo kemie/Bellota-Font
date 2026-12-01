@@ -1,9 +1,6 @@
 {
 .appVersion = "3536";
 .formatVersion = 3;
-DisplayStrings = (
-"C/C.swsh"
-);
 axes = (
 {
 name = Weight;
@@ -137255,7 +137252,7 @@ ref = _smallc;
 },
 {
 alignment = 1;
-pos = (617,0);
+pos = (210,-20);
 ref = bar;
 scale = (1,1.025);
 }
@@ -137267,7 +137264,7 @@ weight = 40;
 width = 94;
 };
 };
-width = 881;
+width = 617;
 },
 {
 layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
@@ -161682,6 +161679,10 @@ name = bottom;
 pos = (269,0);
 },
 {
+name = center;
+pos = (199,337);
+},
+{
 name = top;
 pos = (268,640);
 }
@@ -164077,6 +164078,10 @@ name = bottom;
 pos = (358,-11);
 },
 {
+name = center;
+pos = (316,333);
+},
+{
 name = top;
 pos = (346,637);
 }
@@ -164128,6 +164133,10 @@ anchors = (
 {
 name = bottom;
 pos = (357,-11);
+},
+{
+name = center;
+pos = (336,333);
 },
 {
 name = top;
@@ -164182,6 +164191,10 @@ anchors = (
 {
 name = bottom;
 pos = (357,-7);
+},
+{
+name = center;
+pos = (269,333);
 },
 {
 name = top;
