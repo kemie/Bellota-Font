@@ -2,7 +2,9 @@
 .appVersion = "3536";
 .formatVersion = 3;
 DisplayStrings = (
-"/_smallc ₵"
+"/_smallc ₵",
+"/_smallF ̵/_smallF ̵₣",
+k
 );
 axes = (
 {
@@ -65876,15 +65878,20 @@ nodes = (
 {
 closed = 1;
 nodes = (
-(203,242,o),
-(159,242,o),
-(116,247,c,{
+(199,242,o),
+(152,242,o),
+(105,248,c,{
 "Letterink-NibData" = {
 AngleInDegrees = 358.02507;
 };
 }),
-(114,270,o),
-(120,306,o),
+(114,237,l,{
+"Letterink-NibData" = {
+AngleInDegrees = 358.02507;
+};
+}),
+(114,284,o),
+(119,303,o),
 (128,333,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 16.03234;
@@ -66133,8 +66140,20 @@ nodes = (
 {
 closed = 1;
 nodes = (
-(225,305,o),
-(228,342,o),
+(281,282,o),
+(231,286,o),
+(207,286,c,{
+"Letterink-NibData" = {
+AngleInDegrees = 3.01279;
+};
+}),
+(222,255,l,{
+"Letterink-NibData" = {
+AngleInDegrees = 3.01279;
+};
+}),
+(222,278,o),
+(216,327,o),
 (250,370,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 15.9454;
@@ -66159,13 +66178,6 @@ AngleInDegrees = 180;
 (321,295,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
-};
-}),
-(294,286,o),
-(247,283,o),
-(225,287,c,{
-"Letterink-NibData" = {
-AngleInDegrees = 3.01279;
 };
 })
 );
@@ -66639,15 +66651,20 @@ nodes = (
 {
 closed = 1;
 nodes = (
-(218,258,o),
-(179,257,o),
-(145,262,c,{
+(211,258,o),
+(164,257,o),
+(126,266,c,{
 "Letterink-NibData" = {
 AngleInDegrees = 358.02507;
 };
 }),
-(145,282,o),
-(149,304,o),
+(146,244,l,{
+"Letterink-NibData" = {
+AngleInDegrees = 358.02507;
+};
+}),
+(143,268,o),
+(147,296,o),
 (156,328,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 16.03234;
@@ -137084,37 +137101,37 @@ layers = (
 anchors = (
 {
 name = bottom;
-pos = (8,0);
+pos = (10,0);
 },
 {
 name = top;
-pos = (8,579);
+pos = (10,579);
 }
 );
 layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
 shapes = (
 {
-pos = (199,-88);
+pos = (201,-88);
 ref = bar;
 scale = (1,0.1532);
 },
 {
-pos = (59,-88);
+pos = (61,-88);
 ref = bar;
 scale = (1,0.1532);
 },
 {
-pos = (199,620);
+pos = (201,620);
 ref = bar;
 scale = (1,0.1672);
 },
 {
-pos = (59,620);
+pos = (61,620);
 ref = bar;
 scale = (1,0.1672);
 },
 {
-pos = (3,0);
+pos = (5,0);
 ref = _smallB;
 }
 );
@@ -137124,7 +137141,7 @@ height = 92;
 width = 96;
 };
 };
-width = 534;
+width = 536;
 },
 {
 anchors = (
@@ -137170,43 +137187,43 @@ height = 92;
 width = 96;
 };
 };
-width = 543;
+width = 536;
 },
 {
 anchors = (
 {
 name = bottom;
-pos = (164,0);
+pos = (165,0);
 },
 {
 name = top;
-pos = (164,579);
+pos = (165,579);
 }
 );
 layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
 shapes = (
 {
-pos = (195,-80);
+pos = (196,-80);
 ref = bar;
 scale = (1,0.1739);
 },
 {
-pos = (54,-83);
+pos = (55,-83);
 ref = bar;
 scale = (1,0.1739);
 },
 {
-pos = (195,605);
+pos = (196,605);
 ref = bar;
 scale = (1,0.1771);
 },
 {
-pos = (54,605);
+pos = (55,605);
 ref = bar;
 scale = (1,0.1771);
 },
 {
-pos = (4,0);
+pos = (5,0);
 ref = _smallB;
 }
 );
@@ -137216,7 +137233,7 @@ height = 92;
 width = 96;
 };
 };
-width = 541;
+width = 540;
 }
 );
 metricLeft = "=|H";
@@ -138440,21 +138457,22 @@ layers = (
 anchors = (
 {
 name = bottom;
-pos = (-78,0);
+pos = (141,1);
 },
 {
 name = top;
-pos = (-78,591);
+pos = (298,636);
 }
 );
 layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
 shapes = (
 {
-pos = (-58,-96);
+alignment = -1;
+pos = (-58,-93);
 ref = strokeshortcomb;
 },
 {
-pos = (51,0);
+pos = (35,0);
 ref = _smallF;
 }
 );
@@ -138464,28 +138482,30 @@ height = 93;
 width = 94;
 };
 };
-width = 535;
+width = 518;
 },
 {
 anchors = (
 {
 name = bottom;
-pos = (221,0);
+pos = (166,0);
 },
 {
 name = top;
-pos = (221,591);
+pos = (318,634);
 }
 );
 layerId = m004;
 shapes = (
 {
-pos = (-52,-102);
+alignment = -1;
+pos = (-55,-94);
 ref = strokeshortcomb;
 scale = (1,0.85);
 },
 {
-pos = (48,0);
+alignment = -1;
+pos = (36,0);
 ref = _smallF;
 }
 );
@@ -138495,17 +138515,17 @@ height = 93;
 width = 94;
 };
 };
-width = 569;
+width = 557;
 },
 {
 anchors = (
 {
 name = bottom;
-pos = (185,0);
+pos = (153,0);
 },
 {
 name = top;
-pos = (185,591);
+pos = (325,641);
 }
 );
 layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
@@ -138515,7 +138535,7 @@ pos = (-56,-96);
 ref = strokeshortcomb;
 },
 {
-pos = (76,0);
+pos = (44,0);
 ref = _smallF;
 }
 );
@@ -138525,7 +138545,7 @@ height = 93;
 width = 94;
 };
 };
-width = 570;
+width = 537;
 }
 );
 metricRight = F;
@@ -161290,6 +161310,10 @@ name = bottom;
 pos = (263,0);
 },
 {
+name = center;
+pos = (106,159);
+},
+{
 name = top;
 pos = (265,636);
 }
@@ -161349,6 +161373,10 @@ anchors = (
 {
 name = bottom;
 pos = (277,-10);
+},
+{
+name = center;
+pos = (176,135);
 },
 {
 name = top;
@@ -161411,6 +161439,10 @@ anchors = (
 {
 name = bottom;
 pos = (269,0);
+},
+{
+name = center;
+pos = (116,159);
 },
 {
 name = top;
