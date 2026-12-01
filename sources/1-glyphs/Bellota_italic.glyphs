@@ -2,7 +2,8 @@
 .appVersion = "3536";
 .formatVersion = 3;
 DisplayStrings = (
-"/_smallc"
+"/_smallc",
+k
 );
 axes = (
 {
@@ -62887,15 +62888,20 @@ nodes = (
 {
 closed = 1;
 nodes = (
-(200,242,o),
-(156,242,o),
-(113,247,c,{
+(196,242,o),
+(149,242,o),
+(102,248,c,{
 "Letterink-NibData" = {
 AngleInDegrees = 358.02507;
 };
 }),
-(114,270,o),
-(125,306,o),
+(113,239,l,{
+"Letterink-NibData" = {
+AngleInDegrees = 358.02507;
+};
+}),
+(111,261,o),
+(124,303,o),
 (136,333,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 16.03234;
@@ -63148,14 +63154,26 @@ nodes = (
 {
 closed = 1;
 nodes = (
-(232,304,o),
-(239,339,o),
-(264,367,cs,{
+(285,282,o),
+(232,287,o),
+(212,290,c,{
+"Letterink-NibData" = {
+AngleInDegrees = 3.01279;
+};
+}),
+(226,279,l,{
+"Letterink-NibData" = {
+AngleInDegrees = 3.01279;
+};
+}),
+(227,290,o),
+(226,327,o),
+(257,362,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 15.9454;
 };
 }),
-(282,385,o),
+(281,389,o),
 (305,395,o),
 (334,395,cs,{
 "Letterink-NibData" = {
@@ -63174,13 +63192,6 @@ AngleInDegrees = 180;
 (327,295,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
-};
-}),
-(299,286,o),
-(251,283,o),
-(230,287,c,{
-"Letterink-NibData" = {
-AngleInDegrees = 3.01279;
 };
 })
 );
@@ -63653,15 +63664,20 @@ nodes = (
 {
 closed = 1;
 nodes = (
-(218,258,o),
-(180,257,o),
-(146,262,c,{
+(211,258,o),
+(165,257,o),
+(127,266,c,{
 "Letterink-NibData" = {
 AngleInDegrees = 358.02507;
 };
 }),
-(148,282,o),
-(155,304,o),
+(146,244,l,{
+"Letterink-NibData" = {
+AngleInDegrees = 358.02507;
+};
+}),
+(148,273,o),
+(152,297,o),
 (165,328,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 16.03234;
