@@ -1,6 +1,9 @@
 {
 .appVersion = "3536";
 .formatVersion = 3;
+DisplayStrings = (
+"/_smallc"
+);
 axes = (
 {
 name = Weight;
@@ -131500,7 +131503,7 @@ pos = (341,0);
 ref = _smallerM;
 }
 );
-width = 884;
+width = 832;
 },
 {
 layerId = m004;
@@ -131529,7 +131532,7 @@ pos = (355,0);
 ref = _smallerM;
 }
 );
-width = 915;
+width = 862;
 }
 );
 unicode = 8482;
@@ -133082,7 +133085,7 @@ ref = _smallc;
 },
 {
 alignment = 1;
-pos = (224,-32);
+pos = (206,-30);
 ref = bar;
 scale = (1,1.025);
 }
@@ -133094,7 +133097,7 @@ weight = -20;
 width = 94;
 };
 };
-width = 623;
+width = 628;
 },
 {
 anchors = (
@@ -133114,7 +133117,7 @@ ref = _smallc;
 },
 {
 alignment = 1;
-pos = (624,0);
+pos = (203,-35);
 ref = bar;
 scale = (1,1.025);
 }
@@ -133126,7 +133129,7 @@ weight = 40;
 width = 94;
 };
 };
-width = 882;
+width = 624;
 },
 {
 anchors = (
@@ -133146,7 +133149,7 @@ ref = _smallc;
 },
 {
 alignment = 1;
-pos = (632,0);
+pos = (205,-30);
 ref = bar;
 scale = (1,1.025);
 }
@@ -133158,7 +133161,7 @@ weight = -20;
 width = 94;
 };
 };
-width = 878;
+width = 632;
 }
 );
 unicode = 8373;
@@ -133815,12 +133818,12 @@ shapes = (
 ref = _smallS;
 },
 {
-pos = (159,-13);
+pos = (147,-15);
 ref = bar;
 scale = (1,1.025);
 }
 );
-width = 473;
+width = 481;
 },
 {
 layerId = m004;
@@ -134812,7 +134815,7 @@ shapes = (
 ref = _smallN;
 },
 {
-pos = (-113,3);
+pos = (-119,3);
 ref = doublelines;
 scale = (1.3323,1);
 }
@@ -134843,11 +134846,11 @@ shapes = (
 ref = _smallP;
 },
 {
-pos = (482,0);
+pos = (497,0);
 ref = t;
 },
 {
-pos = (813,0);
+pos = (828,0);
 ref = s;
 }
 );
@@ -134857,7 +134860,7 @@ height = 93;
 width = 96;
 };
 };
-width = 1222;
+width = 1237;
 },
 {
 layerId = m004;
@@ -134889,11 +134892,11 @@ shapes = (
 ref = _smallP;
 },
 {
-pos = (515,0);
+pos = (509,0);
 ref = t;
 },
 {
-pos = (880,0);
+pos = (874,0);
 ref = s;
 }
 );
@@ -134903,7 +134906,7 @@ height = 93;
 width = 96;
 };
 };
-width = 1307;
+width = 1301;
 }
 );
 unicode = 8359;
@@ -135311,7 +135314,7 @@ shapes = (
 ref = _smallR;
 },
 {
-pos = (530,0);
+pos = (517,0);
 ref = s;
 }
 );
@@ -135321,7 +135324,7 @@ height = 93;
 width = 95;
 };
 };
-width = 939;
+width = 926;
 },
 {
 layerId = m004;
@@ -135349,7 +135352,7 @@ shapes = (
 ref = _smallR;
 },
 {
-pos = (536,0);
+pos = (530,0);
 ref = s;
 }
 );
@@ -135359,7 +135362,7 @@ height = 93;
 width = 95;
 };
 };
-width = 963;
+width = 957;
 }
 );
 unicode = 8360;
@@ -161893,6 +161896,10 @@ name = bottom;
 pos = (316,-2);
 },
 {
+name = center;
+pos = (328,318);
+},
+{
 name = top;
 pos = (400,645);
 }
@@ -161944,6 +161951,10 @@ anchors = (
 {
 name = bottom;
 pos = (327,-11);
+},
+{
+name = center;
+pos = (338,318);
 },
 {
 name = top;
@@ -161998,6 +162009,10 @@ anchors = (
 {
 name = bottom;
 pos = (325,-5);
+},
+{
+name = center;
+pos = (338,318);
 },
 {
 name = top;

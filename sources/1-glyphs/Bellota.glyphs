@@ -1,6 +1,9 @@
 {
 .appVersion = "3536";
 .formatVersion = 3;
+DisplayStrings = (
+"/_smallc ₵"
+);
 axes = (
 {
 name = Weight;
@@ -137230,7 +137233,7 @@ ref = _smallc;
 },
 {
 alignment = 1;
-pos = (626,0);
+pos = (202,-15);
 ref = bar;
 scale = (1,1.025);
 }
@@ -137242,7 +137245,7 @@ weight = -20;
 width = 94;
 };
 };
-width = 848;
+width = 626;
 },
 {
 layerId = m004;
@@ -137274,7 +137277,7 @@ ref = _smallc;
 },
 {
 alignment = 1;
-pos = (629,0);
+pos = (203,-27);
 ref = bar;
 scale = (1,1.025);
 }
@@ -137286,7 +137289,7 @@ weight = -20;
 width = 94;
 };
 };
-width = 875;
+width = 629;
 }
 );
 unicode = 8373;
@@ -164194,7 +164197,7 @@ pos = (357,-7);
 },
 {
 name = center;
-pos = (269,333);
+pos = (325,321);
 },
 {
 name = top;
