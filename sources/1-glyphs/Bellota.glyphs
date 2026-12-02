@@ -2,7 +2,8 @@
 .appVersion = "3536";
 .formatVersion = 3;
 DisplayStrings = (
-"Ểể₣/A.swsh"
+h,
+"d/d.ss01 h/h.ss01 k/k.ss01"
 );
 axes = (
 {
@@ -55126,7 +55127,7 @@ pos = (419,616);
 },
 {
 name = top;
-pos = (454,728);
+pos = (453,728);
 },
 {
 name = topright;
@@ -55151,12 +55152,12 @@ nodes = (
 AngleInDegrees = "180";
 };
 }),
-(489,729,l,{
+(489,727,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(417,729,l,{
+(417,727,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 277.90716;
 };
@@ -55561,7 +55562,7 @@ shapes = (
 ref = d.ss01;
 },
 {
-pos = (336,44);
+pos = (335,44);
 ref = dotaccentcomb.case;
 }
 );
@@ -61375,7 +61376,7 @@ pos = (106,607);
 },
 {
 name = top;
-pos = (93,730);
+pos = (93,727);
 }
 );
 layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
@@ -61424,7 +61425,7 @@ pos = (161,611);
 },
 {
 name = top;
-pos = (133,731);
+pos = (133,727);
 }
 );
 layerId = m004;
@@ -61473,7 +61474,7 @@ pos = (131,603);
 },
 {
 name = top;
-pos = (106,730);
+pos = (106,727);
 }
 );
 layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
@@ -61482,12 +61483,12 @@ shapes = (
 closed = 1;
 nodes = (
 (142,0,l),
-(142,730,l,{
+(142,727,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(70,730,l,{
+(70,727,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -61548,12 +61549,12 @@ shapes = (
 closed = 1;
 nodes = (
 (113,0,l),
-(113,728,l,{
+(113,727,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(75,728,l,{
+(75,727,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -61909,7 +61910,7 @@ shapes = (
 ref = h;
 },
 {
-pos = (-65,46);
+pos = (-65,43);
 ref = caroncomb.case;
 }
 );
@@ -62004,7 +62005,7 @@ shapes = (
 ref = h;
 },
 {
-pos = (-64,46);
+pos = (-64,43);
 ref = circumflexcomb.case;
 }
 );
@@ -62099,7 +62100,7 @@ shapes = (
 ref = h;
 },
 {
-pos = (-109,62);
+pos = (-109,59);
 ref = dieresiscomb.case;
 }
 );
@@ -62144,7 +62145,7 @@ shapes = (
 ref = h;
 },
 {
-pos = (-12,46);
+pos = (-12,43);
 ref = dotaccentcomb.case;
 }
 );
@@ -66604,12 +66605,12 @@ AngleInDegrees = "270";
 (148,470,o),
 (130,381,c),
 (144,382,l),
-(144,728,l,{
+(144,727,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(72,728,l,{
+(72,727,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
