@@ -1,18 +1,6 @@
 {
 .appVersion = "3536";
 .formatVersion = 3;
-DisplayStrings = (
-d,
-b,
-"/d.ss01",
-"h/h.ss01 k/k.ss01 l/l.ss01/l.swsh þђ",
-h,
-"/h.ss01",
-"dđ",
-"/d.ss01/dcroat.ss01 ₫",
-"/engtail NŊ",
-"/N.ss01/Eng.ss01"
-);
 axes = (
 {
 name = Weight;
@@ -21693,7 +21681,7 @@ pos = (513,0);
 ref = j;
 }
 );
-width = 693;
+width = 698;
 },
 {
 layerId = m004;
@@ -21719,7 +21707,7 @@ pos = (521,0);
 ref = j;
 }
 );
-width = 729;
+width = 734;
 }
 );
 unicode = 456;
@@ -72851,36 +72839,36 @@ shapes = (
 closed = 1;
 nodes = (
 (54,-212,l),
-(145,527,ls),
-(156,616,o),
-(204,668,o),
-(276,668,cs,{
+(147,547,ls),
+(158,636,o),
+(206,688,o),
+(278,688,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(309,668,o),
-(334,659,o),
-(350,637,c,{
+(311,688,o),
+(336,679,o),
+(352,657,c,{
 "Letterink-NibData" = {
 AngleInDegrees = 45;
 };
 }),
-(381,663,l,{
+(383,683,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 318.12213;
 };
 }),
-(359,690,o),
-(325,703,o),
-(275,703,cs,{
+(361,710,o),
+(327,723,o),
+(277,723,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(184,703,o),
-(120,635,o),
-(107,526,cs,{
+(186,723,o),
+(122,655,o),
+(109,546,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -72912,36 +72900,36 @@ shapes = (
 closed = 1;
 nodes = (
 (157,-200,l),
-(241,479,ls),
-(247,531,o),
-(269,559,o),
-(304,559,cs,{
+(243,499,ls),
+(249,551,o),
+(271,579,o),
+(306,579,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(334,559,o),
-(350,547,o),
-(352,513,c,{
+(336,579,o),
+(352,567,o),
+(354,533,c,{
 "Letterink-NibData" = {
 AngleInDegrees = "45.51616";
 };
 }),
-(483,605,l,{
+(485,625,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "326.92932";
 };
 }),
-(462,668,o),
-(387,715,o),
-(294,715,cs,{
+(464,688,o),
+(389,735,o),
+(296,735,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(177,715,o),
-(94,632,o),
-(77,494,cs,{
+(179,735,o),
+(96,652,o),
+(79,514,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
@@ -72973,36 +72961,36 @@ shapes = (
 closed = 1;
 nodes = (
 (85,-203,l),
-(172,500,ls),
-(183,587,o),
-(222,636,o),
-(283,636,cs,{
+(174,520,ls),
+(185,607,o),
+(224,656,o),
+(285,656,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(318,636,o),
-(339,626,o),
-(351,601,c,{
+(320,656,o),
+(341,646,o),
+(353,621,c,{
 "Letterink-NibData" = {
 AngleInDegrees = 45;
 };
 }),
-(405,646,l,{
+(407,666,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 318.12213;
 };
 }),
-(384,683,o),
-(343,704,o),
-(283,704,cs,{
+(386,703,o),
+(345,724,o),
+(285,724,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(183,704,o),
-(116,632,o),
-(101,507,cs,{
+(185,724,o),
+(118,652,o),
+(103,527,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -73015,7 +73003,7 @@ AngleInDegrees = 90;
 );
 }
 );
-width = 214;
+width = 213;
 }
 );
 metricLeft = l;
@@ -83636,7 +83624,7 @@ pos = (4,0);
 ref = _textfstem;
 }
 );
-width = 979;
+width = 977;
 },
 {
 anchors = (
@@ -84974,7 +84962,7 @@ pos = (-4,0);
 ref = _textfstem;
 }
 );
-width = 641;
+width = 639;
 },
 {
 anchors = (
@@ -166267,7 +166255,7 @@ name = "Axis Location";
 value = (
 {
 Axis = Weight;
-Location = 200;
+Location = 100;
 }
 );
 },
