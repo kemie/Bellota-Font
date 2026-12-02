@@ -446,6 +446,7 @@ sub Ngrave by Ngrave.ss01;
 sub Nj by Nj.ss01;
 sub Nmacronbelow by Nmacronbelow.ss01;
 sub Ntilde by Ntilde.ss01;
+sub Eng by Eng.ss01;
 sub P by P.ss01;
 sub Pdotaccent by Pdotaccent.ss01;
 sub Thorn by Thorn.ss01;
@@ -478,6 +479,7 @@ sub Tdotbelow by Tdotbelow.ss01;
 sub Tmacronbelow by Tmacronbelow.ss01;
 sub U by U.ss01;
 sub Uacute by Uacute.ss01;
+sub Ubar by Ubar.ss01;
 sub Ubreve by Ubreve.ss01;
 sub Ucaron by Ucaron.ss01;
 sub Ucircumflex by Ucircumflex.ss01;
@@ -527,8 +529,6 @@ sub Zacute by Zacute.ss01;
 sub Zcaron by Zcaron.ss01;
 sub Zdotaccent by Zdotaccent.ss01;
 sub Zdotbelow by Zdotbelow.ss01;
-sub Eng by Eng.ss01;
-sub Ubar by Ubar.ss01;
 sub R_A.dlig by R_A.dlig.ss01;
 sub T_h.dlig by T_h.dlig.ss01;
 sub a by a.ss01;
@@ -658,6 +658,7 @@ sub ncaron by ncaron.ss01;
 sub ncommaaccent by ncommaaccent.ss01;
 sub ndotaccent by ndotaccent.ss01;
 sub ngrave by ngrave.ss01;
+sub nhookleft by nhookleft.ss01;
 sub nj by nj.ss01;
 sub nmacronbelow by nmacronbelow.ss01;
 sub ntilde by ntilde.ss01;
@@ -673,6 +674,7 @@ sub tdotbelow by tdotbelow.ss01;
 sub tmacronbelow by tmacronbelow.ss01;
 sub u by u.ss01;
 sub uacute by uacute.ss01;
+sub ubar by ubar.ss01;
 sub ubreve by ubreve.ss01;
 sub ucaron by ucaron.ss01;
 sub ucircumflex by ucircumflex.ss01;
@@ -714,8 +716,6 @@ sub zacute by zacute.ss01;
 sub zcaron by zcaron.ss01;
 sub zdotaccent by zdotaccent.ss01;
 sub zdotbelow by zdotbelow.ss01;
-sub nhookleft by nhookleft.ss01;
-sub ubar by ubar.ss01;
 sub f_f.dlig by f_f.dlig.ss01;
 sub f_f_i.dlig by f_f_i.dlig.ss01;
 sub f_f_l.dlig by f_f_l.dlig.ss01;
@@ -167167,7 +167167,9 @@ schwa,
 "umacron-cy.ss01",
 "io-cy.ss01",
 "Lje-cy.ss01",
-"dje-cy"
+"dje-cy",
+"Shha-cy",
+"shha-cy"
 );
 },
 {

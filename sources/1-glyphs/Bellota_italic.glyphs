@@ -46390,7 +46390,7 @@ pos = (434,42);
 ref = engtail;
 }
 );
-width = 692;
+width = 693;
 },
 {
 layerId = m004;
@@ -46417,7 +46417,7 @@ pos = (414,20);
 ref = engtail;
 }
 );
-width = 701;
+width = 702;
 }
 );
 metricLeft = N.ss01;
@@ -61496,21 +61496,21 @@ layerId = m004;
 shapes = (
 {
 alignment = -1;
-pos = (-5,0);
+pos = (-4,0);
 ref = i.ss01;
 },
 {
 alignment = -1;
-pos = (282,0);
+pos = (283,0);
 ref = jdotless;
 },
 {
 alignment = -1;
-pos = (287,0);
+pos = (288,0);
 ref = dotaccentcomb;
 }
 );
-width = 560;
+width = 561;
 },
 {
 layerId = "E3F1072B-0B24-4A31-98F2-2D5ADE0E752A";
@@ -108919,7 +108919,7 @@ width = 500;
 anchors = (
 {
 name = bottomright;
-pos = (542,0);
+pos = (541,0);
 }
 );
 layerId = m004;
@@ -108927,34 +108927,34 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(177,0,l),
-(223,362,l,{
+(176,0,l),
+(222,362,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(363,362,l,{
+(362,362,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(318,0,l,{
+(317,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(484,0,l),
-(547,510,l,{
+(483,0,l),
+(546,510,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(74,510,l,{
+(73,510,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(11,0,l,{
+(10,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -108962,7 +108962,7 @@ AngleInDegrees = 90;
 );
 }
 );
-width = 562;
+width = 560;
 },
 {
 anchors = (
@@ -165489,7 +165489,10 @@ schwa,
 "tse-cy.ss01",
 "dje-cy",
 "endescender-cy",
-"Lje-cy.ss01"
+"Lje-cy.ss01",
+"Shha-cy",
+"shha-cy",
+"Hardsign-cy"
 );
 },
 {
