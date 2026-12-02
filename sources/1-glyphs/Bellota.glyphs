@@ -3,7 +3,7 @@
 .formatVersion = 3;
 DisplayStrings = (
 h,
-"ſ"
+m
 );
 axes = (
 {
@@ -68849,11 +68849,6 @@ pos = (426,500);
 hints = (
 {
 name = _corner.right_swash;
-origin = (1,15);
-type = Corner;
-},
-{
-name = _corner.right_swash;
 origin = (2,15);
 type = Corner;
 }
@@ -68968,11 +68963,6 @@ pos = (491,500);
 }
 );
 hints = (
-{
-name = _corner.right_swash;
-origin = (1,15);
-type = Corner;
-},
 {
 name = _corner.right_swash;
 origin = (2,15);
@@ -69090,11 +69080,6 @@ pos = (435,500);
 }
 );
 hints = (
-{
-name = _corner.right_swash;
-origin = (1,15);
-type = Corner;
-},
 {
 name = _corner.right_swash;
 origin = (2,15);
