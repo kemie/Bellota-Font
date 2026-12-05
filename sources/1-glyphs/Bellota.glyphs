@@ -2,8 +2,30 @@
 .appVersion = "3536";
 .formatVersion = 3;
 DisplayStrings = (
-h,
-m
+"/Ka-cy.ss01",
+"/Lje-cy.ss01",
+"/em-cy.ss01",
+"П",
+"Ф",
+"Щ",
+"Ъ",
+"Ю",
+"ю",
+"/ya-cy.ss01",
+"1",
+"74",
+"/f_f_l.dlig.ss01",
+"/fl.ss01",
+"Б",
+"/El-cy.ss01",
+"₽",
+"∆",
+"◊",
+v,
+"/y.ss01",
+"/W.swsh",
+"Ṿ/W.swsh",
+"/circumflexcomb.narrow"
 );
 axes = (
 {
@@ -2309,7 +2331,7 @@ AngleInDegrees = "270";
 AngleInDegrees = "202.53914";
 };
 }),
-(222,142,l,{
+(219,142,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -2736,7 +2758,7 @@ shapes = (
 ref = A;
 },
 {
-pos = (300,0);
+pos = (297,0);
 ref = dotbelowcomb;
 },
 {
@@ -2753,7 +2775,7 @@ shapes = (
 ref = A;
 },
 {
-pos = (296,0);
+pos = (293,0);
 ref = dotbelowcomb;
 },
 {
@@ -2770,7 +2792,7 @@ shapes = (
 ref = A;
 },
 {
-pos = (283,0);
+pos = (285,0);
 ref = dotbelowcomb;
 },
 {
@@ -3132,7 +3154,7 @@ shapes = (
 ref = A;
 },
 {
-pos = (300,0);
+pos = (297,0);
 ref = dotbelowcomb;
 },
 {
@@ -3149,7 +3171,7 @@ shapes = (
 ref = A;
 },
 {
-pos = (296,0);
+pos = (293,0);
 ref = dotbelowcomb;
 },
 {
@@ -3166,7 +3188,7 @@ shapes = (
 ref = A;
 },
 {
-pos = (283,0);
+pos = (285,0);
 ref = dotbelowcomb;
 },
 {
@@ -3583,7 +3605,7 @@ shapes = (
 ref = A;
 },
 {
-pos = (300,0);
+pos = (297,0);
 ref = dotbelowcomb;
 }
 );
@@ -3596,7 +3618,7 @@ shapes = (
 ref = A;
 },
 {
-pos = (296,0);
+pos = (293,0);
 ref = dotbelowcomb;
 }
 );
@@ -3609,7 +3631,7 @@ shapes = (
 ref = A;
 },
 {
-pos = (283,0);
+pos = (285,0);
 ref = dotbelowcomb;
 }
 );
@@ -4169,13 +4191,13 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(925,1,l),
-(925,37,l,{
+(925,0,l),
+(925,36,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(546,37,l),
+(546,36,l),
 (546,346,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
@@ -4188,18 +4210,18 @@ AngleInDegrees = 270;
 };
 }),
 (546,382,l),
-(546,649,l,{
+(546,648,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(905,649,l),
-(905,685,l,{
+(905,648,l),
+(905,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(483,685,l,{
+(483,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 208.82166;
 };
@@ -4234,7 +4256,7 @@ AngleInDegrees = 180;
 AngleInDegrees = 180;
 };
 }),
-(508,1,l,{
+(508,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -4264,7 +4286,7 @@ AngleInDegrees = 28.59795;
 AngleInDegrees = 27.32389;
 };
 }),
-(508,653,l,{
+(508,652,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 179.84962;
 };
@@ -4439,13 +4461,13 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(914,-1,l),
-(914,66,l,{
+(914,0,l),
+(914,67,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(553,66,l),
+(553,67,l),
 (553,330,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
@@ -4458,18 +4480,18 @@ AngleInDegrees = 270;
 };
 }),
 (553,397,l),
-(553,619,l,{
+(553,617,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(894,619,l),
-(894,686,l,{
+(894,617,l),
+(894,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(455,686,l,{
+(455,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 208.82166;
 };
@@ -4504,7 +4526,7 @@ AngleInDegrees = 180;
 AngleInDegrees = 180;
 };
 }),
-(481,-1,l,{
+(481,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -4534,7 +4556,7 @@ AngleInDegrees = 28.59795;
 AngleInDegrees = 27.32389;
 };
 }),
-(481,601,l,{
+(481,599,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 179.84962;
 };
@@ -4577,7 +4599,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(67,1,l,{
+(67,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 28.2127;
 };
@@ -4602,18 +4624,18 @@ AngleInDegrees = 180;
 AngleInDegrees = 180;
 };
 }),
-(411,1,l,{
+(411,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(832,1,l),
-(832,37,l,{
+(832,0,l),
+(832,36,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(449,37,l),
+(449,36,l),
 (449,346,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
@@ -4626,23 +4648,23 @@ AngleInDegrees = 270;
 };
 }),
 (449,382,l),
-(449,649,l,{
+(449,648,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(812,649,l),
-(812,685,l,{
+(812,648,l),
+(812,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(394,685,l,{
+(394,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 208.86222;
 };
 }),
-(23,1,l,{
+(23,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -4667,12 +4689,12 @@ AngleInDegrees = 28.9193;
 AngleInDegrees = 28.9193;
 };
 }),
-(389,601,l,{
+(389,600,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 32.55;
 };
 }),
-(411,650,l,{
+(411,649,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -4829,7 +4851,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(103,1,l,{
+(103,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 28.2127;
 };
@@ -4894,7 +4916,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 208.86222;
 };
 }),
-(18,1,l,{
+(18,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -5960,12 +5982,12 @@ AngleInDegrees = 270;
 AngleInDegrees = 90;
 };
 }),
-(160,2,l,{
+(160,3,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 98.65254;
 };
 }),
-(238,-8,o),
+(238,-7,o),
 (277,-10,o),
 (353,-10,cs,{
 "Letterink-NibData" = {
@@ -6176,24 +6198,24 @@ AngleInDegrees = "63.90458";
 (533,471,o),
 (533,520,cs),
 (533,617,o),
-(449,686,o),
-(316,686,cs,{
+(449,684,o),
+(316,684,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(62,686,l,{
+(62,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
-(62,536,l),
-(316,536,ls,{
+(62,534,l),
+(316,534,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(351,536,o),
+(351,534,o),
 (372,513,o),
 (372,485,cs,{
 "Letterink-NibData" = {
@@ -6239,12 +6261,12 @@ AngleInDegrees = "270";
 (266,132,o),
 (252,133,o),
 (227,137,c),
-(227,552,l,{
+(227,550,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(62,552,l),
+(62,550,l),
 (62,6,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 96.4416;
@@ -6322,12 +6344,12 @@ AngleInDegrees = 180;
 AngleInDegrees = 90;
 };
 }),
-(308,616,l,{
+(308,616,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = 93.81407;
 };
 }),
-(394,610,o),
+(394,616,o),
 (437,574,o),
 (437,511,cs,{
 "Letterink-NibData" = {
@@ -6371,8 +6393,8 @@ AngleInDegrees = 270;
 };
 }),
 (240,55,o),
-(188,57,o),
-(153,62,c),
+(187,57,o),
+(152,62,c),
 (152,645,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
@@ -6614,24 +6636,24 @@ AngleInDegrees = "63.90458";
 (704,471,o),
 (704,520,cs),
 (704,617,o),
-(620,686,o),
-(487,686,cs,{
+(620,684,o),
+(487,684,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(233,686,l,{
+(233,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
-(233,538,l),
-(487,538,ls,{
+(233,536,l),
+(487,536,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(522,538,o),
+(522,536,o),
 (543,513,o),
 (543,485,cs,{
 "Letterink-NibData" = {
@@ -6957,7 +6979,7 @@ shapes = (
 ref = B;
 },
 {
-pos = (238,-2);
+pos = (235,-2);
 ref = dotbelowcomb;
 }
 );
@@ -6970,7 +6992,7 @@ shapes = (
 ref = B;
 },
 {
-pos = (274,-2);
+pos = (271,-2);
 ref = dotbelowcomb;
 }
 );
@@ -6983,7 +7005,7 @@ shapes = (
 ref = B;
 },
 {
-pos = (244,0);
+pos = (246,0);
 ref = dotbelowcomb;
 }
 );
@@ -7004,7 +7026,7 @@ shapes = (
 ref = B.ss01;
 },
 {
-pos = (172,0);
+pos = (169,0);
 ref = dotbelowcomb;
 }
 );
@@ -7017,7 +7039,7 @@ shapes = (
 ref = B.ss01;
 },
 {
-pos = (159,0);
+pos = (156,0);
 ref = dotbelowcomb;
 }
 );
@@ -7030,7 +7052,7 @@ shapes = (
 ref = B.ss01;
 },
 {
-pos = (163,0);
+pos = (165,0);
 ref = dotbelowcomb;
 }
 );
@@ -8301,7 +8323,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(155,0,l,{
+(155,1,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 94.18492;
 };
@@ -8311,7 +8333,7 @@ AngleInDegrees = 94.18492;
 AngleInDegrees = 94.20536;
 };
 }),
-(261,-8,o),
+(261,-10,o),
 (305,-9,o),
 (384,-9,cs,{
 "Letterink-NibData" = {
@@ -8402,7 +8424,7 @@ AngleInDegrees = "270";
 AngleInDegrees = "180";
 };
 }),
-(177,5,l,{
+(177,6,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "95.10217";
 };
@@ -8503,7 +8525,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(161,1,l,{
+(161,2,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 94.18492;
 };
@@ -8513,7 +8535,7 @@ AngleInDegrees = 94.18492;
 AngleInDegrees = 94.20536;
 };
 }),
-(280,-10,o),
+(280,-12,o),
 (307,-10,o),
 (389,-10,cs,{
 "Letterink-NibData" = {
@@ -8564,7 +8586,7 @@ nodes = (
 (650,342,cs),
 (650,541,o),
 (527,684,o),
-(333,684,c,{
+(333,684,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 270.22037;
 };
@@ -8579,7 +8601,7 @@ AngleInDegrees = 180;
 AngleInDegrees = 90;
 };
 }),
-(324,649,l,{
+(324,649,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = 93.25195;
 };
@@ -8752,7 +8774,7 @@ nodes = (
 (653,342,cs),
 (653,536,o),
 (530,684,o),
-(335,684,c,{
+(335,684,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 270.22037;
 };
@@ -8767,7 +8789,7 @@ AngleInDegrees = 180;
 AngleInDegrees = 90;
 };
 }),
-(324,617,l,{
+(324,617,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = 93.25195;
 };
@@ -8851,28 +8873,28 @@ nodes = (
 (752,131,o),
 (752,342,cs),
 (752,541,o),
-(628,685,o),
-(435,685,c,{
+(628,684,o),
+(435,684,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "270.22037";
 };
 }),
-(186,685,l,{
+(186,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
-(186,649,l,{
+(186,648,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(426,649,l,{
+(426,648,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = 93.25195;
 };
 }),
-(605,649,o),
+(605,648,o),
 (713,524,o),
 (713,339,cs,{
 "Letterink-NibData" = {
@@ -8938,28 +8960,28 @@ nodes = (
 (831,151,o),
 (831,341,cs),
 (831,523,o),
-(703,673,o),
-(507,685,c,{
+(703,684,o),
+(507,684,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "270.21459";
 };
 }),
-(235,685,l,{
+(235,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
-(235,536,l,{
+(235,535,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(492,536,l,{
+(492,535,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = "92.97373";
 };
 }),
-(614,532,o),
+(614,535,o),
 (663,448,o),
 (663,346,cs,{
 "Letterink-NibData" = {
@@ -9025,28 +9047,28 @@ nodes = (
 (774,135,o),
 (774,342,cs),
 (774,536,o),
-(647,676,o),
-(457,685,c,{
+(647,684,o),
+(457,684,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "270.22037";
 };
 }),
-(201,685,l,{
+(201,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
-(201,617,l,{
+(201,616,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(446,617,l,{
+(446,616,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = 93.25195;
 };
 }),
-(607,611,o),
+(607,616,o),
 (702,506,o),
 (702,339,cs,{
 "Letterink-NibData" = {
@@ -9670,7 +9692,7 @@ shapes = (
 ref = D;
 },
 {
-pos = (245,-9);
+pos = (242,-9);
 ref = dotbelowcomb;
 }
 );
@@ -9683,7 +9705,7 @@ shapes = (
 ref = D;
 },
 {
-pos = (303,-2);
+pos = (300,-2);
 ref = dotbelowcomb;
 }
 );
@@ -9696,7 +9718,7 @@ shapes = (
 ref = D;
 },
 {
-pos = (265,-10);
+pos = (267,-10);
 ref = dotbelowcomb;
 }
 );
@@ -9717,7 +9739,7 @@ shapes = (
 ref = D.ss01;
 },
 {
-pos = (210,-9);
+pos = (207,-9);
 ref = dotbelowcomb;
 }
 );
@@ -9730,7 +9752,7 @@ shapes = (
 ref = D.ss01;
 },
 {
-pos = (157,-10);
+pos = (154,-10);
 ref = dotbelowcomb;
 }
 );
@@ -9743,7 +9765,7 @@ shapes = (
 ref = D.ss01;
 },
 {
-pos = (192,-10);
+pos = (194,-10);
 ref = dotbelowcomb;
 }
 );
@@ -10322,13 +10344,13 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(620,-1,l),
-(620,66,l,{
+(620,0,l),
+(620,67,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(233,66,l),
+(233,67,l),
 (233,328,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
@@ -10357,7 +10379,7 @@ AngleInDegrees = 269.86613;
 AngleInDegrees = 180;
 };
 }),
-(161,-1,l,{
+(161,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -10422,18 +10444,18 @@ AngleInDegrees = 270;
 };
 }),
 (122,382,l),
-(122,649,l,{
+(122,648,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(514,649,l),
-(514,685,l,{
+(514,648,l),
+(514,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(84,685,l,{
+(84,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -10541,13 +10563,13 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(544,-1,l),
-(544,66,l,{
+(544,0,l),
+(544,67,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(152,66,l),
+(152,67,l),
 (152,328,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
@@ -10576,7 +10598,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(80,-1,l,{
+(80,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -10847,18 +10869,18 @@ AngleInDegrees = 90;
 {
 closed = 1;
 nodes = (
-(672,618,l),
-(672,685,l,{
+(672,617,l),
+(672,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(201,685,l,{
+(201,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(201,618,l,{
+(201,617,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -11601,7 +11623,7 @@ shapes = (
 ref = E;
 },
 {
-pos = (263,7);
+pos = (260,7);
 ref = dotbelowcomb;
 },
 {
@@ -11618,7 +11640,7 @@ shapes = (
 ref = E;
 },
 {
-pos = (289,0);
+pos = (286,0);
 ref = dotbelowcomb;
 },
 {
@@ -11635,7 +11657,7 @@ shapes = (
 ref = E;
 },
 {
-pos = (279,2);
+pos = (281,2);
 ref = dotbelowcomb;
 },
 {
@@ -11660,7 +11682,7 @@ shapes = (
 ref = E.ss01;
 },
 {
-pos = (209,2);
+pos = (206,2);
 ref = dotbelowcomb;
 },
 {
@@ -11677,7 +11699,7 @@ shapes = (
 ref = E.ss01;
 },
 {
-pos = (190,0);
+pos = (187,0);
 ref = dotbelowcomb;
 },
 {
@@ -11694,7 +11716,7 @@ shapes = (
 ref = E.ss01;
 },
 {
-pos = (200,0);
+pos = (202,0);
 ref = dotbelowcomb;
 },
 {
@@ -12360,7 +12382,7 @@ shapes = (
 ref = E;
 },
 {
-pos = (263,7);
+pos = (260,7);
 ref = dotbelowcomb;
 }
 );
@@ -12373,7 +12395,7 @@ shapes = (
 ref = E;
 },
 {
-pos = (289,0);
+pos = (286,0);
 ref = dotbelowcomb;
 }
 );
@@ -12386,7 +12408,7 @@ shapes = (
 ref = E;
 },
 {
-pos = (279,2);
+pos = (281,2);
 ref = dotbelowcomb;
 }
 );
@@ -12407,7 +12429,7 @@ shapes = (
 ref = E.ss01;
 },
 {
-pos = (209,2);
+pos = (206,2);
 ref = dotbelowcomb;
 }
 );
@@ -12420,7 +12442,7 @@ shapes = (
 ref = E.ss01;
 },
 {
-pos = (190,0);
+pos = (187,0);
 ref = dotbelowcomb;
 }
 );
@@ -12433,7 +12455,7 @@ shapes = (
 ref = E.ss01;
 },
 {
-pos = (200,0);
+pos = (202,0);
 ref = dotbelowcomb;
 }
 );
@@ -13805,7 +13827,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(233,-1,l),
+(233,0,l),
 (233,328,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
@@ -13834,7 +13856,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(161,-1,l,{
+(161,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -13874,7 +13896,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(122,1,l),
+(122,0,l),
 (122,337,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
@@ -13887,23 +13909,23 @@ AngleInDegrees = 270;
 };
 }),
 (122,372,l),
-(122,648,l,{
+(122,647,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(491,648,l),
-(491,685,l,{
+(491,647,l),
+(491,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(84,685,l,{
+(84,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(84,1,l,{
+(84,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -13984,7 +14006,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(152,-1,l),
+(152,0,l),
 (152,320,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
@@ -13997,23 +14019,23 @@ AngleInDegrees = 270;
 };
 }),
 (152,388,l),
-(152,617,l,{
+(152,615,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(503,617,l),
-(503,686,l,{
+(503,615,l),
+(503,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(80,686,l,{
+(80,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(80,-1,l,{
+(80,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -14217,7 +14239,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(302,-1,l),
+(302,0,l),
 (302,360,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
@@ -14246,7 +14268,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(229,-1,l,{
+(229,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -15580,12 +15602,12 @@ AngleInDegrees = 90;
 };
 }),
 (652,0,l),
-(652,685,l,{
+(652,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(615,685,l,{
+(615,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -15756,12 +15778,12 @@ AngleInDegrees = 90;
 };
 }),
 (665,0,l),
-(665,686,l,{
+(665,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(593,686,l,{
+(593,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -16089,7 +16111,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(232,1,l),
+(232,0,l),
 (232,340,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
@@ -16100,18 +16122,18 @@ AngleInDegrees = 90;
 AngleInDegrees = 180;
 };
 }),
-(653,1,l,{
+(653,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(691,1,l),
-(691,685,l,{
+(691,0,l),
+(691,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(653,685,l,{
+(653,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -16132,7 +16154,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(194,1,l,{
+(194,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -16173,7 +16195,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(367,-1,l),
+(367,0,l),
 (367,275,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
@@ -16184,12 +16206,12 @@ AngleInDegrees = "90";
 AngleInDegrees = "180";
 };
 }),
-(607,-1,l,{
+(607,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(772,-1,l),
+(772,0,l),
 (772,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
@@ -16216,7 +16238,7 @@ AngleInDegrees = "270";
 AngleInDegrees = "180";
 };
 }),
-(202,-1,l,{
+(202,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -16257,7 +16279,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(261,-1,l),
+(261,0,l),
 (261,322,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
@@ -16268,18 +16290,18 @@ AngleInDegrees = 90;
 AngleInDegrees = 180;
 };
 }),
-(639,-1,l,{
+(639,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(711,-1,l),
-(711,686,l,{
+(711,0,l),
+(711,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(639,686,l,{
+(639,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -16300,7 +16322,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(189,-1,l,{
+(189,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -16884,7 +16906,7 @@ shapes = (
 ref = H;
 },
 {
-pos = (302,0);
+pos = (299,0);
 ref = dotbelowcomb;
 }
 );
@@ -16897,7 +16919,7 @@ shapes = (
 ref = H;
 },
 {
-pos = (287,0);
+pos = (284,0);
 ref = dotbelowcomb;
 }
 );
@@ -16910,7 +16932,7 @@ shapes = (
 ref = H;
 },
 {
-pos = (289,0);
+pos = (291,0);
 ref = dotbelowcomb;
 }
 );
@@ -16929,7 +16951,7 @@ shapes = (
 ref = H.ss01;
 },
 {
-pos = (231,0);
+pos = (228,0);
 ref = dotbelowcomb;
 }
 );
@@ -16942,7 +16964,7 @@ shapes = (
 ref = H.ss01;
 },
 {
-pos = (225,0);
+pos = (222,0);
 ref = dotbelowcomb;
 }
 );
@@ -16955,7 +16977,7 @@ shapes = (
 ref = H.ss01;
 },
 {
-pos = (232,0);
+pos = (234,0);
 ref = dotbelowcomb;
 }
 );
@@ -16994,7 +17016,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(122,1,l),
+(122,0,l),
 (122,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
@@ -17005,7 +17027,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(84,1,l,{
+(84,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -17092,7 +17114,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(152,-1,l),
+(152,0,l),
 (152,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
@@ -17103,7 +17125,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(80,-1,l,{
+(80,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -17161,7 +17183,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(271,1,l),
+(271,0,l),
 (271,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
@@ -17172,7 +17194,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(234,1,l,{
+(234,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -17226,7 +17248,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(411,-1,l),
+(411,0,l),
 (411,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
@@ -17237,7 +17259,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(246,-1,l,{
+(246,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -18188,7 +18210,7 @@ shapes = (
 ref = I;
 },
 {
-pos = (-2,0);
+pos = (-5,0);
 ref = dotbelowcomb;
 }
 );
@@ -18201,7 +18223,7 @@ shapes = (
 ref = I;
 },
 {
-pos = (17,-1);
+pos = (14,-1);
 ref = dotbelowcomb;
 }
 );
@@ -18214,6 +18236,7 @@ shapes = (
 ref = I;
 },
 {
+pos = (2,0);
 ref = dotbelowcomb;
 }
 );
@@ -18933,7 +18956,7 @@ nodes = (
 (341,-6,o),
 (420,78,o),
 (420,210,cs),
-(420,685,l,{
+(420,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 268.5679;
 };
@@ -18998,12 +19021,12 @@ nodes = (
 (382,-22,o),
 (472,74,o),
 (472,227,cs),
-(472,686,l,{
+(472,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(307,686,l,{
+(307,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
@@ -19141,17 +19164,17 @@ nodes = (
 (354,-6,o),
 (436,77,o),
 (436,204,cs),
-(436,686,l,{
+(436,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(405,686,l,{
+(405,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(398,662,l),
+(398,660,l),
 (398,207,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
@@ -19194,14 +19217,14 @@ nodes = (
 (112,666,o),
 (166,666,cs),
 (243,666,o),
-(312,580,o),
-(422,659,c),
-(405,686,l,{
+(312,578,o),
+(422,657,c),
+(405,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(314,626,o),
+(314,624,o),
 (243,702,o),
 (163,702,cs),
 (87,702,o),
@@ -19234,12 +19257,12 @@ nodes = (
 (414,-31,o),
 (507,62,o),
 (507,208,cs),
-(507,677,l,{
+(507,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(368,677,l,{
+(368,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 211.6075;
 };
@@ -19289,12 +19312,12 @@ nodes = (
 (263,558,o),
 (339,487,o),
 (460,577,c),
-(368,677,l,{
+(368,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 211.6075;
 };
 }),
-(335,654,o),
+(315,646,o),
 (254,706,o),
 (192,706,cs),
 (78,706,o),
@@ -19327,17 +19350,17 @@ nodes = (
 (368,-11,o),
 (453,74,o),
 (453,207,cs),
-(453,685,l,{
+(453,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(396,685,l,{
+(396,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(381,634,l),
+(381,633,l),
 (381,210,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
@@ -19380,14 +19403,14 @@ nodes = (
 (126,636,o),
 (166,636,cs),
 (234,636,o),
-(307,546,o),
-(438,637,c),
-(397,685,l,{
+(307,545,o),
+(438,636,c),
+(397,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(302,626,o),
+(302,625,o),
 (250,703,o),
 (173,703,cs),
 (79,703,o),
@@ -19655,7 +19678,7 @@ nodes = (
 {
 closed = 1;
 nodes = (
-(192,2,l,{
+(192,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 359.89895;
 };
@@ -19670,7 +19693,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(154,2,l,{
+(154,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -19895,7 +19918,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(122,1,l,{
+(122,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 359.91599;
 };
@@ -19910,7 +19933,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(84,1,l,{
+(84,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -20658,7 +20681,7 @@ shapes = (
 ref = K;
 },
 {
-pos = (232,0);
+pos = (229,0);
 ref = dotbelowcomb;
 }
 );
@@ -20671,7 +20694,7 @@ shapes = (
 ref = K;
 },
 {
-pos = (263,0);
+pos = (260,0);
 ref = dotbelowcomb;
 }
 );
@@ -20684,7 +20707,7 @@ shapes = (
 ref = K;
 },
 {
-pos = (219,2);
+pos = (221,2);
 ref = dotbelowcomb;
 }
 );
@@ -20823,13 +20846,13 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(506,-1,l),
-(506,66,l,{
+(506,0,l),
+(506,67,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(152,66,l),
+(152,67,l),
 (152,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
@@ -20840,7 +20863,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(80,-1,l,{
+(80,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -20894,24 +20917,24 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(636,1,l),
-(636,37,l,{
+(636,0,l),
+(636,36,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(269,37,l),
-(269,683,l,{
+(269,36,l),
+(269,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(231,683,l,{
+(231,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(231,1,l,{
+(231,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -20921,10 +20944,10 @@ AngleInDegrees = 90;
 {
 closed = 1;
 nodes = (
-(240,647,l),
-(240,683,l),
-(186,683,l),
-(186,647,l)
+(240,648,l),
+(240,684,l),
+(186,684,l),
+(186,648,l)
 );
 }
 );
@@ -20961,13 +20984,13 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(717,1,l),
-(717,149,l,{
+(717,0,l),
+(717,148,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(408,149,l),
+(408,148,l),
 (408,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
@@ -20978,7 +21001,7 @@ AngleInDegrees = "270";
 AngleInDegrees = "180";
 };
 }),
-(243,1,l,{
+(243,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -21028,13 +21051,13 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(648,-1,l),
-(648,66,l,{
+(648,0,l),
+(648,67,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(296,66,l),
+(296,67,l),
 (296,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
@@ -21045,7 +21068,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(224,-1,l,{
+(224,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -21429,7 +21452,7 @@ shapes = (
 ref = L;
 },
 {
-pos = (176,0);
+pos = (173,0);
 ref = dotbelowcomb;
 }
 );
@@ -21442,7 +21465,7 @@ shapes = (
 ref = L;
 },
 {
-pos = (179,1);
+pos = (176,1);
 ref = dotbelowcomb;
 }
 );
@@ -21455,7 +21478,7 @@ shapes = (
 ref = L;
 },
 {
-pos = (180,0);
+pos = (182,0);
 ref = dotbelowcomb;
 }
 );
@@ -21474,7 +21497,7 @@ shapes = (
 ref = L;
 },
 {
-pos = (176,0);
+pos = (173,0);
 ref = dotbelowcomb;
 },
 {
@@ -21491,7 +21514,7 @@ shapes = (
 ref = L;
 },
 {
-pos = (179,1);
+pos = (176,1);
 ref = dotbelowcomb;
 },
 {
@@ -21508,7 +21531,7 @@ shapes = (
 ref = L;
 },
 {
-pos = (180,0);
+pos = (182,0);
 ref = dotbelowcomb;
 },
 {
@@ -21704,22 +21727,22 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(575,1,l,{
+(575,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 19.8453;
 };
 }),
-(781,572,l,{
+(781,571,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 15.73201;
 };
 }),
-(803,649,l,{
+(803,648,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 170.40687;
 };
 }),
-(816,572,l,{
+(816,571,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 168.65127;
 };
@@ -21734,12 +21757,12 @@ AngleInDegrees = 90;
 AngleInDegrees = 348.43256;
 };
 }),
-(832,685,l,{
+(832,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(784,685,l,{
+(784,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 200.22945;
 };
@@ -21749,7 +21772,7 @@ AngleInDegrees = 200.22945;
 AngleInDegrees = 195.70864;
 };
 }),
-(550,35,l,{
+(550,34,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 344.29136;
 };
@@ -21759,12 +21782,12 @@ AngleInDegrees = 344.29136;
 AngleInDegrees = 339.85787;
 };
 }),
-(317,685,l,{
+(317,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(271,685,l,{
+(271,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 191.99471;
 };
@@ -21784,22 +21807,22 @@ scale = "{-1, 1}";
 AngleInDegrees = "22.1315";
 };
 }),
-(286,571,l,{
+(286,570,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 8.56914;
 };
 }),
-(298,651,l,{
+(298,650,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 164.67849;
 };
 }),
-(320,571,l,{
+(320,570,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 160.21186;
 };
 }),
-(525,1,l,{
+(525,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -21834,7 +21857,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(592,4,l,{
+(592,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 19.82904;
 };
@@ -21879,7 +21902,7 @@ AngleInDegrees = 200.24505;
 AngleInDegrees = 195.78075;
 };
 }),
-(523,256,l,{
+(523,252,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 344.21925;
 };
@@ -21924,7 +21947,7 @@ AngleInDegrees = 172.23484;
 AngleInDegrees = 160.25072;
 };
 }),
-(460,4,l,{
+(460,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -21959,7 +21982,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(575,-1,l,{
+(575,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 19.8453;
 };
@@ -21979,12 +22002,12 @@ AngleInDegrees = 170.40687;
 AngleInDegrees = 168.65127;
 };
 }),
-(891,-1,l,{
+(891,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(965,-1,l,{
+(965,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 348.43256;
 };
@@ -22024,7 +22047,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 191.99471;
 };
 }),
-(126,79,l,{
+(127,79,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "202.61986";
 };
@@ -22054,7 +22077,7 @@ AngleInDegrees = 164.67849;
 AngleInDegrees = 160.21186;
 };
 }),
-(499,-1,l,{
+(499,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -22375,7 +22398,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(610,1,l,{
+(610,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 19.90221;
 };
@@ -22385,7 +22408,7 @@ AngleInDegrees = 19.90221;
 AngleInDegrees = 15.18584;
 };
 }),
-(838,650,l,{
+(838,649,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 170.40687;
 };
@@ -22395,22 +22418,22 @@ AngleInDegrees = 170.40687;
 AngleInDegrees = 168.65127;
 };
 }),
-(966,1,l,{
+(966,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(1006,1,l,{
+(1006,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 348.43256;
 };
 }),
-(865,685,l,{
+(865,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(821,685,l,{
+(821,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 200.22945;
 };
@@ -22420,7 +22443,7 @@ AngleInDegrees = 200.22945;
 AngleInDegrees = 195.70864;
 };
 }),
-(588,36,l,{
+(588,35,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 344.29136;
 };
@@ -22430,12 +22453,12 @@ AngleInDegrees = 344.29136;
 AngleInDegrees = 339.85787;
 };
 }),
-(355,685,l,{
+(355,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(311,685,l,{
+(311,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 191.97342;
 };
@@ -22465,7 +22488,7 @@ AngleInDegrees = 165.41108;
 AngleInDegrees = 160.21186;
 };
 }),
-(563,1,l,{
+(563,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -22626,7 +22649,7 @@ AngleInDegrees = "90";
 {
 closed = 1;
 nodes = (
-(454,536,l),
+(454,535,l),
 (454,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
@@ -22637,7 +22660,7 @@ AngleInDegrees = "270";
 AngleInDegrees = "180";
 };
 }),
-(282,536,l)
+(282,535,l)
 );
 }
 );
@@ -22673,7 +22696,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(621,-1,l,{
+(621,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 19.90221;
 };
@@ -22693,22 +22716,22 @@ AngleInDegrees = 170.40687;
 AngleInDegrees = 168.65127;
 };
 }),
-(938,-1,l,{
+(938,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(1008,-1,l,{
+(1008,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 348.43256;
 };
 }),
-(867,685,l,{
+(867,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(801,685,l,{
+(801,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 200.22945;
 };
@@ -22728,17 +22751,17 @@ AngleInDegrees = 344.29136;
 AngleInDegrees = 339.85787;
 };
 }),
-(377,685,l,{
+(377,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(309,685,l,{
+(309,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 191.97342;
 };
 }),
-(182,100,l,{
+(183,100,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 196.18921;
 };
@@ -22763,7 +22786,7 @@ AngleInDegrees = 165.41108;
 AngleInDegrees = 160.21186;
 };
 }),
-(554,-1,l,{
+(554,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -22773,18 +22796,18 @@ AngleInDegrees = 90;
 {
 closed = 1;
 nodes = (
-(367,618,l),
-(367,685,l,{
+(367,617,l),
+(367,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(241,685,l,{
+(241,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
-(241,618,l,{
+(241,617,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -22949,7 +22972,7 @@ shapes = (
 ref = M;
 },
 {
-pos = (448,1);
+pos = (445,1);
 ref = dotbelowcomb;
 }
 );
@@ -22962,7 +22985,7 @@ shapes = (
 ref = M;
 },
 {
-pos = (395,0);
+pos = (392,0);
 ref = dotbelowcomb;
 }
 );
@@ -22975,7 +22998,7 @@ shapes = (
 ref = M;
 },
 {
-pos = (423,0);
+pos = (425,0);
 ref = dotbelowcomb;
 }
 );
@@ -22994,7 +23017,7 @@ shapes = (
 ref = M.ss01;
 },
 {
-pos = (287,0);
+pos = (284,0);
 ref = dotbelowcomb;
 }
 );
@@ -23007,7 +23030,7 @@ shapes = (
 ref = M.ss01;
 },
 {
-pos = (289,0);
+pos = (286,0);
 ref = dotbelowcomb;
 }
 );
@@ -23020,7 +23043,7 @@ shapes = (
 ref = M.ss01;
 },
 {
-pos = (289,4);
+pos = (291,4);
 ref = dotbelowcomb;
 }
 );
@@ -23061,13 +23084,13 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(681,0,l,{
+(681,-3,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
-(681,683,l),
-(643,683,l,{
+(681,684,l),
+(643,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 359.58179;
 };
@@ -23120,7 +23143,7 @@ AngleInDegrees = 141.25478;
 };
 }),
 (586,79,l),
-(650,0,l,{
+(650,-3,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
@@ -23159,17 +23182,17 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(723,-5,l,{
+(723,-14,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
-(723,698,l,{
+(723,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(558,698,l),
+(558,684,l),
 (558,398,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 355.66769;
@@ -23218,7 +23241,7 @@ AngleInDegrees = 140.24946;
 };
 }),
 (564,53,l),
-(618,-5,l,{
+(618,-14,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
@@ -23257,13 +23280,13 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(688,-1,l,{
+(688,-4,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
-(688,693,l),
-(616,693,l,{
+(688,684,l),
+(616,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 359.58179;
 };
@@ -23316,7 +23339,7 @@ AngleInDegrees = 141.25478;
 };
 }),
 (562,96,l),
-(644,-1,l,{
+(644,-4,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
@@ -23358,13 +23381,13 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(608,-1,l,{
+(608,-3,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
-(608,685,l),
-(570,685,l,{
+(608,684,l),
+(570,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 359.58179;
 };
@@ -23385,12 +23408,12 @@ AngleInDegrees = 141.25478;
 AngleInDegrees = 318.39493;
 };
 }),
-(110,683,l,{
+(110,689,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(84,683,l,{
+(84,689,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
@@ -23417,7 +23440,7 @@ AngleInDegrees = 141.25478;
 };
 }),
 (519,82,l),
-(585,-1,l,{
+(585,-3,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
@@ -23447,7 +23470,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(646,-5,l,{
+(646,-10,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
@@ -23506,7 +23529,7 @@ AngleInDegrees = 140.24946;
 };
 }),
 (487,53,l),
-(541,-5,l,{
+(541,-10,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
@@ -23536,7 +23559,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(621,-9,l,{
+(621,-4,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
@@ -23547,13 +23570,13 @@ AngleInDegrees = "180";
 AngleInDegrees = 359.58179;
 };
 }),
-(549,204,l),
-(555,116,l,{
+(549,212,l),
+(555,124,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 145.43748;
 };
 }),
-(502,191,l,{
+(502,199,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 141.25478;
 };
@@ -23573,12 +23596,12 @@ AngleInDegrees = "270";
 AngleInDegrees = "180";
 };
 }),
-(80,-1,l,{
+(80,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
-(152,-1,l,{
+(152,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 359.58179;
 };
@@ -23594,8 +23617,8 @@ AngleInDegrees = 145.43748;
 AngleInDegrees = 141.25478;
 };
 }),
-(493,89,l),
-(572,-9,l,{
+(493,97,l),
+(572,-4,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
@@ -23647,18 +23670,18 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(782,0,l,{
+(782,-4,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
 (782,684,l),
-(742,684,l,{
+(744,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 359.58179;
 };
 }),
-(746,105,l),
+(744,105,l),
 (746,64,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 145.43748;
@@ -23694,7 +23717,7 @@ AngleInDegrees = "180";
 AngleInDegrees = 359.58179;
 };
 }),
-(286,583,l),
+(290,583,l),
 (284,618,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 145.43748;
@@ -23706,7 +23729,7 @@ AngleInDegrees = 141.25478;
 };
 }),
 (687,79,l),
-(753,0,l,{
+(753,-4,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
@@ -23767,17 +23790,17 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(868,0,l,{
+(868,-13,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
-(868,699,l,{
+(868,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(703,699,l),
+(703,684,l),
 (703,398,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 355.66769;
@@ -23826,7 +23849,7 @@ AngleInDegrees = 140.24946;
 };
 }),
 (709,58,l),
-(763,0,l,{
+(763,-13,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
@@ -23883,13 +23906,13 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(786,-2,l,{
+(786,-6,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
-(786,693,l),
-(713,693,l,{
+(786,684,l),
+(714,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 359.58179;
 };
@@ -23930,7 +23953,7 @@ AngleInDegrees = "180";
 AngleInDegrees = 359.58179;
 };
 }),
-(314,482,l),
+(315,482,l),
 (309,569,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 145.43748;
@@ -23942,7 +23965,7 @@ AngleInDegrees = 141.25478;
 };
 }),
 (658,96,l),
-(742,-2,l,{
+(742,-6,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
@@ -24507,7 +24530,7 @@ shapes = (
 ref = N;
 },
 {
-pos = (318,-8);
+pos = (315,-8);
 ref = dotbelowcomb;
 }
 );
@@ -24520,7 +24543,7 @@ shapes = (
 ref = N;
 },
 {
-pos = (311,0);
+pos = (308,0);
 ref = dotbelowcomb;
 }
 );
@@ -24533,7 +24556,7 @@ shapes = (
 ref = N;
 },
 {
-pos = (301,-2);
+pos = (303,-2);
 ref = dotbelowcomb;
 }
 );
@@ -24552,7 +24575,7 @@ shapes = (
 ref = N.ss01;
 },
 {
-pos = (249,0);
+pos = (246,0);
 ref = dotbelowcomb;
 }
 );
@@ -24565,7 +24588,7 @@ shapes = (
 ref = N.ss01;
 },
 {
-pos = (232,0);
+pos = (229,0);
 ref = dotbelowcomb;
 }
 );
@@ -24578,7 +24601,7 @@ shapes = (
 ref = N.ss01;
 },
 {
-pos = (239,0);
+pos = (241,0);
 ref = dotbelowcomb;
 }
 );
@@ -24730,30 +24753,30 @@ AngleInDegrees = 145.43748;
 AngleInDegrees = 141.25478;
 };
 }),
-(529,82,l),
-(595,2,l,{
+(529,80,l),
+(595,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(621,2,l,{
+(621,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
-(621,685,l),
-(584,685,l,{
+(621,684,l),
+(584,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 359.58179;
 };
 }),
-(584,107,l),
-(588,69,l,{
+(584,105,l),
+(588,67,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 145.43748;
 };
 }),
-(568,97,l,{
+(568,95,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 141.25478;
 };
@@ -24824,23 +24847,23 @@ AngleInDegrees = 143.1301;
 AngleInDegrees = 140.24946;
 };
 }),
-(498,53,l),
-(552,-5,l,{
+(498,58,l),
+(552,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(657,-5,l,{
+(657,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
-(657,704,l,{
+(657,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(492,704,l),
+(492,684,l),
 (492,398,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 355.66769;
@@ -24857,12 +24880,12 @@ AngleInDegrees = 140.24946;
 };
 }),
 (226,636,l),
-(168,704,l,{
+(168,696,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(63,704,l,{
+(63,696,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
@@ -24934,8 +24957,8 @@ AngleInDegrees = "270";
 AngleInDegrees = "180";
 };
 }),
-(632,693,l),
-(560,693,l,{
+(632,684,l),
+(560,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 359.58179;
 };
@@ -25921,7 +25944,7 @@ shapes = (
 ref = O;
 },
 {
-pos = (274,0);
+pos = (271,0);
 ref = dotbelowcomb;
 },
 {
@@ -25938,7 +25961,7 @@ shapes = (
 ref = O;
 },
 {
-pos = (261,-15);
+pos = (258,-15);
 ref = dotbelowcomb;
 },
 {
@@ -25955,7 +25978,7 @@ shapes = (
 ref = O;
 },
 {
-pos = (269,-5);
+pos = (271,-5);
 ref = dotbelowcomb;
 },
 {
@@ -26425,7 +26448,7 @@ shapes = (
 ref = O;
 },
 {
-pos = (274,0);
+pos = (271,0);
 ref = dotbelowcomb;
 }
 );
@@ -26438,7 +26461,7 @@ shapes = (
 ref = O;
 },
 {
-pos = (261,-15);
+pos = (258,-15);
 ref = dotbelowcomb;
 }
 );
@@ -26451,7 +26474,7 @@ shapes = (
 ref = O;
 },
 {
-pos = (269,-5);
+pos = (271,-5);
 ref = dotbelowcomb;
 }
 );
@@ -26668,7 +26691,7 @@ shapes = (
 ref = Ohorn;
 },
 {
-pos = (274,0);
+pos = (271,0);
 ref = dotbelowcomb;
 }
 );
@@ -26681,7 +26704,7 @@ shapes = (
 ref = Ohorn;
 },
 {
-pos = (261,-15);
+pos = (258,-15);
 ref = dotbelowcomb;
 }
 );
@@ -26694,7 +26717,7 @@ shapes = (
 ref = Ohorn;
 },
 {
-pos = (269,-5);
+pos = (271,-5);
 ref = dotbelowcomb;
 }
 );
@@ -27879,8 +27902,8 @@ AngleInDegrees = 90;
 (563,313,o),
 (563,467,cs),
 (563,591,o),
-(491,689,o),
-(360,687,cs,{
+(491,684,o),
+(360,684,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 269.72846;
 };
@@ -27923,7 +27946,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(333,-1,l),
+(333,0,l),
 (333,533,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
@@ -27971,18 +27994,18 @@ AngleInDegrees = 90;
 (648,321,o),
 (648,447,cs),
 (648,586,o),
-(546,685,o),
-(413,685,cs,{
+(546,684,o),
+(413,684,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(168,685,l,{
+(168,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(168,-1,l,{
+(168,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -28015,18 +28038,18 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(227,-1,l),
-(227,619,l,{
+(227,0,l),
+(227,617,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(360,619,ls,{
+(360,617,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(453,619,o),
+(453,617,o),
 (517,566,o),
 (517,460,cs,{
 "Letterink-NibData" = {
@@ -28063,18 +28086,18 @@ AngleInDegrees = 90;
 (589,301,o),
 (589,461,cs),
 (589,583,o),
-(512,687,o),
-(374,686,cs,{
+(512,685,o),
+(374,684,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 269.72846;
 };
 }),
-(155,686,l,{
+(155,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(155,-1,l,{
+(155,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -28176,12 +28199,12 @@ AngleInDegrees = 90;
 closed = 1;
 nodes = (
 (122,0,l),
-(122,681,l,{
+(122,671,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(84,681,l,{
+(84,671,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -28275,7 +28298,7 @@ AngleInDegrees = "90";
 {
 closed = 1;
 nodes = (
-(227,-1,l),
+(227,0,l),
 (227,547,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
@@ -28286,7 +28309,7 @@ AngleInDegrees = "90";
 AngleInDegrees = "180";
 };
 }),
-(62,-1,l,{
+(62,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -28375,18 +28398,18 @@ AngleInDegrees = 90;
 {
 closed = 1;
 nodes = (
-(152,-1,l),
-(152,683,l,{
+(152,0,l),
+(152,673,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(80,683,l,{
+(80,673,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(80,-1,l,{
+(80,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -28598,7 +28621,7 @@ AngleInDegrees = "90";
 {
 closed = 1;
 nodes = (
-(401,-2,l),
+(401,0,l),
 (401,499,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
@@ -28609,7 +28632,7 @@ AngleInDegrees = "90";
 AngleInDegrees = "180";
 };
 }),
-(236,-2,l,{
+(236,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -28706,7 +28729,7 @@ AngleInDegrees = 90;
 {
 closed = 1;
 nodes = (
-(297,-2,l),
+(297,0,l),
 (297,561,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
@@ -28717,7 +28740,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(224,-2,l,{
+(224,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -28892,7 +28915,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(122,1,l),
+(122,0,l),
 (122,523,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
@@ -28940,24 +28963,24 @@ AngleInDegrees = 90;
 (479,205,o),
 (479,353,cs),
 (479,478,o),
-(410,552,o),
-(292,559,c,{
+(410,559,o),
+(292,559,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
 (122,559,l),
-(122,685,l,{
+(122,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(84,685,l,{
+(84,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(84,1,l,{
+(84,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -29070,7 +29093,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(152,-1,l),
+(152,0,l),
 (152,500,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
@@ -29118,24 +29141,24 @@ AngleInDegrees = 90;
 (495,201,o),
 (495,353,cs),
 (495,478,o),
-(419,560,o),
-(299,567,c,{
+(419,567,o),
+(299,567,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
 (152,567,l),
-(152,686,l,{
+(152,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(80,686,l,{
+(80,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(80,-1,l,{
+(80,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -29229,18 +29252,18 @@ AngleInDegrees = 90;
 {
 closed = 1;
 nodes = (
-(122,1,l),
-(122,685,l,{
+(122,0,l),
+(122,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(84,685,l,{
+(84,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(84,1,l,{
+(84,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -29325,18 +29348,18 @@ AngleInDegrees = "90";
 {
 closed = 1;
 nodes = (
-(227,-1,l),
+(227,0,l),
 (227,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(62,688,l,{
+(62,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
-(62,-1,l,{
+(62,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -29417,18 +29440,18 @@ AngleInDegrees = 90;
 {
 closed = 1;
 nodes = (
-(152,-1,l),
-(152,686,l,{
+(152,0,l),
+(152,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(80,686,l,{
+(80,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(80,-1,l,{
+(80,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -30022,15 +30045,11 @@ AngleInDegrees = 270;
 AngleInDegrees = 323.49856;
 };
 }),
-(496,111,o),
-(473,184,o),
-(417,251,cs,{
-"Letterink-NibData" = {
-AngleInDegrees = 322.59464;
-};
-}),
-(396,276,o),
-(387,282,o),
+(522,76,o),
+(505,107,o),
+(489,138,cs),
+(460,194,o),
+(424,269,o),
 (357,293,c,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
@@ -30047,34 +30066,34 @@ AngleInDegrees = 90;
 (566,373,o),
 (566,483,cs),
 (566,598,o),
-(488,685,o),
-(373,685,cs,{
+(488,684,o),
+(373,684,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 269.73838;
 };
 }),
-(155,685,l,{
+(155,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(155,1,l,{
+(155,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(193,1,l),
-(193,649,l,{
+(193,0,l),
+(193,648,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(369,649,ls,{
+(369,648,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(460,649,o),
+(460,648,o),
 (528,577,o),
 (528,483,cs,{
 "Letterink-NibData" = {
@@ -30098,15 +30117,11 @@ AngleInDegrees = 180;
 AngleInDegrees = 97.30576;
 };
 }),
-(346,283,o),
-(387,235,o),
-(415,196,cs,{
-"Letterink-NibData" = {
-AngleInDegrees = 143.79054;
-};
-}),
-(460,135,o),
-(468,89,o),
+(371,281,o),
+(423,195,o),
+(463,114,cs),
+(477,86,o),
+(490,59,o),
 (514,27,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 143.84181;
@@ -30128,11 +30143,11 @@ width = 657;
 anchors = (
 {
 name = bottom;
-pos = (421,-10);
+pos = (420,-10);
 },
 {
 name = top;
-pos = (404,684);
+pos = (403,684);
 }
 );
 hints = (
@@ -30147,113 +30162,105 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(688,-27,o),
-(732,3,o),
-(756,43,c,{
+(687,-27,o),
+(731,3,o),
+(755,43,c,{
 "Letterink-NibData" = {
 AngleInDegrees = "330.25512";
 };
 }),
-(664,128,l,{
+(663,128,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "225";
 };
 }),
-(660,124,o),
-(658,122,o),
-(651,122,cs,{
+(659,124,o),
+(657,122,o),
+(650,122,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(636,122,o),
-(624,134,o),
-(610,158,cs,{
+(635,122,o),
+(623,134,o),
+(609,158,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "321.54629";
 };
 }),
-(592,190,o),
-(592,214,o),
-(573,245,cs,{
-"Letterink-NibData" = {
-AngleInDegrees = "321.07246";
-};
-}),
-(556,272,o),
-(541,287,o),
-(502,301,c,{
+(600,174,o),
+(596,188,o),
+(591,201,cs),
+(573,251,o),
+(558,281,o),
+(501,301,c,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(518,301,o),
-(541,304,o),
-(559,309,cs),
-(642,332,o),
-(687,405,o),
-(687,488,cs),
-(687,601,o),
-(599,684,o),
-(461,684,cs,{
+(517,301,o),
+(540,304,o),
+(558,309,cs),
+(641,332,o),
+(686,405,o),
+(686,488,cs),
+(686,601,o),
+(598,684,o),
+(460,684,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(178,684,l,{
+(177,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
-(174,0,l),
-(339,0,l),
-(343,536,l),
-(430,536,ls,{
+(177,0,l),
+(342,0,l),
+(342,536,l),
+(429,536,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(493,536,o),
-(522,513,o),
-(522,463,cs,{
+(492,536,o),
+(521,513,o),
+(521,463,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
-(522,416,o),
-(492,389,o),
-(426,389,cs,{
+(521,416,o),
+(491,389,o),
+(425,389,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(385,389,l,{
+(384,389,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
-(385,242,l,{
+(384,242,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "91.4688";
 };
 }),
-(396,242,o),
-(418,207,o),
-(435,178,cs,{
-"Letterink-NibData" = {
-AngleInDegrees = "143.88701";
-};
-}),
-(461,134,o),
-(492,52,o),
-(510,31,cs,{
+(406,242,o),
+(459,129,o),
+(470,106,cs),
+(485,73,o),
+(499,43,o),
+(509,31,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "143.47114";
 };
 }),
-(535,1,o),
-(571,-27,o),
-(641,-27,cs,{
+(534,1,o),
+(570,-27,o),
+(640,-27,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -30261,7 +30268,7 @@ AngleInDegrees = "90";
 );
 }
 );
-width = 751;
+width = 750;
 },
 {
 anchors = (
@@ -30312,15 +30319,11 @@ AngleInDegrees = 270;
 AngleInDegrees = 323.49856;
 };
 }),
-(526,118,o),
-(512,178,o),
-(475,229,cs,{
-"Letterink-NibData" = {
-AngleInDegrees = 322.59464;
-};
-}),
-(453,260,o),
-(433,282,o),
+(544,92,o),
+(531,121,o),
+(518,149,cs),
+(498,196,o),
+(456,275,o),
 (407,290,c,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
@@ -30337,34 +30340,34 @@ AngleInDegrees = 90;
 (594,397,o),
 (594,476,cs),
 (594,593,o),
-(512,686,o),
-(388,686,cs,{
+(512,684,o),
+(388,684,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 269.73838;
 };
 }),
-(161,686,l,{
+(161,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(161,-1,l,{
+(161,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(233,-1,l),
-(233,620,l,{
+(233,0,l),
+(233,618,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(384,620,ls,{
+(384,618,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(465,620,o),
+(465,618,o),
 (522,559,o),
 (522,476,cs,{
 "Letterink-NibData" = {
@@ -30388,15 +30391,11 @@ AngleInDegrees = 180;
 AngleInDegrees = 97.30576;
 };
 }),
-(365,273,o),
-(381,240,o),
-(415,193,cs,{
-"Letterink-NibData" = {
-AngleInDegrees = 143.79054;
-};
-}),
-(454,140,o),
-(466,82,o),
+(390,272,o),
+(435,167,o),
+(459,113,cs),
+(472,84,o),
+(486,55,o),
 (506,27,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 143.84181;
@@ -30468,15 +30467,11 @@ AngleInDegrees = 270;
 AngleInDegrees = 324.24611;
 };
 }),
-(470,61,o),
-(390,197,o),
-(354,243,cs,{
-"Letterink-NibData" = {
-AngleInDegrees = 321.95296;
-};
-}),
-(332,270,o),
-(317,283,o),
+(476,53,o),
+(450,95,o),
+(423,139,cs),
+(389,194,o),
+(349,275,o),
 (281,292,c,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
@@ -30538,19 +30533,15 @@ AngleInDegrees = 180;
 AngleInDegrees = 96.34019;
 };
 }),
-(281,292,o,{
+(306,293,o,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(311,247,o),
-(349,192,cs,{
-"Letterink-NibData" = {
-AngleInDegrees = 144.07476;
-};
-}),
-(365,169,o),
-(435,49,o),
+(323,237,o),
+(400,109,cs),
+(421,74,o),
+(442,39,o),
 (449,29,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 143.53076;
@@ -30631,15 +30622,11 @@ AngleInDegrees = 270;
 AngleInDegrees = 321.54629;
 };
 }),
-(503,166,o),
-(482,210,o),
-(472,227,cs,{
-"Letterink-NibData" = {
-AngleInDegrees = 321.07246;
-};
-}),
-(447,266,o),
-(410,285,o),
+(507,161,o),
+(495,184,o),
+(485,203,cs),
+(463,247,o),
+(434,280,o),
 (378,292,c,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
@@ -30652,28 +30639,28 @@ AngleInDegrees = 90;
 (571,374,o),
 (571,474,cs),
 (571,599,o),
-(483,686,o),
-(345,686,cs,{
+(483,684,o),
+(345,684,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(62,686,l,{
+(62,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(62,538,l,{
+(62,536,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(314,538,ls,{
+(314,536,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(377,538,o),
+(377,536,o),
 (406,507,o),
 (406,457,cs,{
 "Letterink-NibData" = {
@@ -30697,15 +30684,15 @@ AngleInDegrees = 180;
 AngleInDegrees = 91.4688;
 };
 }),
-(240,234,o),
-(294,234,o),
-(333,171,cs,{
+(316,234,o),
+(332,172,o,{
 "Letterink-NibData" = {
 AngleInDegrees = 143.88701;
 };
 }),
-(363,122,o),
-(404,51,o),
+(375,101,cs),
+(393,71,o),
+(408,46,o),
 (412,40,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 143.47114;
@@ -30724,12 +30711,12 @@ AngleInDegrees = 90;
 closed = 1;
 nodes = (
 (227,0,l),
-(227,686,l,{
+(227,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(62,686,l,{
+(62,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -30786,53 +30773,49 @@ AngleInDegrees = 270;
 AngleInDegrees = 324.24611;
 };
 }),
-(464,99,o),
-(408,202,o),
-(388,229,cs,{
-"Letterink-NibData" = {
-AngleInDegrees = 321.95296;
-};
-}),
-(365,259,o),
-(334,287,o),
-(304,295,c,{
+(473,87,o),
+(456,116,o),
+(438,147,cs),
+(406,203,o),
+(351,279,o),
+(289,295,c,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(317,295,o),
-(331,297,o),
-(341,297,cs,{
+(302,295,o),
+(320,295,o),
+(332,295,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 86.38612;
 };
 }),
-(438,297,o),
+(437,295,o),
 (513,377,o),
 (513,482,cs),
 (513,596,o),
-(423,686,o),
-(299,686,cs,{
+(423,684,o),
+(299,684,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(80,686,l,{
+(80,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(80,619,l,{
+(80,617,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(298,619,ls,{
+(298,617,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(384,619,o),
+(384,617,o),
 (441,559,o),
 (441,476,cs,{
 "Letterink-NibData" = {
@@ -30856,19 +30839,15 @@ AngleInDegrees = 180;
 AngleInDegrees = 96.34019;
 };
 }),
-(219,272,o,{
+(282,272,o,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(297,248,o),
-(335,191,cs,{
-"Letterink-NibData" = {
-AngleInDegrees = 144.07476;
-};
-}),
-(365,145,o),
-(402,75,o),
+(319,224,o),
+(382,113,cs),
+(399,83,o),
+(416,54,o),
 (431,31,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 143.53076;
@@ -30887,12 +30866,12 @@ AngleInDegrees = 90;
 closed = 1;
 nodes = (
 (152,-1,l),
-(152,674,l,{
+(152,672,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(80,674,l,{
+(80,672,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -30960,15 +30939,11 @@ AngleInDegrees = 270;
 AngleInDegrees = 322.56143;
 };
 }),
-(562,135,o),
-(528,190,o),
-(499,227,cs,{
-"Letterink-NibData" = {
-AngleInDegrees = 323.1301;
-};
-}),
-(468,267,o),
-(441,287,o),
+(594,81,o),
+(580,104,o),
+(567,125,cs),
+(536,177,o),
+(477,279,o),
 (414,293,c,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
@@ -30985,28 +30960,28 @@ AngleInDegrees = 90.59681;
 (622,388,o),
 (622,487,cs),
 (622,595,o),
-(552,685,o),
-(440,685,cs,{
+(552,684,o),
+(440,684,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(186,685,l,{
+(186,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(186,649,l,{
+(186,648,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(436,649,ls,{
+(436,648,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(527,649,o),
+(527,648,o),
 (587,571,o),
 (587,483,cs,{
 "Letterink-NibData" = {
@@ -31030,15 +31005,11 @@ AngleInDegrees = 180;
 AngleInDegrees = 97.32641;
 };
 }),
-(402,277,o),
-(440,244,o),
-(476,197,cs,{
-"Letterink-NibData" = {
-AngleInDegrees = 143.349;
-};
-}),
-(518,141,o),
-(561,60,o),
+(446,270,o),
+(495,173,o),
+(541,97,cs),
+(558,68,o),
+(573,43,o),
 (584,28,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 143.53076;
@@ -31056,7 +31027,7 @@ AngleInDegrees = 90;
 {
 closed = 1;
 nodes = (
-(258,1,l),
+(258,0,l),
 (258,568,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
@@ -31067,7 +31038,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(220,1,l,{
+(220,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -31126,11 +31097,11 @@ AngleInDegrees = "270";
 AngleInDegrees = "321.54629";
 };
 }),
-(645,168,o),
-(599,241,o),
-(580,260,cs),
-(568,272,o),
-(558,280,o),
+(651,160,o),
+(646,168,o),
+(639,178,cs),
+(616,214,o),
+(584,270,o),
 (543,286,c,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
@@ -31183,20 +31154,16 @@ AngleInDegrees = "270";
 AngleInDegrees = "180";
 };
 }),
-(444,205,l,{
+(444,215,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "91.4688";
 };
 }),
-(449,205,o),
-(456,193,o),
-(478,163,cs,{
-"Letterink-NibData" = {
-AngleInDegrees = "143.88701";
-};
-}),
-(517,111,o),
-(538,78,o),
+(452,215,o),
+(532,88,o),
+(536,82,cs),
+(542,72,o),
+(548,63,o),
 (553,56,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "143.47114";
@@ -31276,15 +31243,11 @@ AngleInDegrees = 270;
 AngleInDegrees = 322.56143;
 };
 }),
-(595,135,o),
-(549,207,o),
-(518,247,cs,{
-"Letterink-NibData" = {
-AngleInDegrees = 323.1301;
-};
-}),
-(501,269,o),
-(484,282,o),
+(616,104,o),
+(601,126,o),
+(586,149,cs),
+(564,182,o),
+(509,279,o),
 (467,284,c,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
@@ -31301,28 +31264,28 @@ AngleInDegrees = 90.59681;
 (643,390,o),
 (643,478,cs),
 (643,588,o),
-(567,686,o),
-(451,686,cs,{
+(567,684,o),
+(451,684,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(201,686,l,{
+(201,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(201,619,l,{
+(201,617,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(448,619,ls,{
+(448,617,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(523,619,o),
+(523,617,o),
 (572,553,o),
 (572,475,cs,{
 "Letterink-NibData" = {
@@ -31346,15 +31309,11 @@ AngleInDegrees = 180;
 AngleInDegrees = 97.32641;
 };
 }),
-(425,267,o),
-(445,237,o),
-(477,193,cs,{
-"Letterink-NibData" = {
-AngleInDegrees = 143.349;
-};
-}),
-(516,139,o),
-(551,79,o),
+(455,265,o),
+(501,159,o),
+(533,110,cs),
+(551,82,o),
+(568,55,o),
 (586,31,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 143.53076;
@@ -31372,7 +31331,7 @@ AngleInDegrees = 90;
 {
 closed = 1;
 nodes = (
-(295,-1,l),
+(295,0,l),
 (295,569,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
@@ -31383,7 +31342,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(223,-1,l,{
+(223,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -31585,11 +31544,11 @@ shapes = (
 ref = R;
 },
 {
-pos = (323,0);
+pos = (322,0);
 ref = acutecomb.case;
 }
 );
-width = 751;
+width = 750;
 },
 {
 layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
@@ -31681,11 +31640,11 @@ shapes = (
 ref = R;
 },
 {
-pos = (171,0);
+pos = (170,0);
 ref = caroncomb.case;
 }
 );
-width = 751;
+width = 750;
 },
 {
 layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
@@ -31777,11 +31736,11 @@ shapes = (
 ref = R;
 },
 {
-pos = (278,-10);
+pos = (277,-10);
 ref = commaaccentcomb;
 }
 );
-width = 751;
+width = 750;
 },
 {
 layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
@@ -31873,11 +31832,11 @@ shapes = (
 ref = R;
 },
 {
-pos = (228,0);
+pos = (227,0);
 ref = dblgravecomb.case;
 }
 );
-width = 751;
+width = 750;
 },
 {
 layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
@@ -31963,11 +31922,11 @@ shapes = (
 ref = R;
 },
 {
-pos = (264,0);
+pos = (263,0);
 ref = dotaccentcomb.case;
 }
 );
-width = 751;
+width = 750;
 },
 {
 layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
@@ -31997,7 +31956,7 @@ shapes = (
 ref = R;
 },
 {
-pos = (216,0);
+pos = (213,0);
 ref = dotbelowcomb;
 }
 );
@@ -32010,11 +31969,11 @@ shapes = (
 ref = R;
 },
 {
-pos = (293,-10);
+pos = (289,-10);
 ref = dotbelowcomb;
 }
 );
-width = 751;
+width = 750;
 },
 {
 layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
@@ -32023,7 +31982,7 @@ shapes = (
 ref = R;
 },
 {
-pos = (229,0);
+pos = (231,0);
 ref = dotbelowcomb;
 }
 );
@@ -32043,7 +32002,7 @@ shapes = (
 ref = R.ss01;
 },
 {
-pos = (150,2);
+pos = (147,2);
 ref = dotbelowcomb;
 }
 );
@@ -32056,7 +32015,7 @@ shapes = (
 ref = R.ss01;
 },
 {
-pos = (202,0);
+pos = (199,0);
 ref = dotbelowcomb;
 }
 );
@@ -32069,7 +32028,7 @@ shapes = (
 ref = R.ss01;
 },
 {
-pos = (178,0);
+pos = (180,0);
 ref = dotbelowcomb;
 }
 );
@@ -32087,7 +32046,7 @@ shapes = (
 ref = R;
 },
 {
-pos = (216,0);
+pos = (213,0);
 ref = dotbelowcomb;
 },
 {
@@ -32104,15 +32063,15 @@ shapes = (
 ref = R;
 },
 {
-pos = (293,-10);
+pos = (289,-10);
 ref = dotbelowcomb;
 },
 {
-pos = (153,0);
+pos = (152,0);
 ref = macroncomb.case;
 }
 );
-width = 751;
+width = 750;
 },
 {
 layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
@@ -32121,7 +32080,7 @@ shapes = (
 ref = R;
 },
 {
-pos = (229,0);
+pos = (231,0);
 ref = dotbelowcomb;
 },
 {
@@ -32159,11 +32118,11 @@ shapes = (
 ref = R;
 },
 {
-pos = (205,0);
+pos = (204,0);
 ref = breveinvertedcomb.case;
 }
 );
-width = 751;
+width = 750;
 },
 {
 layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
@@ -32251,11 +32210,11 @@ shapes = (
 ref = R;
 },
 {
-pos = (172,-10);
+pos = (171,-10);
 ref = macronbelowcomb;
 }
 );
-width = 751;
+width = 750;
 },
 {
 layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
@@ -34040,7 +33999,7 @@ shapes = (
 ref = S;
 },
 {
-pos = (169,13);
+pos = (166,13);
 ref = dotbelowcomb;
 }
 );
@@ -34053,7 +34012,7 @@ shapes = (
 ref = S;
 },
 {
-pos = (158,-10);
+pos = (155,-10);
 ref = dotbelowcomb;
 }
 );
@@ -34066,7 +34025,7 @@ shapes = (
 ref = S;
 },
 {
-pos = (156,-1);
+pos = (158,-1);
 ref = dotbelowcomb;
 }
 );
@@ -34087,7 +34046,7 @@ shapes = (
 ref = S.ss01;
 },
 {
-pos = (141,0);
+pos = (138,0);
 ref = dotbelowcomb;
 }
 );
@@ -34100,7 +34059,7 @@ shapes = (
 ref = S.ss01;
 },
 {
-pos = (144,-15);
+pos = (141,-15);
 ref = dotbelowcomb;
 }
 );
@@ -34113,7 +34072,7 @@ shapes = (
 ref = S.ss01;
 },
 {
-pos = (148,0);
+pos = (150,0);
 ref = dotbelowcomb;
 }
 );
@@ -34133,7 +34092,7 @@ shapes = (
 ref = S;
 },
 {
-pos = (169,13);
+pos = (166,13);
 ref = dotbelowcomb;
 },
 {
@@ -34150,7 +34109,7 @@ shapes = (
 ref = S;
 },
 {
-pos = (158,-10);
+pos = (155,-10);
 ref = dotbelowcomb;
 },
 {
@@ -34167,7 +34126,7 @@ shapes = (
 ref = S;
 },
 {
-pos = (156,-1);
+pos = (158,-1);
 ref = dotbelowcomb;
 },
 {
@@ -34192,7 +34151,7 @@ shapes = (
 ref = S.ss01;
 },
 {
-pos = (141,0);
+pos = (138,0);
 ref = dotbelowcomb;
 },
 {
@@ -34209,7 +34168,7 @@ shapes = (
 ref = S.ss01;
 },
 {
-pos = (144,-15);
+pos = (141,-15);
 ref = dotbelowcomb;
 },
 {
@@ -34226,7 +34185,7 @@ shapes = (
 ref = S.ss01;
 },
 {
-pos = (148,0);
+pos = (150,0);
 ref = dotbelowcomb;
 },
 {
@@ -34423,32 +34382,32 @@ AngleInDegrees = "179.51854";
 };
 }),
 (472,159,o),
-(408,154,o),
-(354,154,cs,{
+(408,156,o),
+(354,156,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(337,154,o),
-(297,158,o),
-(271,162,c,{
+(337,156,o),
+(297,160,o),
+(271,164,c,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
-(271,-4,l,{
+(271,5,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(283,-7,o),
-(301,-12,o),
-(376,-10,cs,{
+(283,2,o),
+(316,-6,o),
+(376,-5,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(549,-6,o),
+(549,-2,o),
 (639,90,o),
 (639,258,cs),
 (639,438,o),
@@ -34690,7 +34649,7 @@ pos = (362,0);
 },
 {
 name = top;
-pos = (362,684);
+pos = (357,684);
 }
 );
 layerId = m004;
@@ -35257,34 +35216,34 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(364,1,l),
-(364,649,l,{
+(364,0,l),
+(364,648,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(594,649,l),
-(594,685,l,{
+(594,648,l),
+(594,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(186,685,l,{
+(186,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(186,649,l,{
+(186,648,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(326,649,l,{
+(326,648,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(326,1,l,{
+(326,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -35306,7 +35265,7 @@ pos = (396,347);
 },
 {
 name = top;
-pos = (388,698);
+pos = (388,684);
 }
 );
 hints = (
@@ -35321,7 +35280,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(473,-5,l),
+(473,0,l),
 (473,536,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
@@ -35348,7 +35307,7 @@ AngleInDegrees = 90;
 AngleInDegrees = 180;
 };
 }),
-(308,-5,l,{
+(308,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -35370,7 +35329,7 @@ pos = (372,343);
 },
 {
 name = top;
-pos = (368,686);
+pos = (366,684);
 }
 );
 hints = (
@@ -35385,34 +35344,34 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(403,-1,l),
-(403,619,l,{
+(403,0,l),
+(403,617,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(626,619,l),
-(626,686,l,{
+(626,617,l),
+(626,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(201,686,l,{
+(201,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(201,619,l,{
+(201,617,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(331,619,l,{
+(331,617,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(331,-1,l,{
+(331,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -35919,7 +35878,7 @@ shapes = (
 ref = T;
 },
 {
-pos = (192,0);
+pos = (189,0);
 ref = dotbelowcomb;
 }
 );
@@ -35932,7 +35891,7 @@ shapes = (
 ref = T;
 },
 {
-pos = (188,0);
+pos = (185,0);
 ref = dotbelowcomb;
 }
 );
@@ -35945,7 +35904,7 @@ shapes = (
 ref = T;
 },
 {
-pos = (187,0);
+pos = (189,0);
 ref = dotbelowcomb;
 }
 );
@@ -35966,7 +35925,7 @@ shapes = (
 ref = T.ss01;
 },
 {
-pos = (168,0);
+pos = (165,0);
 ref = dotbelowcomb;
 }
 );
@@ -35979,7 +35938,7 @@ shapes = (
 ref = T.ss01;
 },
 {
-pos = (157,0);
+pos = (154,0);
 ref = dotbelowcomb;
 }
 );
@@ -35992,7 +35951,7 @@ shapes = (
 ref = T.ss01;
 },
 {
-pos = (165,0);
+pos = (167,0);
 ref = dotbelowcomb;
 }
 );
@@ -36298,7 +36257,7 @@ pos = (411,362);
 },
 {
 name = horn;
-pos = (644,682);
+pos = (636,684);
 },
 {
 name = ogonek;
@@ -36310,7 +36269,7 @@ pos = (410,680);
 },
 {
 name = topright;
-pos = (709,684);
+pos = (635,683);
 }
 );
 hints = (
@@ -36328,12 +36287,12 @@ nodes = (
 (591,-17,o),
 (674,128,o),
 (674,262,cs),
-(674,682,l,{
+(674,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(602,682,l,{
+(602,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -36429,12 +36388,12 @@ nodes = (
 (491,-12,o),
 (598,95,o),
 (598,263,cs),
-(598,685,l,{
+(598,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(560,685,l,{
+(560,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -36454,12 +36413,12 @@ AngleInDegrees = 270;
 (210,24,o),
 (114,119,o),
 (114,263,cs),
-(114,685,l,{
+(114,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(76,685,l,{
+(76,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -36516,12 +36475,12 @@ nodes = (
 (525,-28,o),
 (637,84,o),
 (637,263,cs),
-(637,685,l,{
+(637,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(472,685,l,{
+(472,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
@@ -36541,12 +36500,12 @@ AngleInDegrees = "270";
 (270,118,o),
 (221,174,o),
 (221,263,cs),
-(221,685,l,{
+(221,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(56,685,l,{
+(56,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
@@ -36710,12 +36669,12 @@ nodes = (
 (594,-11,o),
 (697,96,o),
 (697,264,cs),
-(697,685,l,{
+(697,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(659,685,l,{
+(659,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -36898,12 +36857,12 @@ nodes = (
 (595,-16,o),
 (706,94,o),
 (706,262,cs),
-(706,686,l,{
+(706,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(634,686,l,{
+(634,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -38205,7 +38164,7 @@ shapes = (
 ref = U;
 },
 {
-pos = (303,0);
+pos = (300,0);
 ref = dotbelowcomb;
 }
 );
@@ -38218,7 +38177,7 @@ shapes = (
 ref = U;
 },
 {
-pos = (282,-10);
+pos = (279,-10);
 ref = dotbelowcomb;
 }
 );
@@ -38231,7 +38190,7 @@ shapes = (
 ref = U;
 },
 {
-pos = (287,2);
+pos = (289,2);
 ref = dotbelowcomb;
 }
 );
@@ -38252,7 +38211,7 @@ shapes = (
 ref = U.ss01;
 },
 {
-pos = (231,-9);
+pos = (228,-9);
 ref = dotbelowcomb;
 }
 );
@@ -38265,7 +38224,7 @@ shapes = (
 ref = U.ss01;
 },
 {
-pos = (221,-10);
+pos = (218,-10);
 ref = dotbelowcomb;
 }
 );
@@ -38278,7 +38237,7 @@ shapes = (
 ref = U.ss01;
 },
 {
-pos = (233,-2);
+pos = (235,-2);
 ref = dotbelowcomb;
 }
 );
@@ -38517,7 +38476,7 @@ shapes = (
 ref = U;
 },
 {
-pos = (591,109);
+pos = (583,111);
 ref = horncomb;
 }
 );
@@ -38686,7 +38645,7 @@ shapes = (
 ref = Uhorn;
 },
 {
-pos = (303,0);
+pos = (300,0);
 ref = dotbelowcomb;
 }
 );
@@ -38699,7 +38658,7 @@ shapes = (
 ref = Uhorn;
 },
 {
-pos = (282,-10);
+pos = (279,-10);
 ref = dotbelowcomb;
 }
 );
@@ -38712,7 +38671,7 @@ shapes = (
 ref = Uhorn;
 },
 {
-pos = (287,2);
+pos = (289,2);
 ref = dotbelowcomb;
 }
 );
@@ -38733,7 +38692,7 @@ shapes = (
 ref = Uhorn.ss01;
 },
 {
-pos = (231,-9);
+pos = (228,-9);
 ref = dotbelowcomb;
 }
 );
@@ -38746,7 +38705,7 @@ shapes = (
 ref = Uhorn.ss01;
 },
 {
-pos = (221,-10);
+pos = (218,-10);
 ref = dotbelowcomb;
 }
 );
@@ -38759,7 +38718,7 @@ shapes = (
 ref = Uhorn.ss01;
 },
 {
-pos = (233,-2);
+pos = (235,-2);
 ref = dotbelowcomb;
 }
 );
@@ -39887,7 +39846,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(397,1,l,{
+(397,-5,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 19.38314;
 };
@@ -39902,17 +39861,17 @@ AngleInDegrees = 270;
 AngleInDegrees = 199.22057;
 };
 }),
-(390,91,l,{
+(390,85,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 193.73627;
 };
 }),
-(379,45,l,{
+(379,39,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 345.96376;
 };
 }),
-(367,90,l,{
+(367,84,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 339.97391;
 };
@@ -39927,7 +39886,7 @@ AngleInDegrees = 251.99584;
 AngleInDegrees = 160.32269;
 };
 }),
-(359,1,l,{
+(359,-5,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -39961,32 +39920,32 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(463,-13,l,{
+(463,-23,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "19.08205";
 };
 }),
-(699,685,l,{
+(699,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(534,685,l,{
+(534,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "199.25107";
 };
 }),
-(409,288,l,{
+(409,278,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "194.03624";
 };
 }),
-(397,221,l,{
+(397,211,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "345.25644";
 };
 }),
-(384,288,l,{
+(384,278,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "340.32286";
 };
@@ -40001,7 +39960,7 @@ AngleInDegrees = "247.54306";
 AngleInDegrees = "160.22488";
 };
 }),
-(329,-13,l,{
+(329,-23,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -40035,7 +39994,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(412,-4,l,{
+(412,-9,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 19.38314;
 };
@@ -40050,17 +40009,17 @@ AngleInDegrees = 270;
 AngleInDegrees = 199.22057;
 };
 }),
-(388,139,l,{
+(388,134,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 193.73627;
 };
 }),
-(377,98,l,{
+(377,93,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 345.96376;
 };
 }),
-(367,137,l,{
+(367,132,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 339.97391;
 };
@@ -40075,7 +40034,7 @@ AngleInDegrees = 251.99584;
 AngleInDegrees = 160.32269;
 };
 }),
-(345,-4,l,{
+(345,-9,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -40120,7 +40079,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(343,1,l,{
+(343,-5,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "19.01014";
 };
@@ -40135,17 +40094,17 @@ AngleInDegrees = "270";
 AngleInDegrees = "198.69764";
 };
 }),
-(335,91,l,{
+(335,85,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "193.73627";
 };
 }),
-(324,45,l,{
+(324,39,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "345.96376";
 };
 }),
-(312,90,l,{
+(312,84,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "340.22964";
 };
@@ -40160,7 +40119,7 @@ AngleInDegrees = "254.98164";
 AngleInDegrees = "160.19068";
 };
 }),
-(305,-1,l,{
+(305,-7,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -40267,7 +40226,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(353,-1,l,{
+(353,-7,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "19.01014";
 };
@@ -40282,17 +40241,17 @@ AngleInDegrees = "270";
 AngleInDegrees = "198.69764";
 };
 }),
-(334,147,l,{
+(334,141,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "193.73627";
 };
 }),
-(320,103,l,{
+(320,97,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "345.96376";
 };
 }),
-(310,145,l,{
+(310,139,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "340.22964";
 };
@@ -40307,7 +40266,7 @@ AngleInDegrees = "254.98164";
 AngleInDegrees = "160.19068";
 };
 }),
-(287,-1,l,{
+(287,-7,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -40353,32 +40312,32 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(432,1,l,{
+(432,-4,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 19.01014;
 };
 }),
-(662,685,l,{
+(662,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(618,685,l,{
+(618,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 198.69764;
 };
 }),
-(424,91,l,{
+(424,86,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 193.73627;
 };
 }),
-(413,45,l,{
+(413,40,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 345.96376;
 };
 }),
-(401,90,l,{
+(401,85,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 340.22964;
 };
@@ -40393,7 +40352,7 @@ AngleInDegrees = 254.98164;
 AngleInDegrees = 160.19068;
 };
 }),
-(393,1,l,{
+(393,-4,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -40427,7 +40386,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(537,-5,l,{
+(537,-13,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "19.08205";
 };
@@ -40442,17 +40401,17 @@ AngleInDegrees = "270";
 AngleInDegrees = "199.25107";
 };
 }),
-(482,301,l,{
+(482,293,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "194.03624";
 };
 }),
-(470,231,l,{
+(470,223,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "345.25644";
 };
 }),
-(456,300,l,{
+(456,292,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "340.32286";
 };
@@ -40467,7 +40426,7 @@ AngleInDegrees = "247.54306";
 AngleInDegrees = "160.22488";
 };
 }),
-(403,-5,l,{
+(403,-13,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -40501,32 +40460,32 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(446,-1,l,{
+(446,-6,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 19.01014;
 };
 }),
-(675,685,l,{
+(675,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(602,685,l,{
+(602,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 198.69764;
 };
 }),
-(424,147,l,{
+(424,142,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 193.73627;
 };
 }),
-(414,103,l,{
+(414,98,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 345.96376;
 };
 }),
-(403,145,l,{
+(403,140,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 340.22964;
 };
@@ -40541,7 +40500,7 @@ AngleInDegrees = 254.98164;
 AngleInDegrees = 160.19068;
 };
 }),
-(380,-1,l,{
+(380,-6,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -40568,7 +40527,7 @@ shapes = (
 ref = V;
 },
 {
-pos = (276,0);
+pos = (273,0);
 ref = dotbelowcomb;
 }
 );
@@ -40581,7 +40540,7 @@ shapes = (
 ref = V;
 },
 {
-pos = (271,2);
+pos = (268,2);
 ref = dotbelowcomb;
 }
 );
@@ -40594,7 +40553,7 @@ shapes = (
 ref = V;
 },
 {
-pos = (262,0);
+pos = (264,0);
 ref = dotbelowcomb;
 }
 );
@@ -40676,89 +40635,89 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(376,1,l,{
+(376,-5,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 17.98951;
 };
 }),
-(569,597,l),
-(582,647,l,{
+(569,591,l),
+(582,640,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 161.9268;
 };
 }),
-(595,597,l),
-(787,1,l,{
+(595,591,l),
+(787,-5,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(832,1,l,{
+(832,-5,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 17.95687;
 };
 }),
-(1054,686,l,{
+(1054,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(1014,686,l,{
+(1014,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 197.79382;
 };
 }),
-(823,91,l,{
+(823,85,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 191.11304;
 };
 }),
-(810,31,l,{
+(810,25,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 347.90524;
 };
 }),
-(797,91,l,{
+(797,85,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 342.20618;
 };
 }),
-(606,686,l,{
+(606,679,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(558,686,l,{
+(558,679,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 197.79382;
 };
 }),
-(367,91,l,{
+(367,85,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 192.75753;
 };
 }),
-(354,34,l,{
+(354,28,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 348.27489;
 };
 }),
-(342,91,l,{
+(342,85,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 342.13672;
 };
 }),
-(175,635,l,{
+(175,634,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 251.99584;
 };
 }),
-(139,623,l,{
+(139,622,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 162.03536;
 };
 }),
-(331,1,l,{
+(331,-5,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -40791,24 +40750,24 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(448,0,l,{
+(448,-10,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 17.90008;
 };
 }),
-(551,374,l),
-(557,420,l,{
+(551,364,l),
+(557,410,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 161.91077;
 };
 }),
-(563,374,l),
-(673,0,l,{
+(563,364,l),
+(673,-10,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(842,0,l,{
+(842,-10,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 18.03429;
 };
@@ -40823,57 +40782,57 @@ AngleInDegrees = 270;
 AngleInDegrees = 197.23182;
 };
 }),
-(737,181,l,{
+(737,171,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 186.78897;
 };
 }),
-(762,107,l,{
+(762,97,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 350.53768;
 };
 }),
-(777,181,l,{
+(777,171,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 343.04811;
 };
 }),
-(631,684,l,{
+(631,674,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(485,684,l,{
+(485,674,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 197.23182;
 };
 }),
-(348,181,l,{
+(348,171,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 187.30576;
 };
 }),
-(369,107,l,{
+(369,97,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 354.14399;
 };
 }),
-(394,180,l,{
+(394,170,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 342.7185;
 };
 }),
-(286,588,l,{
+(286,596,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 252.01267;
 };
 }),
-(134,538,l,{
+(134,546,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 161.56505;
 };
 }),
-(286,0,l,{
+(286,-10,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -40906,89 +40865,89 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(389,-1,l,{
+(389,-5,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 17.98951;
 };
 }),
-(558,529,l),
-(570,577,l,{
+(558,521,l),
+(570,569,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 161.9268;
 };
 }),
-(583,529,l),
-(753,-1,l,{
+(583,521,l),
+(753,-5,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(825,-1,l,{
+(825,-5,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 17.95687;
 };
 }),
-(1046,686,l,{
+(1046,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(974,686,l,{
+(974,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 197.79382;
 };
 }),
-(796,118,l,{
+(796,114,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 191.11304;
 };
 }),
-(789,72,l,{
+(789,68,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 347.90524;
 };
 }),
-(781,118,l,{
+(781,114,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 342.20618;
 };
 }),
-(605,687,l,{
+(605,679,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(537,687,l,{
+(537,679,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 197.79382;
 };
 }),
-(359,118,l,{
+(359,114,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 192.75753;
 };
 }),
-(353,75,l,{
+(353,71,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 348.27489;
 };
 }),
-(347,118,l,{
+(347,114,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 342.13672;
 };
 }),
-(197,624,l,{
+(197,625,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 251.99584;
 };
 }),
-(132,602,l,{
+(132,603,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 162.03536;
 };
 }),
-(317,-1,l,{
+(317,-5,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -41018,7 +40977,7 @@ pos = (528,0);
 },
 {
 name = top;
-pos = (533,684);
+pos = (537,684);
 }
 );
 hints = (
@@ -41033,89 +40992,89 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(335,1,l,{
+(335,-5,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "17.98951";
 };
 }),
-(528,600,l),
-(538,641,l,{
+(528,594,l),
+(538,635,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "161.9268";
 };
 }),
-(548,600,l),
-(743,1,l,{
+(548,594,l),
+(743,-5,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(790,1,l,{
+(790,-5,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "17.95687";
 };
 }),
-(1012,686,l,{
+(1012,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(970,686,l,{
+(970,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "197.79382";
 };
 }),
-(779,91,l,{
+(779,85,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "191.11304";
 };
 }),
-(766,31,l,{
+(766,25,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "347.90524";
 };
 }),
-(753,91,l,{
+(753,85,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "342.20618";
 };
 }),
-(560,686,l,{
+(560,679,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(516,686,l,{
+(516,679,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "197.79382";
 };
 }),
-(323,91,l,{
+(323,85,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "192.75753";
 };
 }),
-(310,34,l,{
+(310,28,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "348.27489";
 };
 }),
-(298,91,l,{
+(298,85,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "342.13672";
 };
 }),
-(121,639,l,{
+(121,641,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "251.99584";
 };
 }),
-(86,626,l,{
+(86,628,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "162.03536";
 };
 }),
-(287,1,l,{
+(287,-5,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -41129,11 +41088,11 @@ width = 1038;
 anchors = (
 {
 name = bottom;
-pos = (486,0);
+pos = (485,0);
 },
 {
 name = top;
-pos = (486,684);
+pos = (485,684);
 }
 );
 hints = (
@@ -41149,89 +41108,89 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(375,0,l,{
+(374,-10,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "17.90008";
 };
 }),
-(482,370,l),
-(489,411,l,{
+(481,360,l),
+(488,401,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "161.91077";
 };
 }),
-(496,370,l),
-(610,0,l,{
+(495,360,l),
+(609,-10,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(774,0,l,{
+(773,-10,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "18.03429";
 };
 }),
-(989,684,l,{
+(988,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(809,684,l,{
+(808,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "197.23182";
 };
 }),
-(666,181,l,{
+(665,171,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "186.78897";
 };
 }),
-(694,107,l,{
+(693,97,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "350.53768";
 };
 }),
-(714,181,l,{
+(713,171,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "343.04811";
 };
 }),
-(563,684,l,{
+(562,674,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(417,684,l,{
+(416,674,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "197.23182";
 };
 }),
-(275,181,l,{
+(274,171,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "187.30576";
 };
 }),
-(301,107,l,{
+(300,97,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "354.14399";
 };
 }),
-(333,180,l,{
+(332,170,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "342.7185";
 };
 }),
-(214,586,l,{
+(213,586,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "252.01267";
 };
 }),
-(57,535,l,{
+(56,535,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "161.56505";
 };
 }),
-(218,0,l,{
+(217,-10,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -41239,7 +41198,7 @@ AngleInDegrees = "90";
 );
 }
 );
-width = 991;
+width = 990;
 },
 {
 anchors = (
@@ -41264,89 +41223,89 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(342,-1,l,{
+(342,-5,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "17.98951";
 };
 }),
-(511,536,l),
-(523,586,l,{
+(511,528,l),
+(523,578,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "161.9268";
 };
 }),
-(535,536,l),
-(705,-1,l,{
+(535,528,l),
+(705,-5,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(778,-1,l,{
+(778,-5,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "17.95687";
 };
 }),
-(999,686,l,{
+(999,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(926,686,l,{
+(926,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "197.79382";
 };
 }),
-(748,118,l,{
+(748,114,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "191.11304";
 };
 }),
-(741,72,l,{
+(741,68,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "347.90524";
 };
 }),
-(733,118,l,{
+(733,114,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "342.20618";
 };
 }),
-(557,687,l,{
+(557,679,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(490,687,l,{
+(490,679,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "197.79382";
 };
 }),
-(311,118,l,{
+(311,114,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "192.75753";
 };
 }),
-(305,75,l,{
+(305,71,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "348.27489";
 };
 }),
-(299,118,l,{
+(299,114,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "342.13672";
 };
 }),
-(142,620,l,{
+(142,619,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "251.99584";
 };
 }),
-(75,598,l,{
+(75,597,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "162.03536";
 };
 }),
-(269,-1,l,{
+(269,-5,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -41393,72 +41352,72 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(426,1,l,{
+(426,-5,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 17.98951;
 };
 }),
-(630,628,l,{
+(630,623,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 161.9268;
 };
 }),
-(834,1,l,{
+(834,-5,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(882,1,l,{
+(882,-5,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 17.95687;
 };
 }),
-(1104,685,l,{
+(1104,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(1061,685,l,{
+(1061,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 197.79382;
 };
 }),
-(870,91,l,{
+(870,85,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 191.11304;
 };
 }),
-(858,31,l,{
+(858,25,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 347.90524;
 };
 }),
-(845,91,l,{
+(845,85,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 342.20618;
 };
 }),
-(654,686,l,{
+(654,679,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(606,686,l,{
+(606,679,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 197.79382;
 };
 }),
-(415,91,l,{
+(415,85,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 192.75753;
 };
 }),
-(402,34,l,{
+(402,28,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 348.27489;
 };
 }),
-(389,91,l,{
+(389,85,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 342.11795;
 };
@@ -41468,12 +41427,12 @@ AngleInDegrees = 342.11795;
 AngleInDegrees = 248.96249;
 };
 }),
-(183,607,l,{
+(182,607,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 162.043;
 };
 }),
-(379,1,l,{
+(379,-5,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -41507,22 +41466,22 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(541,0,l,{
+(541,-10,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "17.90008";
 };
 }),
-(652,375,l,{
+(652,365,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "161.91077";
 };
 }),
-(770,0,l,{
+(770,-10,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(937,0,l,{
+(937,-10,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "18.03429";
 };
@@ -41537,42 +41496,42 @@ AngleInDegrees = "270";
 AngleInDegrees = "197.23182";
 };
 }),
-(829,191,l,{
+(829,181,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "186.78897";
 };
 }),
-(857,117,l,{
+(857,107,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "350.53768";
 };
 }),
-(877,191,l,{
+(877,181,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "343.04811";
 };
 }),
-(726,684,l,{
+(726,674,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(580,684,l,{
+(580,674,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "197.23182";
 };
 }),
-(438,191,l,{
+(438,181,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "187.30576";
 };
 }),
-(464,117,l,{
+(464,107,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "354.14399";
 };
 }),
-(496,190,l,{
+(496,180,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "342.7185";
 };
@@ -41582,12 +41541,12 @@ AngleInDegrees = "342.7185";
 AngleInDegrees = "252.01267";
 };
 }),
-(216,537,l,{
+(213,537,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "161.56505";
 };
 }),
-(384,0,l,{
+(384,-10,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -41621,87 +41580,87 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(428,-1,l,{
+(428,-5,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 17.98951;
 };
 }),
-(611,569,l,{
+(611,561,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 161.9268;
 };
 }),
-(796,-1,l,{
+(796,-5,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(864,-1,l,{
+(864,-5,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 17.95687;
 };
 }),
-(1088,685,l,{
+(1088,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(1014,685,l,{
+(1014,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 197.79382;
 };
 }),
-(837,123,l,{
+(837,119,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 191.11304;
 };
 }),
-(830,85,l,{
+(830,81,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 347.90524;
 };
 }),
-(822,123,l,{
+(822,119,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 342.20618;
 };
 }),
-(646,687,l,{
+(646,679,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(578,687,l,{
+(578,679,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 197.79382;
 };
 }),
-(400,125,l,{
+(400,121,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 192.75753;
 };
 }),
-(393,87,l,{
+(393,83,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 348.27489;
 };
 }),
-(387,125,l,{
+(387,121,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 342.11795;
 };
 }),
-(246,609,l,{
+(246,606,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 248.96249;
 };
 }),
-(179,587,l,{
+(178,584,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 162.043;
 };
 }),
-(356,-1,l,{
+(356,-5,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -41781,7 +41740,7 @@ shapes = (
 ref = W.ss01;
 },
 {
-pos = (485,0);
+pos = (489,0);
 ref = acutecomb.case;
 }
 );
@@ -41794,11 +41753,11 @@ shapes = (
 ref = W.ss01;
 },
 {
-pos = (405,0);
+pos = (404,0);
 ref = acutecomb.case;
 }
 );
-width = 991;
+width = 990;
 },
 {
 layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
@@ -41878,7 +41837,7 @@ shapes = (
 ref = W.ss01;
 },
 {
-pos = (375,0);
+pos = (379,0);
 ref = circumflexcomb.case;
 }
 );
@@ -41891,11 +41850,11 @@ shapes = (
 ref = W.ss01;
 },
 {
-pos = (254,3);
+pos = (253,3);
 ref = circumflexcomb.case;
 }
 );
-width = 991;
+width = 990;
 },
 {
 layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
@@ -41975,7 +41934,7 @@ shapes = (
 ref = W.ss01;
 },
 {
-pos = (323,17);
+pos = (327,17);
 ref = dieresiscomb.case;
 }
 );
@@ -41988,11 +41947,11 @@ shapes = (
 ref = W.ss01;
 },
 {
-pos = (229,16);
+pos = (228,16);
 ref = dieresiscomb.case;
 }
 );
-width = 991;
+width = 990;
 },
 {
 layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
@@ -42064,7 +42023,7 @@ shapes = (
 ref = W;
 },
 {
-pos = (480,0);
+pos = (477,0);
 ref = dotbelowcomb;
 }
 );
@@ -42077,7 +42036,7 @@ shapes = (
 ref = W;
 },
 {
-pos = (433,0);
+pos = (430,0);
 ref = dotbelowcomb;
 }
 );
@@ -42090,7 +42049,7 @@ shapes = (
 ref = W;
 },
 {
-pos = (456,0);
+pos = (458,0);
 ref = dotbelowcomb;
 }
 );
@@ -42162,7 +42121,7 @@ shapes = (
 ref = W.ss01;
 },
 {
-pos = (329,0);
+pos = (333,0);
 ref = gravecomb.case;
 }
 );
@@ -42175,11 +42134,11 @@ shapes = (
 ref = W.ss01;
 },
 {
-pos = (247,0);
+pos = (246,0);
 ref = gravecomb.case;
 }
 );
-width = 991;
+width = 990;
 },
 {
 layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
@@ -42922,7 +42881,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(144,1,l,{
+(144,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 30.13266;
 };
@@ -42957,12 +42916,12 @@ AngleInDegrees = 32.92671;
 AngleInDegrees = 32.92671;
 };
 }),
-(553,685,l,{
+(553,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(504,685,l,{
+(504,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 212.67527;
 };
@@ -42997,7 +42956,7 @@ AngleInDegrees = 210.06858;
 AngleInDegrees = 210.06858;
 };
 }),
-(99,1,l,{
+(99,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -43150,7 +43109,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(166,-2,l,{
+(166,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 30.13266;
 };
@@ -43185,12 +43144,12 @@ AngleInDegrees = 32.92671;
 AngleInDegrees = 32.92671;
 };
 }),
-(581,686,l,{
+(581,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(495,686,l,{
+(495,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 212.67527;
 };
@@ -43225,7 +43184,7 @@ AngleInDegrees = 210.06858;
 AngleInDegrees = 210.06858;
 };
 }),
-(82,-2,l,{
+(82,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -43422,12 +43381,12 @@ AngleInDegrees = 359.6193;
 AngleInDegrees = 29.35776;
 };
 }),
-(560,685,l,{
+(560,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(517,685,l,{
+(517,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 208.95376;
 };
@@ -44027,7 +43986,7 @@ AngleInDegrees = "331.686";
 AngleInDegrees = "238.67131";
 };
 }),
-(221,531,l,{
+(217,531,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "151.29749";
 };
@@ -44530,7 +44489,7 @@ shapes = (
 ref = Y;
 },
 {
-pos = (223,-1);
+pos = (220,-1);
 ref = dotbelowcomb;
 }
 );
@@ -44543,7 +44502,7 @@ shapes = (
 ref = Y;
 },
 {
-pos = (211,0);
+pos = (208,0);
 ref = dotbelowcomb;
 }
 );
@@ -44556,7 +44515,7 @@ shapes = (
 ref = Y;
 },
 {
-pos = (215,9);
+pos = (217,9);
 ref = dotbelowcomb;
 }
 );
@@ -44577,7 +44536,7 @@ shapes = (
 ref = Y.ss01;
 },
 {
-pos = (185,0);
+pos = (182,0);
 ref = dotbelowcomb;
 }
 );
@@ -44590,7 +44549,7 @@ shapes = (
 ref = Y.ss01;
 },
 {
-pos = (164,0);
+pos = (161,0);
 ref = dotbelowcomb;
 }
 );
@@ -44603,7 +44562,7 @@ shapes = (
 ref = Y.ss01;
 },
 {
-pos = (181,0);
+pos = (183,0);
 ref = dotbelowcomb;
 }
 );
@@ -46162,7 +46121,7 @@ shapes = (
 ref = Z;
 },
 {
-pos = (161,0);
+pos = (158,0);
 ref = dotbelowcomb;
 }
 );
@@ -46175,7 +46134,7 @@ shapes = (
 ref = Z;
 },
 {
-pos = (174,0);
+pos = (171,0);
 ref = dotbelowcomb;
 }
 );
@@ -46188,7 +46147,7 @@ shapes = (
 ref = Z;
 },
 {
-pos = (160,0);
+pos = (162,0);
 ref = dotbelowcomb;
 }
 );
@@ -46209,7 +46168,7 @@ shapes = (
 ref = Z.ss01;
 },
 {
-pos = (156,0);
+pos = (153,0);
 ref = dotbelowcomb;
 }
 );
@@ -46222,7 +46181,7 @@ shapes = (
 ref = Z.ss01;
 },
 {
-pos = (150,0);
+pos = (147,0);
 ref = dotbelowcomb;
 }
 );
@@ -46235,7 +46194,7 @@ shapes = (
 ref = Z.ss01;
 },
 {
-pos = (151,0);
+pos = (153,0);
 ref = dotbelowcomb;
 }
 );
@@ -46529,13 +46488,13 @@ AngleInDegrees = 90;
 (566,373,o),
 (566,483,cs),
 (566,598,o),
-(488,685,o),
-(373,685,cs,{
+(488,684,o),
+(373,684,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 269.73838;
 };
 }),
-(155,685,l,{
+(155,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -46546,17 +46505,17 @@ AngleInDegrees = 90;
 };
 }),
 (193,0,l),
-(193,649,l,{
+(193,648,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(369,649,ls,{
+(369,648,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(460,649,o),
+(460,648,o),
 (528,577,o),
 (528,483,cs,{
 "Letterink-NibData" = {
@@ -47033,13 +46992,13 @@ AngleInDegrees = 90;
 (594,397,o),
 (594,476,cs),
 (594,593,o),
-(512,686,o),
-(388,686,cs,{
+(512,684,o),
+(388,684,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 269.73838;
 };
 }),
-(161,686,l,{
+(161,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -47050,17 +47009,17 @@ AngleInDegrees = 90;
 };
 }),
 (233,0,l),
-(233,620,l,{
+(233,618,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(384,620,ls,{
+(384,618,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(465,620,o),
+(465,618,o),
 (522,559,o),
 (522,476,cs,{
 "Letterink-NibData" = {
@@ -47292,13 +47251,13 @@ AngleInDegrees = 90;
 (495,373,o),
 (495,483,cs),
 (495,598,o),
-(417,685,o),
-(302,685,cs,{
+(417,684,o),
+(302,684,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 269.73838;
 };
 }),
-(84,685,l,{
+(84,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -47309,17 +47268,17 @@ AngleInDegrees = 90;
 };
 }),
 (122,0,l),
-(122,649,l,{
+(122,648,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(298,649,ls,{
+(298,648,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(389,649,o),
+(389,648,o),
 (457,577,o),
 (457,483,cs,{
 "Letterink-NibData" = {
@@ -47782,13 +47741,13 @@ AngleInDegrees = 90;
 (512,397,o),
 (512,476,cs),
 (512,593,o),
-(430,686,o),
-(306,686,cs,{
+(430,684,o),
+(306,684,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 269.73838;
 };
 }),
-(80,686,l,{
+(80,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -47799,17 +47758,17 @@ AngleInDegrees = 90;
 };
 }),
 (152,0,l),
-(152,620,l,{
+(152,618,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(303,620,ls,{
+(303,618,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(383,620,o),
+(383,618,o),
 (440,559,o),
 (440,476,cs,{
 "Letterink-NibData" = {
@@ -48238,7 +48197,7 @@ AngleInDegrees = 90;
 {
 closed = 1;
 nodes = (
-(794,3,l),
+(794,0,l),
 (794,592,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
@@ -48249,7 +48208,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(629,3,l,{
+(629,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -48697,7 +48656,7 @@ AngleInDegrees = 90;
 {
 closed = 1;
 nodes = (
-(794,3,l),
+(794,0,l),
 (794,592,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
@@ -48708,7 +48667,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(629,3,l,{
+(629,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -50151,7 +50110,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (170,1);
+pos = (167,1);
 ref = dotbelowcomb;
 },
 {
@@ -50168,7 +50127,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (148,0);
+pos = (145,0);
 ref = dotbelowcomb;
 },
 {
@@ -50185,7 +50144,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (158,0);
+pos = (160,0);
 ref = dotbelowcomb;
 },
 {
@@ -50210,7 +50169,7 @@ shapes = (
 ref = a.ss01;
 },
 {
-pos = (133,0);
+pos = (130,0);
 ref = dotbelowcomb;
 },
 {
@@ -50227,7 +50186,7 @@ shapes = (
 ref = a.ss01;
 },
 {
-pos = (86,-12);
+pos = (83,-12);
 ref = dotbelowcomb;
 },
 {
@@ -50244,7 +50203,7 @@ shapes = (
 ref = a.ss01;
 },
 {
-pos = (112,0);
+pos = (114,0);
 ref = dotbelowcomb;
 },
 {
@@ -50653,7 +50612,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (70,10);
+pos = (70,0);
 ref = circumflexcomb;
 }
 );
@@ -50666,7 +50625,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (120,7);
+pos = (120,4);
 ref = circumflexcomb;
 }
 );
@@ -50704,7 +50663,7 @@ shapes = (
 ref = a.ss01;
 },
 {
-pos = (16,12);
+pos = (16,2);
 ref = circumflexcomb;
 }
 );
@@ -50717,7 +50676,7 @@ shapes = (
 ref = a.ss01;
 },
 {
-pos = (77,4);
+pos = (77,1);
 ref = circumflexcomb;
 }
 );
@@ -50750,7 +50709,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (80,10);
+pos = (80,0);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -50763,7 +50722,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (136,7);
+pos = (136,4);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -50797,7 +50756,7 @@ shapes = (
 ref = a.ss01;
 },
 {
-pos = (26,12);
+pos = (26,2);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -50810,7 +50769,7 @@ shapes = (
 ref = a.ss01;
 },
 {
-pos = (93,4);
+pos = (93,1);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -50830,7 +50789,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (170,1);
+pos = (167,1);
 ref = dotbelowcomb;
 },
 {
@@ -50847,11 +50806,11 @@ shapes = (
 ref = a;
 },
 {
-pos = (148,0);
+pos = (145,0);
 ref = dotbelowcomb;
 },
 {
-pos = (70,10);
+pos = (70,0);
 ref = circumflexcomb;
 }
 );
@@ -50864,11 +50823,11 @@ shapes = (
 ref = a;
 },
 {
-pos = (158,0);
+pos = (160,0);
 ref = dotbelowcomb;
 },
 {
-pos = (120,7);
+pos = (120,4);
 ref = circumflexcomb;
 }
 );
@@ -50889,7 +50848,7 @@ shapes = (
 ref = a.ss01;
 },
 {
-pos = (133,0);
+pos = (130,0);
 ref = dotbelowcomb;
 },
 {
@@ -50906,11 +50865,11 @@ shapes = (
 ref = a.ss01;
 },
 {
-pos = (86,-12);
+pos = (83,-12);
 ref = dotbelowcomb;
 },
 {
-pos = (16,12);
+pos = (16,2);
 ref = circumflexcomb;
 }
 );
@@ -50923,11 +50882,11 @@ shapes = (
 ref = a.ss01;
 },
 {
-pos = (112,0);
+pos = (114,0);
 ref = dotbelowcomb;
 },
 {
-pos = (77,4);
+pos = (77,1);
 ref = circumflexcomb;
 }
 );
@@ -50960,7 +50919,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (65,10);
+pos = (65,0);
 ref = circumflexcomb_gravecomb;
 }
 );
@@ -50973,7 +50932,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (125,7);
+pos = (125,4);
 ref = circumflexcomb_gravecomb;
 }
 );
@@ -51007,7 +50966,7 @@ shapes = (
 ref = a.ss01;
 },
 {
-pos = (11,12);
+pos = (11,2);
 ref = circumflexcomb_gravecomb;
 }
 );
@@ -51020,7 +50979,7 @@ shapes = (
 ref = a.ss01;
 },
 {
-pos = (82,4);
+pos = (82,1);
 ref = circumflexcomb_gravecomb;
 }
 );
@@ -51053,7 +51012,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (78,10);
+pos = (78,0);
 ref = circumflexcomb_hookabovecomb;
 }
 );
@@ -51066,7 +51025,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (136,7);
+pos = (136,4);
 ref = circumflexcomb_hookabovecomb;
 }
 );
@@ -51100,7 +51059,7 @@ shapes = (
 ref = a.ss01;
 },
 {
-pos = (24,12);
+pos = (24,2);
 ref = circumflexcomb_hookabovecomb;
 }
 );
@@ -51113,7 +51072,7 @@ shapes = (
 ref = a.ss01;
 },
 {
-pos = (93,4);
+pos = (93,1);
 ref = circumflexcomb_hookabovecomb;
 }
 );
@@ -51146,7 +51105,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (68,10);
+pos = (68,0);
 ref = circumflexcomb_tildecomb;
 }
 );
@@ -51159,7 +51118,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (79,7);
+pos = (79,4);
 ref = circumflexcomb_tildecomb;
 }
 );
@@ -51193,7 +51152,7 @@ shapes = (
 ref = a.ss01;
 },
 {
-pos = (14,12);
+pos = (14,2);
 ref = circumflexcomb_tildecomb;
 }
 );
@@ -51206,7 +51165,7 @@ shapes = (
 ref = a.ss01;
 },
 {
-pos = (36,4);
+pos = (36,1);
 ref = circumflexcomb_tildecomb;
 }
 );
@@ -51638,7 +51597,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (170,1);
+pos = (167,1);
 ref = dotbelowcomb;
 }
 );
@@ -51651,7 +51610,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (148,0);
+pos = (145,0);
 ref = dotbelowcomb;
 }
 );
@@ -51664,7 +51623,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (158,0);
+pos = (160,0);
 ref = dotbelowcomb;
 }
 );
@@ -51685,7 +51644,7 @@ shapes = (
 ref = a.ss01;
 },
 {
-pos = (133,0);
+pos = (130,0);
 ref = dotbelowcomb;
 }
 );
@@ -51698,7 +51657,7 @@ shapes = (
 ref = a.ss01;
 },
 {
-pos = (86,-12);
+pos = (83,-12);
 ref = dotbelowcomb;
 }
 );
@@ -51711,7 +51670,7 @@ shapes = (
 ref = a.ss01;
 },
 {
-pos = (112,0);
+pos = (114,0);
 ref = dotbelowcomb;
 }
 );
@@ -53588,7 +53547,7 @@ shapes = (
 ref = b;
 },
 {
-pos = (156,0);
+pos = (153,0);
 ref = dotbelowcomb;
 }
 );
@@ -53601,7 +53560,7 @@ shapes = (
 ref = b;
 },
 {
-pos = (144,0);
+pos = (141,0);
 ref = dotbelowcomb;
 }
 );
@@ -53614,7 +53573,7 @@ shapes = (
 ref = b;
 },
 {
-pos = (153,0);
+pos = (155,0);
 ref = dotbelowcomb;
 }
 );
@@ -54640,7 +54599,7 @@ shapes = (
 ref = c;
 },
 {
-pos = (50,12);
+pos = (50,2);
 ref = circumflexcomb;
 }
 );
@@ -54653,7 +54612,7 @@ shapes = (
 ref = c;
 },
 {
-pos = (118,10);
+pos = (118,7);
 ref = circumflexcomb;
 }
 );
@@ -54691,7 +54650,7 @@ shapes = (
 ref = c.ss01;
 },
 {
-pos = (49,12);
+pos = (49,2);
 ref = circumflexcomb;
 }
 );
@@ -54704,7 +54663,7 @@ shapes = (
 ref = c.ss01;
 },
 {
-pos = (117,10);
+pos = (117,7);
 ref = circumflexcomb;
 }
 );
@@ -55582,7 +55541,7 @@ shapes = (
 ref = d;
 },
 {
-pos = (165,0);
+pos = (162,0);
 ref = dotbelowcomb;
 }
 );
@@ -55595,7 +55554,7 @@ shapes = (
 ref = d;
 },
 {
-pos = (126,0);
+pos = (123,0);
 ref = dotbelowcomb;
 }
 );
@@ -55608,7 +55567,7 @@ shapes = (
 ref = d;
 },
 {
-pos = (160,0);
+pos = (162,0);
 ref = dotbelowcomb;
 }
 );
@@ -55629,7 +55588,7 @@ shapes = (
 ref = d.ss01;
 },
 {
-pos = (154,0);
+pos = (151,0);
 ref = dotbelowcomb;
 }
 );
@@ -55642,7 +55601,7 @@ shapes = (
 ref = d.ss01;
 },
 {
-pos = (127,0);
+pos = (124,0);
 ref = dotbelowcomb;
 }
 );
@@ -55655,7 +55614,7 @@ shapes = (
 ref = d.ss01;
 },
 {
-pos = (159,-8);
+pos = (161,-8);
 ref = dotbelowcomb;
 }
 );
@@ -57309,7 +57268,7 @@ shapes = (
 ref = e;
 },
 {
-pos = (43,12);
+pos = (43,2);
 ref = circumflexcomb;
 }
 );
@@ -57322,7 +57281,7 @@ shapes = (
 ref = e;
 },
 {
-pos = (92,3);
+pos = (92,0);
 ref = circumflexcomb;
 }
 );
@@ -57360,7 +57319,7 @@ shapes = (
 ref = e.ss01;
 },
 {
-pos = (36,12);
+pos = (36,2);
 ref = circumflexcomb;
 }
 );
@@ -57373,7 +57332,7 @@ shapes = (
 ref = e.ss01;
 },
 {
-pos = (107,7);
+pos = (107,4);
 ref = circumflexcomb;
 }
 );
@@ -57406,7 +57365,7 @@ shapes = (
 ref = e;
 },
 {
-pos = (53,12);
+pos = (53,2);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -57419,7 +57378,7 @@ shapes = (
 ref = e;
 },
 {
-pos = (108,3);
+pos = (108,0);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -57453,7 +57412,7 @@ shapes = (
 ref = e.ss01;
 },
 {
-pos = (46,12);
+pos = (46,2);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -57466,7 +57425,7 @@ shapes = (
 ref = e.ss01;
 },
 {
-pos = (123,7);
+pos = (123,4);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -57531,7 +57490,7 @@ shapes = (
 ref = e;
 },
 {
-pos = (175,-5);
+pos = (172,-5);
 ref = dotbelowcomb;
 },
 {
@@ -57548,11 +57507,11 @@ shapes = (
 ref = e;
 },
 {
-pos = (147,-12);
+pos = (144,-12);
 ref = dotbelowcomb;
 },
 {
-pos = (43,12);
+pos = (43,2);
 ref = circumflexcomb;
 }
 );
@@ -57565,11 +57524,11 @@ shapes = (
 ref = e;
 },
 {
-pos = (153,3);
+pos = (155,3);
 ref = dotbelowcomb;
 },
 {
-pos = (92,3);
+pos = (92,0);
 ref = circumflexcomb;
 }
 );
@@ -57590,7 +57549,7 @@ shapes = (
 ref = e.ss01;
 },
 {
-pos = (178,-13);
+pos = (175,-13);
 ref = dotbelowcomb;
 },
 {
@@ -57607,11 +57566,11 @@ shapes = (
 ref = e.ss01;
 },
 {
-pos = (145,-12);
+pos = (142,-12);
 ref = dotbelowcomb;
 },
 {
-pos = (36,12);
+pos = (36,2);
 ref = circumflexcomb;
 }
 );
@@ -57624,11 +57583,11 @@ shapes = (
 ref = e.ss01;
 },
 {
-pos = (162,-3);
+pos = (164,-3);
 ref = dotbelowcomb;
 },
 {
-pos = (107,7);
+pos = (107,4);
 ref = circumflexcomb;
 }
 );
@@ -57661,7 +57620,7 @@ shapes = (
 ref = e;
 },
 {
-pos = (38,12);
+pos = (38,2);
 ref = circumflexcomb_gravecomb;
 }
 );
@@ -57674,7 +57633,7 @@ shapes = (
 ref = e;
 },
 {
-pos = (97,3);
+pos = (97,0);
 ref = circumflexcomb_gravecomb;
 }
 );
@@ -57708,7 +57667,7 @@ shapes = (
 ref = e.ss01;
 },
 {
-pos = (31,12);
+pos = (31,2);
 ref = circumflexcomb_gravecomb;
 }
 );
@@ -57721,7 +57680,7 @@ shapes = (
 ref = e.ss01;
 },
 {
-pos = (112,7);
+pos = (112,4);
 ref = circumflexcomb_gravecomb;
 }
 );
@@ -57754,7 +57713,7 @@ shapes = (
 ref = e;
 },
 {
-pos = (51,12);
+pos = (51,2);
 ref = circumflexcomb_hookabovecomb;
 }
 );
@@ -57767,7 +57726,7 @@ shapes = (
 ref = e;
 },
 {
-pos = (108,3);
+pos = (108,0);
 ref = circumflexcomb_hookabovecomb;
 }
 );
@@ -57801,7 +57760,7 @@ shapes = (
 ref = e.ss01;
 },
 {
-pos = (44,12);
+pos = (44,2);
 ref = circumflexcomb_hookabovecomb;
 }
 );
@@ -57814,7 +57773,7 @@ shapes = (
 ref = e.ss01;
 },
 {
-pos = (123,7);
+pos = (123,4);
 ref = circumflexcomb_hookabovecomb;
 }
 );
@@ -57847,7 +57806,7 @@ shapes = (
 ref = e;
 },
 {
-pos = (41,12);
+pos = (41,2);
 ref = circumflexcomb_tildecomb;
 }
 );
@@ -57860,7 +57819,7 @@ shapes = (
 ref = e;
 },
 {
-pos = (51,3);
+pos = (51,0);
 ref = circumflexcomb_tildecomb;
 }
 );
@@ -57894,7 +57853,7 @@ shapes = (
 ref = e.ss01;
 },
 {
-pos = (34,12);
+pos = (34,2);
 ref = circumflexcomb_tildecomb;
 }
 );
@@ -57907,7 +57866,7 @@ shapes = (
 ref = e.ss01;
 },
 {
-pos = (66,7);
+pos = (66,4);
 ref = circumflexcomb_tildecomb;
 }
 );
@@ -58214,7 +58173,7 @@ shapes = (
 ref = e;
 },
 {
-pos = (175,-5);
+pos = (172,-5);
 ref = dotbelowcomb;
 }
 );
@@ -58227,7 +58186,7 @@ shapes = (
 ref = e;
 },
 {
-pos = (147,-12);
+pos = (144,-12);
 ref = dotbelowcomb;
 }
 );
@@ -58240,7 +58199,7 @@ shapes = (
 ref = e;
 },
 {
-pos = (153,3);
+pos = (155,3);
 ref = dotbelowcomb;
 }
 );
@@ -58261,7 +58220,7 @@ shapes = (
 ref = e.ss01;
 },
 {
-pos = (178,-13);
+pos = (175,-13);
 ref = dotbelowcomb;
 }
 );
@@ -58274,7 +58233,7 @@ shapes = (
 ref = e.ss01;
 },
 {
-pos = (145,-12);
+pos = (142,-12);
 ref = dotbelowcomb;
 }
 );
@@ -58287,7 +58246,7 @@ shapes = (
 ref = e.ss01;
 },
 {
-pos = (162,-3);
+pos = (164,-3);
 ref = dotbelowcomb;
 }
 );
@@ -59536,7 +59495,7 @@ width = 300;
 anchors = (
 {
 name = bottom;
-pos = (157,10);
+pos = (138,0);
 },
 {
 name = top;
@@ -59548,7 +59507,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(229,1,l),
+(229,0,l),
 (229,551,ls),
 (229,578,o),
 (244,599,o),
@@ -59583,7 +59542,7 @@ AngleInDegrees = "270";
 AngleInDegrees = "180";
 };
 }),
-(64,1,l,{
+(64,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -60997,7 +60956,7 @@ shapes = (
 ref = g;
 },
 {
-pos = (59,12);
+pos = (59,2);
 ref = circumflexcomb;
 }
 );
@@ -61010,7 +60969,7 @@ shapes = (
 ref = g;
 },
 {
-pos = (133,7);
+pos = (133,4);
 ref = circumflexcomb;
 }
 );
@@ -61048,7 +61007,7 @@ shapes = (
 ref = g.ss01;
 },
 {
-pos = (35,12);
+pos = (35,2);
 ref = circumflexcomb;
 }
 );
@@ -61061,7 +61020,7 @@ shapes = (
 ref = g.ss01;
 },
 {
-pos = (102,10);
+pos = (102,7);
 ref = circumflexcomb;
 }
 );
@@ -61433,7 +61392,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(215,3,l),
+(215,0,l),
 (215,727,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
@@ -61444,7 +61403,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(50,3,l,{
+(50,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -62165,7 +62124,7 @@ shapes = (
 ref = h;
 },
 {
-pos = (179,0);
+pos = (176,0);
 ref = dotbelowcomb;
 }
 );
@@ -62178,7 +62137,7 @@ shapes = (
 ref = h;
 },
 {
-pos = (176,0);
+pos = (173,0);
 ref = dotbelowcomb;
 }
 );
@@ -62191,7 +62150,7 @@ shapes = (
 ref = h;
 },
 {
-pos = (176,0);
+pos = (178,0);
 ref = dotbelowcomb;
 }
 );
@@ -62211,7 +62170,7 @@ shapes = (
 ref = h.ss01;
 },
 {
-pos = (183,0);
+pos = (180,0);
 ref = dotbelowcomb;
 }
 );
@@ -62224,7 +62183,7 @@ shapes = (
 ref = h.ss01;
 },
 {
-pos = (154,0);
+pos = (151,0);
 ref = dotbelowcomb;
 }
 );
@@ -62237,7 +62196,7 @@ shapes = (
 ref = h.ss01;
 },
 {
-pos = (175,0);
+pos = (177,0);
 ref = dotbelowcomb;
 }
 );
@@ -63478,7 +63437,7 @@ shapes = (
 ref = i;
 },
 {
-pos = (41,0);
+pos = (38,0);
 ref = dotbelowcomb;
 }
 );
@@ -63491,7 +63450,7 @@ shapes = (
 ref = i;
 },
 {
-pos = (86,0);
+pos = (83,0);
 ref = dotbelowcomb;
 }
 );
@@ -63504,7 +63463,7 @@ shapes = (
 ref = i;
 },
 {
-pos = (46,0);
+pos = (48,0);
 ref = dotbelowcomb;
 }
 );
@@ -63525,7 +63484,7 @@ shapes = (
 ref = i.ss01;
 },
 {
-pos = (-12,0);
+pos = (-15,0);
 ref = dotbelowcomb;
 }
 );
@@ -63538,7 +63497,7 @@ shapes = (
 ref = i.ss01;
 },
 {
-pos = (12,0);
+pos = (9,0);
 ref = dotbelowcomb;
 }
 );
@@ -63551,7 +63510,7 @@ shapes = (
 ref = i.ss01;
 },
 {
-pos = (-7,0);
+pos = (-5,0);
 ref = dotbelowcomb;
 }
 );
@@ -67468,7 +67427,7 @@ shapes = (
 ref = k;
 },
 {
-pos = (137,-4);
+pos = (134,-4);
 ref = dotbelowcomb;
 }
 );
@@ -67481,7 +67440,7 @@ shapes = (
 ref = k;
 },
 {
-pos = (159,0);
+pos = (156,0);
 ref = dotbelowcomb;
 }
 );
@@ -67494,7 +67453,7 @@ shapes = (
 ref = k;
 },
 {
-pos = (139,-2);
+pos = (141,-2);
 ref = dotbelowcomb;
 }
 );
@@ -68454,7 +68413,7 @@ shapes = (
 ref = l;
 },
 {
-pos = (35,0);
+pos = (32,0);
 ref = dotbelowcomb;
 }
 );
@@ -68467,7 +68426,7 @@ shapes = (
 ref = l;
 },
 {
-pos = (79,-12);
+pos = (76,-12);
 ref = dotbelowcomb;
 }
 );
@@ -68480,7 +68439,7 @@ shapes = (
 ref = l;
 },
 {
-pos = (45,-4);
+pos = (47,-4);
 ref = dotbelowcomb;
 }
 );
@@ -68499,7 +68458,7 @@ shapes = (
 ref = l.ss01;
 },
 {
-pos = (-10,0);
+pos = (-13,0);
 ref = dotbelowcomb;
 }
 );
@@ -68512,7 +68471,7 @@ shapes = (
 ref = l.ss01;
 },
 {
-pos = (13,0);
+pos = (10,0);
 ref = dotbelowcomb;
 }
 );
@@ -68525,7 +68484,7 @@ shapes = (
 ref = l.ss01;
 },
 {
-pos = (-7,-1);
+pos = (-5,-1);
 ref = dotbelowcomb;
 }
 );
@@ -69091,7 +69050,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(467,-1,l),
+(467,0,l),
 (467,356,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 27.18111;
@@ -69130,7 +69089,7 @@ AngleInDegrees = 90;
 AngleInDegrees = 180;
 };
 }),
-(395,-1,l,{
+(395,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -69477,7 +69436,7 @@ ref = stem_lc_short;
 {
 closed = 1;
 nodes = (
-(467,-1,l),
+(467,0,l),
 (467,356,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "27.18111";
@@ -69516,7 +69475,7 @@ AngleInDegrees = "90";
 AngleInDegrees = "180";
 };
 }),
-(395,-1,l,{
+(395,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -69683,7 +69642,7 @@ shapes = (
 ref = m;
 },
 {
-pos = (320,1);
+pos = (317,1);
 ref = dotbelowcomb;
 }
 );
@@ -69696,7 +69655,7 @@ shapes = (
 ref = m;
 },
 {
-pos = (313,0);
+pos = (310,0);
 ref = dotbelowcomb;
 }
 );
@@ -69709,7 +69668,7 @@ shapes = (
 ref = m;
 },
 {
-pos = (316,0);
+pos = (318,0);
 ref = dotbelowcomb;
 }
 );
@@ -69729,7 +69688,7 @@ shapes = (
 ref = m.ss01;
 },
 {
-pos = (321,0);
+pos = (318,0);
 ref = dotbelowcomb;
 }
 );
@@ -69742,7 +69701,7 @@ shapes = (
 ref = m.ss01;
 },
 {
-pos = (320,0);
+pos = (317,0);
 ref = dotbelowcomb;
 }
 );
@@ -69755,7 +69714,7 @@ shapes = (
 ref = m.ss01;
 },
 {
-pos = (312,0);
+pos = (314,0);
 ref = dotbelowcomb;
 }
 );
@@ -70391,7 +70350,7 @@ shapes = (
 ref = n;
 },
 {
-pos = (203,0);
+pos = (200,0);
 ref = dotbelowcomb;
 }
 );
@@ -70404,7 +70363,7 @@ shapes = (
 ref = n;
 },
 {
-pos = (200,0);
+pos = (197,0);
 ref = dotbelowcomb;
 }
 );
@@ -70417,7 +70376,7 @@ shapes = (
 ref = n;
 },
 {
-pos = (184,0);
+pos = (186,0);
 ref = dotbelowcomb;
 }
 );
@@ -70438,7 +70397,7 @@ shapes = (
 ref = n.ss01;
 },
 {
-pos = (190,0);
+pos = (187,0);
 ref = dotbelowcomb;
 }
 );
@@ -70451,7 +70410,7 @@ shapes = (
 ref = n.ss01;
 },
 {
-pos = (176,0);
+pos = (173,0);
 ref = dotbelowcomb;
 }
 );
@@ -70464,7 +70423,7 @@ shapes = (
 ref = n.ss01;
 },
 {
-pos = (191,0);
+pos = (193,0);
 ref = dotbelowcomb;
 }
 );
@@ -71308,7 +71267,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(150,-1,l),
+(150,0,l),
 (150,329,l),
 (190,404,o),
 (252,445,o),
@@ -71374,7 +71333,7 @@ AngleInDegrees = "270";
 AngleInDegrees = 180;
 };
 }),
-(78,-1,l,{
+(78,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -71845,7 +71804,7 @@ shapes = (
 ref = o;
 },
 {
-pos = (58,17);
+pos = (58,7);
 ref = circumflexcomb;
 }
 );
@@ -71858,7 +71817,7 @@ shapes = (
 ref = o;
 },
 {
-pos = (120,7);
+pos = (120,4);
 ref = circumflexcomb;
 }
 );
@@ -71896,7 +71855,7 @@ shapes = (
 ref = o;
 },
 {
-pos = (68,17);
+pos = (68,7);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -71909,7 +71868,7 @@ shapes = (
 ref = o;
 },
 {
-pos = (136,7);
+pos = (136,4);
 ref = circumflexcomb_acutecomb;
 }
 );
@@ -71930,7 +71889,7 @@ shapes = (
 ref = o;
 },
 {
-pos = (179,-6);
+pos = (176,-6);
 ref = dotbelowcomb;
 },
 {
@@ -71947,11 +71906,11 @@ shapes = (
 ref = o;
 },
 {
-pos = (162,-12);
+pos = (159,-12);
 ref = dotbelowcomb;
 },
 {
-pos = (58,17);
+pos = (58,7);
 ref = circumflexcomb;
 }
 );
@@ -71964,11 +71923,11 @@ shapes = (
 ref = o;
 },
 {
-pos = (172,-1);
+pos = (174,-1);
 ref = dotbelowcomb;
 },
 {
-pos = (120,7);
+pos = (120,4);
 ref = circumflexcomb;
 }
 );
@@ -72002,7 +71961,7 @@ shapes = (
 ref = o;
 },
 {
-pos = (53,17);
+pos = (53,7);
 ref = circumflexcomb_gravecomb;
 }
 );
@@ -72015,7 +71974,7 @@ shapes = (
 ref = o;
 },
 {
-pos = (125,7);
+pos = (125,4);
 ref = circumflexcomb_gravecomb;
 }
 );
@@ -72049,7 +72008,7 @@ shapes = (
 ref = o;
 },
 {
-pos = (66,17);
+pos = (66,7);
 ref = circumflexcomb_hookabovecomb;
 }
 );
@@ -72062,7 +72021,7 @@ shapes = (
 ref = o;
 },
 {
-pos = (136,7);
+pos = (136,4);
 ref = circumflexcomb_hookabovecomb;
 }
 );
@@ -72096,7 +72055,7 @@ shapes = (
 ref = o;
 },
 {
-pos = (56,17);
+pos = (56,7);
 ref = circumflexcomb_tildecomb;
 }
 );
@@ -72109,7 +72068,7 @@ shapes = (
 ref = o;
 },
 {
-pos = (79,7);
+pos = (79,4);
 ref = circumflexcomb_tildecomb;
 }
 );
@@ -72395,7 +72354,7 @@ shapes = (
 ref = o;
 },
 {
-pos = (179,-6);
+pos = (176,-6);
 ref = dotbelowcomb;
 }
 );
@@ -72408,7 +72367,7 @@ shapes = (
 ref = o;
 },
 {
-pos = (162,-12);
+pos = (159,-12);
 ref = dotbelowcomb;
 }
 );
@@ -72421,7 +72380,7 @@ shapes = (
 ref = o;
 },
 {
-pos = (172,-1);
+pos = (174,-1);
 ref = dotbelowcomb;
 }
 );
@@ -72638,7 +72597,7 @@ shapes = (
 ref = ohorn;
 },
 {
-pos = (179,-6);
+pos = (176,-6);
 ref = dotbelowcomb;
 }
 );
@@ -72651,7 +72610,7 @@ shapes = (
 ref = ohorn;
 },
 {
-pos = (162,-12);
+pos = (159,-12);
 ref = dotbelowcomb;
 }
 );
@@ -72664,7 +72623,7 @@ shapes = (
 ref = ohorn;
 },
 {
-pos = (172,-1);
+pos = (174,-1);
 ref = dotbelowcomb;
 }
 );
@@ -74411,7 +74370,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(110,-251,l),
+(110,-260,l),
 (110,346,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 6.70984;
@@ -74428,7 +74387,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(75,-251,l,{
+(75,-260,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -74458,7 +74417,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(212,-260,l),
+(209,-260,l),
 (209,390,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 7.53945;
@@ -74505,14 +74464,14 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(139,-257,l),
+(139,-260,l),
 (139,346,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 6.70984;
 };
 }),
 (136,440,l),
-(139,727,l,{
+(136,727,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
@@ -74522,7 +74481,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(70,-257,l,{
+(70,-260,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -75127,7 +75086,7 @@ shapes = (
 ref = r;
 },
 {
-pos = (-3,0);
+pos = (-6,0);
 ref = dotbelowcomb;
 }
 );
@@ -75140,7 +75099,7 @@ shapes = (
 ref = r;
 },
 {
-pos = (12,0);
+pos = (9,0);
 ref = dotbelowcomb;
 }
 );
@@ -75153,6 +75112,7 @@ shapes = (
 ref = r;
 },
 {
+pos = (2,0);
 ref = dotbelowcomb;
 }
 );
@@ -75171,7 +75131,7 @@ shapes = (
 ref = r;
 },
 {
-pos = (-3,0);
+pos = (-6,0);
 ref = dotbelowcomb;
 },
 {
@@ -75188,7 +75148,7 @@ shapes = (
 ref = r;
 },
 {
-pos = (12,0);
+pos = (9,0);
 ref = dotbelowcomb;
 },
 {
@@ -75205,6 +75165,7 @@ shapes = (
 ref = r;
 },
 {
+pos = (2,0);
 ref = dotbelowcomb;
 },
 {
@@ -75936,7 +75897,7 @@ shapes = (
 ref = s;
 },
 {
-pos = (3,20);
+pos = (3,10);
 ref = circumflexcomb;
 }
 );
@@ -75949,7 +75910,7 @@ shapes = (
 ref = s;
 },
 {
-pos = (49,10);
+pos = (49,7);
 ref = circumflexcomb;
 }
 );
@@ -76072,7 +76033,7 @@ shapes = (
 ref = s;
 },
 {
-pos = (105,-2);
+pos = (102,-2);
 ref = dotbelowcomb;
 }
 );
@@ -76085,7 +76046,7 @@ shapes = (
 ref = s;
 },
 {
-pos = (108,-16);
+pos = (105,-16);
 ref = dotbelowcomb;
 }
 );
@@ -76098,7 +76059,7 @@ shapes = (
 ref = s;
 },
 {
-pos = (103,-5);
+pos = (105,-5);
 ref = dotbelowcomb;
 }
 );
@@ -76119,7 +76080,7 @@ shapes = (
 ref = s;
 },
 {
-pos = (105,-2);
+pos = (102,-2);
 ref = dotbelowcomb;
 },
 {
@@ -76136,7 +76097,7 @@ shapes = (
 ref = s;
 },
 {
-pos = (108,-16);
+pos = (105,-16);
 ref = dotbelowcomb;
 },
 {
@@ -76153,7 +76114,7 @@ shapes = (
 ref = s;
 },
 {
-pos = (103,-5);
+pos = (105,-5);
 ref = dotbelowcomb;
 },
 {
@@ -76259,62 +76220,62 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(530,-12,o),
-(605,67,o),
-(605,182,cs),
-(605,261,o),
-(567,309,o),
-(520,340,cs),
-(445,390,o),
-(416,388,o),
-(416,393,cs),
-(416,397,o),
-(433,398,o),
-(481,440,cs),
-(502,459,o),
-(531,504,o),
-(531,569,cs),
-(531,684,o),
-(442,756,o),
-(287,756,cs),
-(149,756,o),
-(50,654,o),
-(50,511,c),
-(50,2,l,{
+(530,-14,o),
+(605,65,o),
+(605,180,cs),
+(605,259,o),
+(567,307,o),
+(520,338,cs),
+(445,388,o),
+(416,386,o),
+(416,391,cs),
+(416,395,o),
+(433,396,o),
+(481,438,cs),
+(502,457,o),
+(531,502,o),
+(531,567,cs),
+(531,682,o),
+(442,754,o),
+(287,754,cs),
+(149,754,o),
+(50,652,o),
+(50,509,c),
+(50,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(214,2,l),
-(214,511,l),
-(215,569,o),
-(239,597,o),
-(299,597,cs),
-(333,597,o),
-(371,588,o),
-(371,556,cs),
-(371,536,o),
-(363,525,o),
-(325,489,cs),
-(289,454,o),
-(274,422,o),
-(274,389,cs),
-(274,356,o),
-(312,308,o),
-(366,272,cs),
-(422,234,o),
-(440,209,o),
-(440,182,cs),
-(440,153,o),
-(425,134,o),
-(396,133,cs),
-(374,132,o),
-(332,146,o),
-(314,164,c),
-(231,50,l),
-(272,6,o),
-(340,-17,o),
-(411,-15,cs)
+(214,0,l),
+(214,509,l),
+(215,567,o),
+(239,595,o),
+(299,595,cs),
+(333,595,o),
+(371,586,o),
+(371,554,cs),
+(371,534,o),
+(363,523,o),
+(325,487,cs),
+(289,452,o),
+(274,420,o),
+(274,387,cs),
+(274,354,o),
+(312,306,o),
+(366,270,cs),
+(422,232,o),
+(440,207,o),
+(440,180,cs),
+(440,151,o),
+(425,132,o),
+(396,131,cs),
+(374,130,o),
+(332,144,o),
+(314,162,c),
+(231,48,l),
+(272,4,o),
+(340,-19,o),
+(411,-17,cs)
 );
 }
 );
@@ -77742,7 +77703,7 @@ shapes = (
 ref = t;
 },
 {
-pos = (93,0);
+pos = (90,0);
 ref = dotbelowcomb;
 }
 );
@@ -77755,7 +77716,7 @@ shapes = (
 ref = t;
 },
 {
-pos = (94,-12);
+pos = (91,-12);
 ref = dotbelowcomb;
 }
 );
@@ -77768,7 +77729,7 @@ shapes = (
 ref = t;
 },
 {
-pos = (90,0);
+pos = (92,0);
 ref = dotbelowcomb;
 }
 );
@@ -77789,7 +77750,7 @@ shapes = (
 ref = t.ss01;
 },
 {
-pos = (104,0);
+pos = (101,0);
 ref = dotbelowcomb;
 }
 );
@@ -77802,7 +77763,7 @@ shapes = (
 ref = t.ss01;
 },
 {
-pos = (124,-10);
+pos = (121,-10);
 ref = dotbelowcomb;
 }
 );
@@ -77815,7 +77776,7 @@ shapes = (
 ref = t.ss01;
 },
 {
-pos = (101,0);
+pos = (103,0);
 ref = dotbelowcomb;
 }
 );
@@ -78690,7 +78651,7 @@ shapes = (
 ref = u;
 },
 {
-pos = (67,0);
+pos = (67,-10);
 ref = circumflexcomb;
 }
 );
@@ -78703,7 +78664,7 @@ shapes = (
 ref = u;
 },
 {
-pos = (115,3);
+pos = (115,0);
 ref = circumflexcomb;
 }
 );
@@ -78741,7 +78702,7 @@ shapes = (
 ref = u.ss01;
 },
 {
-pos = (60,0);
+pos = (60,-10);
 ref = circumflexcomb;
 }
 );
@@ -78754,7 +78715,7 @@ shapes = (
 ref = u.ss01;
 },
 {
-pos = (116,3);
+pos = (116,0);
 ref = circumflexcomb;
 }
 );
@@ -79521,7 +79482,7 @@ shapes = (
 ref = u;
 },
 {
-pos = (178,0);
+pos = (175,0);
 ref = dotbelowcomb;
 }
 );
@@ -79534,7 +79495,7 @@ shapes = (
 ref = u;
 },
 {
-pos = (145,0);
+pos = (142,0);
 ref = dotbelowcomb;
 }
 );
@@ -79547,7 +79508,7 @@ shapes = (
 ref = u;
 },
 {
-pos = (165,0);
+pos = (167,0);
 ref = dotbelowcomb;
 }
 );
@@ -79568,7 +79529,7 @@ shapes = (
 ref = u.ss01;
 },
 {
-pos = (152,-2);
+pos = (149,-2);
 ref = dotbelowcomb;
 }
 );
@@ -79581,7 +79542,7 @@ shapes = (
 ref = u.ss01;
 },
 {
-pos = (119,0);
+pos = (116,0);
 ref = dotbelowcomb;
 }
 );
@@ -79594,7 +79555,7 @@ shapes = (
 ref = u.ss01;
 },
 {
-pos = (158,0);
+pos = (160,0);
 ref = dotbelowcomb;
 }
 );
@@ -79994,7 +79955,7 @@ shapes = (
 ref = uhorn;
 },
 {
-pos = (178,0);
+pos = (175,0);
 ref = dotbelowcomb;
 }
 );
@@ -80007,7 +79968,7 @@ shapes = (
 ref = uhorn;
 },
 {
-pos = (145,0);
+pos = (142,0);
 ref = dotbelowcomb;
 }
 );
@@ -80020,7 +79981,7 @@ shapes = (
 ref = uhorn;
 },
 {
-pos = (165,0);
+pos = (167,0);
 ref = dotbelowcomb;
 }
 );
@@ -80041,7 +80002,7 @@ shapes = (
 ref = uhorn.ss01;
 },
 {
-pos = (152,-2);
+pos = (149,-2);
 ref = dotbelowcomb;
 }
 );
@@ -80054,7 +80015,7 @@ shapes = (
 ref = uhorn.ss01;
 },
 {
-pos = (119,0);
+pos = (116,0);
 ref = dotbelowcomb;
 }
 );
@@ -80067,7 +80028,7 @@ shapes = (
 ref = uhorn.ss01;
 },
 {
-pos = (158,0);
+pos = (160,0);
 ref = dotbelowcomb;
 }
 );
@@ -81270,7 +81231,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(365,1,l,{
+(365,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 20.07343;
 };
@@ -81285,12 +81246,12 @@ AngleInDegrees = 270;
 AngleInDegrees = 199.97125;
 };
 }),
-(262,142,l,{
+(262,141,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 339.29306;
 };
 }),
-(297,143,l,{
+(297,142,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 339.29306;
 };
@@ -81319,7 +81280,7 @@ AngleInDegrees = 105.9454;
 AngleInDegrees = 159.29096;
 };
 }),
-(195,1,l,{
+(195,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -81345,7 +81306,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(302,-1,l,{
+(302,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 20.39096;
 };
@@ -81360,12 +81321,12 @@ AngleInDegrees = 270;
 AngleInDegrees = 200.48449;
 };
 }),
-(256,58,l,{
+(256,59,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 338.96249;
 };
 }),
-(283,57,l,{
+(283,58,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 338.96249;
 };
@@ -81394,7 +81355,7 @@ AngleInDegrees = 124.38034;
 AngleInDegrees = 158.98082;
 };
 }),
-(236,-1,l,{
+(236,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -81421,7 +81382,7 @@ shapes = (
 ref = v;
 },
 {
-pos = (145,0);
+pos = (142,0);
 ref = dotbelowcomb;
 }
 );
@@ -81434,7 +81395,7 @@ shapes = (
 ref = v;
 },
 {
-pos = (148,0);
+pos = (145,0);
 ref = dotbelowcomb;
 }
 );
@@ -81447,7 +81408,7 @@ shapes = (
 ref = v;
 },
 {
-pos = (153,0);
+pos = (155,0);
 ref = dotbelowcomb;
 }
 );
@@ -81907,7 +81868,7 @@ shapes = (
 ref = w;
 },
 {
-pos = (157,0);
+pos = (157,-10);
 ref = circumflexcomb;
 }
 );
@@ -81920,7 +81881,7 @@ shapes = (
 ref = w;
 },
 {
-pos = (220,0);
+pos = (220,-3);
 ref = circumflexcomb;
 }
 );
@@ -83382,12 +83343,12 @@ nodes = (
 (432,-282,o),
 (497,-213,o),
 (497,-112,cs),
-(497,501,l,{
+(497,500,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(425,501,l),
+(425,500,l),
 (425,-105,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = "183.66779";
@@ -83663,7 +83624,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(301,-1,l,{
+(301,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "20.39096";
 };
@@ -83712,7 +83673,7 @@ AngleInDegrees = "124.38034";
 AngleInDegrees = "158.98082";
 };
 }),
-(228,-1,l,{
+(228,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -83722,22 +83683,22 @@ AngleInDegrees = "90";
 {
 closed = 1;
 nodes = (
-(196,-268,o),
-(223,-213,o),
-(249,-142,cs),
-(315,41,l),
-(248,64,l),
-(181,-119,ls),
-(158,-182,o),
-(145,-204,o),
-(124,-204,cs),
-(111,-204,o),
-(101,-197,o),
-(92,-184,c),
-(33,-221,l),
-(53,-251,o),
-(89,-268,o),
-(125,-268,cs)
+(197,-268,o),
+(224,-213,o),
+(250,-142,cs),
+(316,41,l),
+(249,64,l),
+(182,-119,ls),
+(159,-182,o),
+(146,-204,o),
+(125,-204,cs),
+(112,-204,o),
+(102,-197,o),
+(93,-184,c),
+(34,-221,l),
+(54,-251,o),
+(90,-268,o),
+(126,-268,cs)
 );
 }
 );
@@ -83871,7 +83832,7 @@ shapes = (
 ref = y;
 },
 {
-pos = (56,0);
+pos = (56,-10);
 ref = circumflexcomb;
 }
 );
@@ -83884,7 +83845,7 @@ shapes = (
 ref = y;
 },
 {
-pos = (124,5);
+pos = (124,2);
 ref = circumflexcomb;
 }
 );
@@ -83922,7 +83883,7 @@ shapes = (
 ref = y.ss01;
 },
 {
-pos = (47,0);
+pos = (47,-10);
 ref = circumflexcomb;
 }
 );
@@ -83935,7 +83896,7 @@ shapes = (
 ref = y.ss01;
 },
 {
-pos = (90,3);
+pos = (90,0);
 ref = circumflexcomb;
 }
 );
@@ -84099,7 +84060,7 @@ shapes = (
 ref = y;
 },
 {
-pos = (230,-285);
+pos = (227,-285);
 ref = dotbelowcomb;
 }
 );
@@ -84112,7 +84073,7 @@ shapes = (
 ref = y;
 },
 {
-pos = (210,-274);
+pos = (207,-274);
 ref = dotbelowcomb;
 }
 );
@@ -84125,7 +84086,7 @@ shapes = (
 ref = y;
 },
 {
-pos = (224,-275);
+pos = (226,-275);
 ref = dotbelowcomb;
 }
 );
@@ -84146,7 +84107,7 @@ shapes = (
 ref = y.ss01;
 },
 {
-pos = (12,-260);
+pos = (9,-260);
 ref = dotbelowcomb;
 }
 );
@@ -84159,7 +84120,7 @@ shapes = (
 ref = y.ss01;
 },
 {
-pos = (4,-267);
+pos = (1,-267);
 ref = dotbelowcomb;
 }
 );
@@ -84172,7 +84133,7 @@ shapes = (
 ref = y.ss01;
 },
 {
-pos = (15,-259);
+pos = (17,-259);
 ref = dotbelowcomb;
 }
 );
@@ -85305,7 +85266,7 @@ shapes = (
 ref = z;
 },
 {
-pos = (25,10);
+pos = (25,0);
 ref = circumflexcomb;
 }
 );
@@ -85318,7 +85279,7 @@ shapes = (
 ref = z;
 },
 {
-pos = (73,3);
+pos = (73,0);
 ref = circumflexcomb;
 }
 );
@@ -85440,7 +85401,7 @@ shapes = (
 ref = z;
 },
 {
-pos = (123,0);
+pos = (120,0);
 ref = dotbelowcomb;
 }
 );
@@ -85453,7 +85414,7 @@ shapes = (
 ref = z;
 },
 {
-pos = (119,-1);
+pos = (116,-1);
 ref = dotbelowcomb;
 }
 );
@@ -85466,7 +85427,7 @@ shapes = (
 ref = z;
 },
 {
-pos = (121,0);
+pos = (123,0);
 ref = dotbelowcomb;
 }
 );
@@ -85487,7 +85448,7 @@ shapes = (
 ref = z.ss01;
 },
 {
-pos = (98,0);
+pos = (95,0);
 ref = dotbelowcomb;
 }
 );
@@ -85500,7 +85461,7 @@ shapes = (
 ref = z.ss01;
 },
 {
-pos = (105,0);
+pos = (102,0);
 ref = dotbelowcomb;
 }
 );
@@ -85513,7 +85474,7 @@ shapes = (
 ref = z.ss01;
 },
 {
-pos = (98,0);
+pos = (100,0);
 ref = dotbelowcomb;
 }
 );
@@ -85744,7 +85705,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(122,-259,l),
+(122,-260,l),
 (122,568,ls),
 (122,652,o),
 (164,705,o),
@@ -85779,7 +85740,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(84,-259,l,{
+(84,-260,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -85842,7 +85803,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(250,-258,l),
+(250,-260,l),
 (250,544,ls),
 (250,567,o),
 (265,590,o),
@@ -85877,7 +85838,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(85,-258,l,{
+(85,-260,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -85887,18 +85848,18 @@ AngleInDegrees = 90;
 {
 closed = 1;
 nodes = (
-(449,163,l),
-(449,290,l,{
+(449,183,l),
+(449,310,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(13,290,l,{
+(13,310,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(13,163,l,{
+(13,183,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -85985,18 +85946,18 @@ AngleInDegrees = 90;
 {
 closed = 1;
 nodes = (
-(386,195,l),
-(386,260,l,{
+(386,218,l),
+(386,283,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(22,260,l,{
+(22,283,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(22,195,l,{
+(22,218,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -86052,36 +86013,36 @@ shapes = (
 closed = 1;
 nodes = (
 (122,0,l),
-(122,568,ls),
-(122,652,o),
-(164,705,o),
-(228,705,cs,{
+(122,567,ls),
+(122,651,o),
+(164,704,o),
+(228,704,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(273,705,o),
-(300,674,o),
-(312,654,c,{
+(273,704,o),
+(300,673,o),
+(312,653,c,{
 "Letterink-NibData" = {
 AngleInDegrees = 49.6859;
 };
 }),
-(338,675,l,{
+(338,674,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 315;
 };
 }),
-(323,701,o),
-(286,739,o),
-(229,739,cs,{
+(323,700,o),
+(286,738,o),
+(229,738,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(137,739,o),
-(84,675,o),
-(84,569,cs,{
+(137,738,o),
+(84,674,o),
+(84,568,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -86118,36 +86079,36 @@ AngleInDegrees = 90;
 closed = 1;
 nodes = (
 (362,0,l),
-(362,568,ls),
-(362,652,o),
-(404,705,o),
-(468,705,c,{
+(362,567,ls),
+(362,651,o),
+(404,704,o),
+(468,704,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(513,705,o),
-(540,674,o),
-(552,654,c,{
+(513,704,o),
+(540,673,o),
+(552,653,c,{
 "Letterink-NibData" = {
 AngleInDegrees = "49.6859";
 };
 }),
-(578,675,l,{
+(578,674,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "315";
 };
 }),
-(563,701,o),
-(526,739,o),
-(469,739,cs,{
+(563,700,o),
+(526,738,o),
+(469,738,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(377,739,o),
-(324,675,o),
-(324,569,cs,{
+(377,738,o),
+(324,674,o),
+(324,568,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
@@ -86329,7 +86290,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(155,2,l),
+(155,0,l),
 (155,560,ls),
 (155,633,o),
 (188,677,o),
@@ -86364,7 +86325,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(83,2,l,{
+(83,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -86395,7 +86356,7 @@ AngleInDegrees = 90;
 {
 closed = 1;
 nodes = (
-(426,2,l),
+(426,0,l),
 (426,560,ls),
 (426,633,o),
 (459,677,o),
@@ -86430,7 +86391,7 @@ AngleInDegrees = "270";
 AngleInDegrees = "180";
 };
 }),
-(354,2,l,{
+(354,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -88266,14 +88227,14 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(690,2,l),
+(690,0,l),
 (690,699,l),
 (618,699,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 179.88402;
 };
 }),
-(618,2,l,{
+(618,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -89205,7 +89166,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(157,2,l),
+(157,0,l),
 (157,435,l),
 (384,435,l),
 (384,145,ls,{
@@ -89308,7 +89269,7 @@ AngleInDegrees = "90";
 };
 }),
 (85,435,l),
-(85,2,l,{
+(85,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -90216,10 +90177,10 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(634,-1,l),
+(634,0,l),
 (634,702,l),
 (469,702,l),
-(469,-1,l,{
+(469,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -91595,7 +91556,7 @@ AngleInDegrees = "270";
 {
 closed = 1;
 nodes = (
-(828,-2,l),
+(828,0,l),
 (828,249,ls),
 (828,367,o),
 (756,446,o),
@@ -91630,7 +91591,7 @@ AngleInDegrees = "90";
 AngleInDegrees = "180";
 };
 }),
-(789,-2,l,{
+(789,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -92039,7 +92000,7 @@ AngleInDegrees = "270";
 {
 closed = 1;
 nodes = (
-(869,-2,l),
+(869,0,l),
 (869,266,ls),
 (869,381,o),
 (789,458,o),
@@ -92074,7 +92035,7 @@ AngleInDegrees = "90";
 AngleInDegrees = "180";
 };
 }),
-(797,-2,l,{
+(797,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -93684,12 +93645,12 @@ AngleInDegrees = 272.29061;
 }),
 (120,63,l),
 (152,30,l),
-(152,656,l,{
+(152,655,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(80,656,l,{
+(80,655,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -93716,22 +93677,22 @@ AngleInDegrees = 90;
 {
 closed = 1;
 nodes = (
-(484,618,l,{
+(484,617,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 358.5679;
 };
 }),
-(484,685,l,{
+(484,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(80,685,l,{
+(80,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(80,618,l,{
+(80,617,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -93957,14 +93918,14 @@ AngleInDegrees = 180;
 AngleInDegrees = 270;
 };
 }),
-(152,618,l),
-(486,618,l,{
+(152,617,l),
+(486,617,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(486,685,l),
-(80,685,l,{
+(486,684,l),
+(80,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -94127,7 +94088,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(520,618,l,{
+(520,617,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
@@ -94138,22 +94099,22 @@ AngleInDegrees = 270;
 AngleInDegrees = 90;
 };
 }),
-(448,655,l,{
+(448,654,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(479,685,l,{
+(479,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(361,685,l,{
+(361,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(361,618,l,{
+(361,617,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -94878,10 +94839,10 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(448,1,l),
+(448,0,l),
 (448,684,l),
 (410,684,l),
-(410,1,l)
+(410,0,l)
 );
 },
 {
@@ -95003,10 +94964,10 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(558,1,l),
+(558,0,l),
 (558,684,l),
 (393,684,l),
-(393,1,l)
+(393,0,l)
 );
 },
 {
@@ -95253,10 +95214,10 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(440,1,l),
+(440,0,l),
 (440,684,l),
 (402,684,l),
-(402,1,l)
+(402,0,l)
 );
 },
 {
@@ -95378,10 +95339,10 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(540,1,l),
+(540,0,l),
 (540,684,l),
 (375,684,l),
-(375,1,l)
+(375,0,l)
 );
 },
 {
@@ -96594,12 +96555,12 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(80,-2,l,{
+(80,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(152,-2,l),
+(152,0,l),
 (152,323,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
@@ -97050,20 +97011,20 @@ nodes = (
 (334,94,o),
 (360,239,cs),
 (378,344,o),
-(397,469,o),
-(397,593,c),
-(350,542,l),
-(619,542,l),
-(572,589,l),
-(570,405,o),
+(397,468,o),
+(397,592,c),
+(350,541,l),
+(619,541,l),
+(572,588,l),
+(570,404,o),
 (577,118,o),
 (586,0,c),
 (751,0,l),
 (741,139,o),
-(731,538,o),
-(739,685,c),
-(230,685,l),
-(240,539,o),
+(731,537,o),
+(739,684,c),
+(230,684,l),
+(240,538,o),
 (223,390,o),
 (201,265,cs),
 (185,176,o),
@@ -97178,20 +97139,20 @@ nodes = (
 (285,148,o),
 (303,250,cs),
 (325,371,o),
-(338,509,o),
-(332,641,c),
-(312,619,l),
-(639,619,l),
-(619,638,l),
-(612,454,o),
+(338,507,o),
+(332,639,c),
+(312,617,l),
+(639,617,l),
+(619,636,l),
+(612,452,o),
 (622,127,o),
 (629,0,c),
 (702,0,l),
 (693,140,o),
-(683,522,o),
-(693,686,c),
-(258,686,l),
-(269,548,o),
+(683,520,o),
+(693,684,c),
+(258,684,l),
+(269,546,o),
 (256,393,o),
 (233,262,cs),
 (215,162,o),
@@ -97508,20 +97469,20 @@ nodes = (
 (247,94,o),
 (273,239,cs),
 (291,344,o),
-(310,469,o),
-(310,593,c),
-(263,542,l),
-(532,542,l),
-(485,589,l),
-(483,405,o),
+(310,468,o),
+(310,592,c),
+(263,541,l),
+(532,541,l),
+(485,588,l),
+(483,404,o),
 (490,118,o),
 (499,0,c),
 (664,0,l),
 (654,139,o),
-(644,538,o),
-(652,685,c),
-(143,685,l),
-(153,539,o),
+(644,537,o),
+(652,684,c),
+(143,684,l),
+(153,538,o),
 (136,390,o),
 (114,265,cs),
 (98,176,o),
@@ -97628,20 +97589,20 @@ nodes = (
 (218,148,o),
 (236,250,cs),
 (258,371,o),
-(271,512,o),
-(265,644,c),
-(245,622,l),
-(572,622,l),
-(552,641,l),
-(545,457,o),
+(271,507,o),
+(265,639,c),
+(245,617,l),
+(572,617,l),
+(552,636,l),
+(545,452,o),
 (555,127,o),
 (562,0,c),
 (635,0,l),
 (626,140,o),
-(616,525,o),
-(626,689,c),
-(191,689,l),
-(202,551,o),
+(616,520,o),
+(626,684,c),
+(191,684,l),
+(202,546,o),
 (189,393,o),
 (166,262,cs),
 (148,162,o),
@@ -97896,12 +97857,12 @@ shapes = (
 closed = 1;
 nodes = (
 (122,0,l),
-(122,649,l,{
+(122,648,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(538,649,l,{
+(538,648,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -97912,12 +97873,12 @@ AngleInDegrees = 90;
 };
 }),
 (576,0,l),
-(576,685,l,{
+(576,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(84,685,l,{
+(84,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -100185,7 +100146,7 @@ layers = (
 anchors = (
 {
 name = tail;
-pos = (886,-1);
+pos = (886,0);
 }
 );
 hints = (
@@ -100200,7 +100161,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(886,-1,l,{
+(886,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 0.08376;
 };
@@ -100215,12 +100176,12 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(848,35,l,{
+(848,36,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(539,35,l),
+(539,36,l),
 (539,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
@@ -100231,12 +100192,12 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(501,35,l,{
+(501,36,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(192,35,l),
+(192,36,l),
 (192,594,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
@@ -100247,7 +100208,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 179.89966;
 };
 }),
-(154,-1,l,{
+(154,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 89.92215;
 };
@@ -100357,12 +100318,12 @@ nodes = (
 AngleInDegrees = 0.08376;
 };
 }),
-(923,685,l,{
+(923,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(850,685,l,{
+(850,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -100373,12 +100334,12 @@ AngleInDegrees = 270;
 };
 }),
 (568,67,l),
-(568,685,l,{
+(568,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(496,685,l,{
+(496,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -100486,7 +100447,7 @@ width = 906;
 anchors = (
 {
 name = tail;
-pos = (919,-1);
+pos = (919,0);
 }
 );
 layerId = m004;
@@ -100494,54 +100455,54 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(919,-1,l,{
+(919,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 359.91635;
 };
 }),
-(919,683,l,{
+(919,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(754,683,l,{
+(754,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(754,147,l,{
+(754,148,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(573,147,l),
-(573,683,l,{
+(573,148,l),
+(573,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(408,683,l,{
+(408,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(408,147,l,{
+(408,148,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(227,147,l),
-(227,683,l,{
+(227,148,l),
+(227,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(62,683,l,{
+(62,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(62,-1,l,{
+(62,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -100632,7 +100593,7 @@ shapes = (
 ref = "Sha-cy";
 },
 {
-pos = (24,-1);
+pos = (24,0);
 ref = _desc_cy;
 }
 );
@@ -100696,7 +100657,7 @@ shapes = (
 ref = "Sha-cy.ss01";
 },
 {
-pos = (30,-1);
+pos = (30,0);
 ref = _desc_cy;
 }
 );
@@ -101337,12 +101298,12 @@ shapes = (
 closed = 1;
 nodes = (
 (258,538,l),
-(258,685,l,{
+(258,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(-3,685,l,{
+(-3,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -101426,13 +101387,8 @@ nodes = (
 AngleInDegrees = 96.20345;
 };
 }),
-(687,-4,ls,{
-"Letterink-NibData" = {
-AngleInDegrees = 96.17018;
-};
-}),
-(714,-11,o),
-(793,-10,o),
+(714,-8,o),
+(810,-10,o),
 (862,-10,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
@@ -101478,7 +101434,7 @@ AngleInDegrees = 270;
 };
 }),
 (780,25,o),
-(779,25,o),
+(717,28,o),
 (681,33,c)
 );
 }
@@ -101495,28 +101451,23 @@ ref = "El-cy";
 {
 closed = 1;
 nodes = (
-(592,9,l,{
+(586,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 96.54629;
 };
 }),
-(667,-7,ls,{
-"Letterink-NibData" = {
-AngleInDegrees = 96.5198;
-};
-}),
-(714,-17,o),
-(769,-15,o),
-(807,-15,cs,{
+(660,-12,o),
+(740,-13,o),
+(773,-13,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(974,-15,o),
-(1080,73,o),
-(1080,214,cs),
+(979,-13,o),
+(1080,45,o),
+(1080,198,cs),
 (1080,346,o),
-(976,430,o),
+(985,430,o),
 (827,430,c,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
@@ -101538,22 +101489,22 @@ AngleInDegrees = 90;
 };
 }),
 (881,292,o),
-(912,260,o),
-(912,211,cs,{
+(912,262,o),
+(912,208,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(912,162,o),
-(883,122,o),
-(827,122,cs,{
+(912,154,o),
+(883,115,o),
+(809,115,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(767,122,o),
-(706,129,o),
-(677,140,c)
+(782,115,o),
+(694,120,o),
+(671,131,c)
 );
 }
 );
@@ -101569,69 +101520,64 @@ ref = "El-cy";
 {
 closed = 1;
 nodes = (
-(640,4,l,{
+(629,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 96.20345;
 };
 }),
-(693,-5,ls,{
-"Letterink-NibData" = {
-AngleInDegrees = 96.17018;
-};
-}),
-(718,-9,o),
-(779,-11,o),
-(831,-11,cs,{
+(670,-9,o),
+(754,-14,o),
+(821,-14,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(968,-11,o),
-(1078,55,o),
-(1078,197,cs),
-(1078,318,o),
-(982,409,o),
-(843,409,cs,{
+(958,-14,o),
+(1068,52,o),
+(1068,194,cs),
+(1068,315,o),
+(972,406,o),
+(833,406,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(674,409,l,{
+(664,406,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(674,342,l,{
+(664,339,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(847,342,ls,{
+(837,339,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(945,342,o),
-(1004,287,o),
-(1004,197,cs,{
+(935,339,o),
+(994,284,o),
+(994,194,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(1004,109,o),
-(944,56,o),
-(837,56,cs,{
+(994,106,o),
+(934,53,o),
+(827,53,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(764,56,o),
-(740,58,o),
-(680,66,c)
+(754,53,o),
+(726,53,o),
+(670,63,c)
 );
 }
 );
-width = 1110;
+width = 1100;
 }
 );
 metricLeft = "El-cy";
@@ -101656,11 +101602,6 @@ nodes = (
 (601,2,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "96.20345";
-};
-}),
-(624,-4,ls,{
-"Letterink-NibData" = {
-AngleInDegrees = "96.17018";
 };
 }),
 (651,-11,o),
@@ -101728,24 +101669,19 @@ ref = "El-cy.ss01";
 {
 closed = 1;
 nodes = (
-(509,9,l,{
+(509,2,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "96.54629";
 };
 }),
-(584,-7,ls,{
-"Letterink-NibData" = {
-AngleInDegrees = "96.5198";
-};
-}),
-(631,-17,o),
-(686,-15,o),
-(724,-15,cs,{
+(558,-7,o),
+(633,-22,o),
+(724,-22,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(891,-15,o),
+(891,-22,o),
 (997,73,o),
 (997,214,cs),
 (997,346,o),
@@ -101778,15 +101714,15 @@ AngleInDegrees = "180";
 };
 }),
 (829,162,o),
-(800,122,o),
-(744,122,cs,{
+(800,115,o),
+(744,115,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(684,122,o),
-(623,129,o),
-(594,140,c)
+(684,115,o),
+(623,122,o),
+(594,133,c)
 );
 }
 );
@@ -101802,24 +101738,19 @@ ref = "El-cy.ss01";
 {
 closed = 1;
 nodes = (
-(568,4,l,{
+(568,2,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "96.20345";
 };
 }),
-(621,-5,ls,{
-"Letterink-NibData" = {
-AngleInDegrees = "96.17018";
-};
-}),
-(646,-9,o),
-(707,-11,o),
-(759,-11,cs,{
+(622,-7,o),
+(681,-13,o),
+(759,-13,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(896,-11,o),
+(896,-13,o),
 (1006,55,o),
 (1006,197,cs),
 (1006,318,o),
@@ -101852,15 +101783,15 @@ AngleInDegrees = "180";
 };
 }),
 (932,109,o),
-(872,56,o),
-(765,56,cs,{
+(872,54,o),
+(765,54,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(692,56,o),
-(668,58,o),
-(608,66,c)
+(692,54,o),
+(668,50,o),
+(608,64,c)
 );
 }
 );
@@ -103147,22 +103078,22 @@ AngleInDegrees = 270;
 };
 }),
 (122,358,l),
-(122,685,l,{
+(122,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(84,685,l,{
+(84,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(84,-2,l,{
+(84,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(122,-2,l),
+(122,0,l),
 (122,324,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
@@ -103242,10 +103173,10 @@ nodes = (
 (276,350,c),
 (352,413,l),
 (227,413,l),
-(227,683,l),
-(62,683,l),
-(62,-4,l),
-(227,-4,l),
+(227,684,l),
+(62,684,l),
+(62,0,l),
+(227,0,l),
 (227,265,l),
 (352,265,l),
 (276,328,l),
@@ -103309,12 +103240,12 @@ AngleInDegrees = 270;
 };
 }),
 (152,374,l),
-(152,685,l,{
+(152,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(80,685,l,{
+(80,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
@@ -103539,23 +103470,23 @@ nodes = (
 AngleInDegrees = "90";
 };
 }),
-(521,686,l,{
+(521,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
-(303,686,ls,{
+(303,684,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = "269.73838";
 };
 }),
-(188,686,o),
-(110,598,o),
-(110,483,cs),
-(110,376,o),
-(182,285,o),
-(315,292,c),
-(288,281,o),
+(188,684,o),
+(110,596,o),
+(110,481,cs),
+(110,374,o),
+(182,283,o),
+(315,290,c),
+(288,279,o),
 (271,265,o),
 (250,240,cs,{
 "Letterink-NibData" = {
@@ -103610,37 +103541,37 @@ AngleInDegrees = "143.79054";
 };
 }),
 (312,269,o),
-(333,285,o),
-(409,285,c,{
+(333,283,o),
+(409,283,c,{
 "Letterink-NibData" = {
 AngleInDegrees = 97.30576;
 };
 }),
-(409,317,l,{
+(409,315,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
-(283,323,ls,{
+(283,321,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(206,326,o),
-(148,386,o),
-(148,483,cs,{
+(206,324,o),
+(148,384,o),
+(148,481,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
-(148,577,o),
-(216,649,o),
-(307,649,cs,{
+(148,575,o),
+(216,647,o),
+(307,647,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(483,649,l),
+(483,647,l),
 (483,0,l)
 );
 }
@@ -104010,106 +103941,106 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(524,-3,l),
-(524,686,l),
-(298,686,ls,{
+(524,0,l),
+(524,684,l),
+(298,684,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = "269.73838";
 };
 }),
-(174,686,o),
-(92,593,o),
-(92,476,cs),
-(92,375,o),
-(168,307,o),
-(260,293,c),
-(220,265,o),
-(201,230,o),
-(191,213,cs,{
+(174,684,o),
+(92,591,o),
+(92,474,cs),
+(92,373,o),
+(168,305,o),
+(260,291,c),
+(220,263,o),
+(201,233,o),
+(191,216,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "322.59464";
 };
 }),
-(161,158,o),
-(154,118,o),
-(117,66,cs,{
+(161,161,o),
+(154,121,o),
+(117,69,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "323.49856";
 };
 }),
-(112,59,o),
-(103,53,o),
-(94,53,cs,{
+(112,62,o),
+(103,56,o),
+(94,56,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(84,53,o),
-(75,58,o),
-(69,68,c,{
+(84,56,o),
+(75,61,o),
+(69,71,c,{
 "Letterink-NibData" = {
 AngleInDegrees = "225";
 };
 }),
-(16,30,l,{
+(16,33,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "304.11447";
 };
 }),
-(31,4,o),
-(62,-14,o),
-(96,-14,cs,{
+(31,7,o),
+(62,-11,o),
+(96,-11,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(124,-14,o),
-(153,-2,o),
-(174,27,cs,{
+(124,-11,o),
+(153,1,o),
+(174,30,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "143.84181";
 };
 }),
-(214,82,o),
-(222,127,o),
-(253,185,cs,{
+(214,85,o),
+(222,130,o),
+(253,188,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "143.79054";
 };
 }),
-(279,231,o),
-(307,288,o),
-(372,289,c,{
+(279,234,o),
+(307,286,o),
+(372,287,c,{
 "Letterink-NibData" = {
 AngleInDegrees = 97.30576;
 };
 }),
-(372,337,l,{
+(372,335,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
-(312,340,ls,{
+(312,338,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(217,345,o),
-(164,392,o),
-(164,476,cs,{
+(217,343,o),
+(164,390,o),
+(164,474,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
-(164,559,o),
-(221,620,o),
-(301,620,cs,{
+(164,557,o),
+(221,618,o),
+(301,618,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(451,620,l),
-(451,-3,l)
+(451,618,l),
+(451,0,l)
 );
 }
 );
@@ -110008,12 +109939,12 @@ AngleInDegrees = 35.76081;
 AngleInDegrees = 180;
 };
 }),
-(440,-1,l,{
+(440,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(512,-1,l),
+(512,0,l),
 (512,500,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
@@ -111945,20 +111876,20 @@ nodes = (
 (180,110,o),
 (191,181,cs),
 (207,286,o),
-(210,370,o),
-(206,450,c),
-(176,431,l),
-(431,431,l),
-(399,450,l),
-(396,320,o),
+(210,371,o),
+(206,451,c),
+(176,432,l),
+(431,432,l),
+(399,451,l),
+(396,321,o),
 (400,90,o),
 (406,0,c),
 (478,0,l),
 (471,103,o),
-(466,391,o),
-(474,499,c),
-(131,499,l),
-(141,394,o),
+(466,392,o),
+(474,500,c),
+(131,500,l),
+(141,395,o),
 (134,293,o),
 (119,190,cs),
 (109,124,o),
@@ -112640,7 +112571,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(84,-1,l,{
+(84,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 6.7484;
 };
@@ -112700,7 +112631,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 187.05463;
 };
 }),
-(45,-1,l,{
+(45,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 88.66778;
 };
@@ -113225,12 +113156,12 @@ AngleInDegrees = "90";
 AngleInDegrees = "180";
 };
 }),
-(387,2,l,{
+(387,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(552,2,l),
+(552,0,l),
 (552,510,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
@@ -117326,12 +117257,12 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(76,-1,l,{
+(76,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(114,-1,l),
+(114,0,l),
 (114,248,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
@@ -121070,7 +121001,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(251,-1,l),
+(251,0,l),
 (251,656,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
@@ -121105,7 +121036,7 @@ AngleInDegrees = 180;
 AngleInDegrees = 180;
 };
 }),
-(179,-1,l,{
+(179,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -121807,86 +121738,86 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(388,-2,l),
-(388,148,l,{
+(388,0,l),
+(388,150,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(372,132,l,{
+(372,134,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(475,132,l),
-(475,168,l,{
+(475,134,l),
+(475,170,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(372,168,l),
-(388,152,l),
-(388,397,l,{
+(372,170,l),
+(388,154,l),
+(388,399,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(350,397,l,{
+(350,399,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(350,152,l,{
+(350,154,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(366,168,l,{
+(366,170,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(45,168,l,{
+(45,170,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 23.16971;
 };
 }),
-(55,153,l,{
+(55,155,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 23.16971;
 };
 }),
-(267,650,l,{
+(267,652,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(228,650,l,{
+(228,652,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 203.16971;
 };
 }),
-(23,170,l,{
+(23,172,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(23,132,l,{
+(23,134,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(366,132,l,{
+(366,134,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(350,148,l,{
+(350,150,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(350,-2,l,{
+(350,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -121902,86 +121833,86 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(462,-3,l),
-(462,149,l,{
+(462,0,l),
+(462,152,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(426,113,l,{
+(426,116,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(527,113,l),
-(527,261,l,{
+(527,116,l),
+(527,264,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(426,261,l),
-(462,225,l),
-(462,428,l,{
+(426,264,l),
+(462,228,l),
+(462,431,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(297,428,l,{
+(297,431,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(297,225,l,{
+(297,228,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(333,261,l,{
+(333,264,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(167,261,l,{
+(167,264,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 23.24427;
 };
 }),
-(189,228,l,{
+(189,231,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 23.24427;
 };
 }),
-(361,650,l,{
+(361,653,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(196,650,l,{
+(196,653,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 203.30172;
 };
 }),
-(12,225,l,{
+(12,228,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(12,113,l,{
+(12,116,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(333,113,l,{
+(333,116,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(297,149,l,{
+(297,152,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(297,-3,l,{
+(297,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -121997,86 +121928,86 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(406,-3,l),
-(406,156,l,{
+(406,0,l),
+(406,159,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(374,124,l,{
+(374,127,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(488,124,l),
-(488,191,l,{
+(488,127,l),
+(488,194,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(374,191,l),
-(406,160,l),
-(406,411,l,{
+(374,194,l),
+(406,163,l),
+(406,414,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(334,411,l,{
+(334,414,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(334,160,l,{
+(334,163,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(365,191,l,{
+(365,194,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(72,191,l,{
+(72,194,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 23.16971;
 };
 }),
-(91,162,l,{
+(91,165,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 23.16971;
 };
 }),
-(301,652,l,{
+(301,655,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(224,652,l,{
+(224,655,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 203.16971;
 };
 }),
-(21,180,l,{
+(21,183,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(21,124,l,{
+(21,127,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(365,124,l,{
+(365,127,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(334,156,l,{
+(334,159,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(334,-3,l,{
+(334,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -122648,7 +122579,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(160,1,l,{
+(160,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 22.274;
 };
@@ -122674,7 +122605,7 @@ AngleInDegrees = 90.1637;
 AngleInDegrees = 202.21183;
 };
 }),
-(120,1,l,{
+(120,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -139062,7 +138993,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(96,2,l),
+(96,0,l),
 (96,416,ls),
 (96,537,o),
 (179,617,o),
@@ -139078,12 +139009,12 @@ AngleInDegrees = 90;
 AngleInDegrees = 180;
 };
 }),
-(521,2,l,{
+(521,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(557,2,l),
+(557,0,l),
 (557,416,ls),
 (557,560,o),
 (463,652,o),
@@ -139099,7 +139030,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(59,2,l,{
+(59,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -139126,7 +139057,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(201,2,l),
+(201,0,l),
 (201,358,ls),
 (201,435,o),
 (240,479,o),
@@ -139142,12 +139073,12 @@ AngleInDegrees = "90";
 AngleInDegrees = "180";
 };
 }),
-(422,2,l,{
+(422,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(581,2,l),
+(581,0,l),
 (581,348,ls),
 (581,547,o),
 (466,636,o),
@@ -139163,7 +139094,7 @@ AngleInDegrees = "270";
 AngleInDegrees = "180";
 };
 }),
-(41,2,l,{
+(41,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -139190,7 +139121,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(126,2,l),
+(126,0,l),
 (126,412,ls),
 (126,522,o),
 (198,592,o),
@@ -139206,12 +139137,12 @@ AngleInDegrees = 90;
 AngleInDegrees = 180;
 };
 }),
-(498,2,l,{
+(498,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(570,2,l),
+(570,0,l),
 (570,412,ls),
 (570,561,o),
 (467,659,o),
@@ -139227,7 +139158,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(54,2,l,{
+(54,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -139674,7 +139605,7 @@ scale = (1,0.9204);
 {
 closed = 1;
 nodes = (
-(305,-1,l),
+(305,0,l),
 (305,635,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
@@ -139685,7 +139616,7 @@ AngleInDegrees = "270";
 AngleInDegrees = "180";
 };
 }),
-(151,-1,l,{
+(151,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -139778,7 +139709,7 @@ ref = strokeshortcomb;
 {
 closed = 1;
 nodes = (
-(204,-1,l),
+(204,0,l),
 (204,635,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
@@ -139789,7 +139720,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(133,-1,l,{
+(133,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -140433,8 +140364,8 @@ nodes = (
 (605,0,o),
 (675,75,o),
 (675,231,cs),
-(675,682,l),
-(605,682,l),
+(675,684,l),
+(605,684,l),
 (605,231,ls),
 (605,108,o),
 (569,70,o),
@@ -140450,19 +140381,19 @@ nodes = (
 closed = 1;
 nodes = (
 (142,0,l),
-(142,647,l),
-(107,613,l),
-(271,613,ls),
-(391,613,o),
+(142,649,l),
+(107,615,l),
+(271,615,ls),
+(391,615,o),
 (425,570,o),
 (425,451,cs),
 (425,219,l),
 (496,219,l),
 (496,451,ls),
 (496,608,o),
-(426,681,o),
-(271,682,cs),
-(72,682,l),
+(426,683,o),
+(271,684,cs),
+(72,684,l),
 (72,0,l)
 );
 }
@@ -143052,32 +142983,32 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(520,1,l,{
+(520,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 358.5679;
 };
 }),
-(520,39,l,{
+(520,38,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 342.31814;
 };
 }),
-(329,636,l,{
+(329,635,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(227,636,l,{
+(227,635,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 197.6223;
 };
 }),
-(38,40,l,{
+(40,39,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 177.2073;
 };
 }),
-(40,1,l,{
+(40,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -143087,22 +143018,22 @@ AngleInDegrees = 90;
 {
 closed = 1;
 nodes = (
-(254,597,l,{
+(254,596,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(303,597,l,{
+(303,596,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 162.34988;
 };
 }),
-(480,37,l,{
+(480,36,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(77,37,l,{
+(77,36,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 17.65012;
 };
@@ -143118,32 +143049,32 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(557,-5,l,{
+(554,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 357.13759;
 };
 }),
-(554,104,l,{
+(554,109,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 342.24817;
 };
 }),
-(375,641,l,{
+(375,646,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(195,641,l,{
+(195,646,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 197.66233;
 };
 }),
-(18,101,l,{
+(18,106,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 177.13759;
 };
 }),
-(18,-5,l,{
+(18,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -143153,22 +143084,22 @@ AngleInDegrees = 90;
 {
 closed = 1;
 nodes = (
-(308,525,l,{
+(308,530,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(265,525,l,{
+(265,530,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 162.06264;
 };
 }),
-(380,143,l,{
+(380,148,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(192,143,l,{
+(192,148,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 17.93736;
 };
@@ -143184,32 +143115,32 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(529,-2,l,{
+(529,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 358.5679;
 };
 }),
-(529,54,l,{
+(529,56,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 342.31814;
 };
 }),
-(342,639,l,{
+(342,641,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(220,639,l,{
+(220,641,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 197.6223;
 };
 }),
-(35,55,l,{
+(35,57,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 177.2073;
 };
 }),
-(35,-2,l,{
+(35,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -143219,22 +143150,22 @@ AngleInDegrees = 90;
 {
 closed = 1;
 nodes = (
-(270,570,l,{
+(270,572,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(293,570,l,{
+(293,572,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 162.34988;
 };
 }),
-(454,66,l,{
+(454,68,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(108,66,l,{
+(108,68,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 17.65012;
 };
@@ -144910,32 +144841,32 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(277,1,l,{
+(277,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 28.40388;
 };
 }),
-(456,332,l,{
+(456,331,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 330.97507;
 };
 }),
-(274,660,l,{
+(274,659,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(221,660,l,{
+(221,659,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 209.55641;
 };
 }),
-(35,332,l,{
+(35,331,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 150.27376;
 };
 }),
-(224,1,l,{
+(224,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -144945,22 +144876,22 @@ AngleInDegrees = 90;
 {
 closed = 1;
 nodes = (
-(79,332,l,{
+(79,331,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 29.46942;
 };
 }),
-(248,631,l,{
+(248,630,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 151.27967;
 };
 }),
-(412,332,l,{
+(412,331,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 208.4742;
 };
 }),
-(248,32,l,{
+(248,31,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 330.78075;
 };
@@ -145042,32 +144973,32 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(288,-1,l,{
+(288,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 28.40388;
 };
 }),
-(469,332,l,{
+(469,333,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 330.97507;
 };
 }),
-(285,662,l,{
+(285,663,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(217,662,l,{
+(217,663,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 209.55641;
 };
 }),
-(30,332,l,{
+(30,333,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 150.27376;
 };
 }),
-(219,-1,l,{
+(219,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -145077,22 +145008,22 @@ AngleInDegrees = 90;
 {
 closed = 1;
 nodes = (
-(108,332,l,{
+(108,333,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 29.46942;
 };
 }),
-(252,585,l,{
+(252,586,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 151.27967;
 };
 }),
-(391,332,l,{
+(391,333,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 208.4742;
 };
 }),
-(252,77,l,{
+(252,78,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 330.78075;
 };
@@ -147612,7 +147543,7 @@ pos = (157,688);
 },
 {
 name = top_viet;
-pos = (291,590);
+pos = (291,597);
 }
 );
 layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
@@ -147664,7 +147595,7 @@ width = 317;
 anchors = (
 {
 name = _top;
-pos = (231,500);
+pos = (231,510);
 },
 {
 name = top;
@@ -147672,7 +147603,7 @@ pos = (231,728);
 },
 {
 name = top_viet;
-pos = (387,639);
+pos = (431,639);
 }
 );
 layerId = m004;
@@ -147724,7 +147655,7 @@ width = 462;
 anchors = (
 {
 name = _top;
-pos = (168,497);
+pos = (168,500);
 },
 {
 name = top;
@@ -153131,7 +153062,7 @@ layers = (
 anchors = (
 {
 name = _bottom;
-pos = (103,0);
+pos = (106,0);
 }
 );
 layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
@@ -153172,7 +153103,7 @@ width = 210;
 anchors = (
 {
 name = _bottom;
-pos = (128,0);
+pos = (131,0);
 }
 );
 layerId = m004;
@@ -153213,7 +153144,7 @@ width = 262;
 anchors = (
 {
 name = _bottom;
-pos = (115,0);
+pos = (113,0);
 }
 );
 layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
@@ -154780,7 +154711,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(87,-3,l,{
+(86,-10,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 22.01946;
 };
@@ -154795,7 +154726,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 202.01946;
 };
 }),
-(2,-3,l,{
+(1,-10,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -155221,7 +155152,7 @@ ref = circumflexcomb;
 },
 {
 anchor = top_viet;
-pos = (173,90);
+pos = (173,97);
 ref = hookabovecomb;
 }
 );
@@ -155236,7 +155167,7 @@ ref = circumflexcomb;
 },
 {
 anchor = top_viet;
-pos = (250,139);
+pos = (294,139);
 ref = hookabovecomb;
 }
 );
@@ -156899,18 +156830,18 @@ closed = 0;
 nodes = (
 (31,0,l),
 (31,-11,l),
-(31,-71,o),
-(69,-114,o),
-(126,-114,cs),
-(178,-114,o),
-(215,-81,o),
+(31,-73,o),
+(68,-118,o),
+(124,-118,cs),
+(177,-118,o),
+(215,-83,o),
 (220,-31,c),
 (186,-31,l),
-(183,-58,o),
-(162,-78,o),
-(127,-78,cs),
-(92,-78,o),
-(69,-51,o),
+(183,-60,o),
+(161,-82,o),
+(125,-82,cs),
+(91,-82,o),
+(69,-53,o),
 (69,-11,c),
 (69,-3,l)
 );
@@ -156935,7 +156866,7 @@ shapes = (
 closed = 0;
 nodes = (
 (-33,1,l),
-(-33,-11,l),
+(-33,-11,ls),
 (-33,-119,o),
 (48,-198,o),
 (161,-198,cs),
@@ -156946,10 +156877,10 @@ nodes = (
 (186,-42,o),
 (175,-50,o),
 (158,-50,cs),
-(137,-50,o),
-(127,-34,o),
-(127,-9,c),
-(127,1,l)
+(140,-50,o),
+(130,-34,o),
+(130,-9,cs),
+(130,1,l)
 );
 }
 );
@@ -156973,18 +156904,18 @@ closed = 0;
 nodes = (
 (13,0,l),
 (13,-21,l),
-(13,-91,o),
-(72,-128,o),
-(124,-128,cs),
-(191,-128,o),
-(233,-87,o),
+(13,-98,o),
+(67,-138,o),
+(128,-138,cs),
+(186,-138,o),
+(233,-93,o),
 (235,-28,c),
 (170,-28,l),
-(169,-47,o),
-(151,-60,o),
-(128,-60,cs),
-(104,-60,o),
-(87,-42,o),
+(169,-53,o),
+(152,-70,o),
+(129,-70,cs),
+(96,-70,o),
+(85,-42,o),
 (85,-16,c),
 (85,-5,l)
 );
