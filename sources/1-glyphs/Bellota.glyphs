@@ -633,6 +633,7 @@ sub h by h.ss01;
 sub hbar by hbar.ss01;
 sub hbrevebelow by hbrevebelow.ss01;
 sub hcaron by hcaron.ss01;
+sub hcedilla by hcedilla.ss01;
 sub hcircumflex by hcircumflex.ss01;
 sub hdotbelow by hdotbelow.ss01;
 sub i by i.ss01;
@@ -648,6 +649,7 @@ sub idotaccent by idotaccent.ss01;
 sub idotbelow by idotbelow.ss01;
 sub igrave by igrave.ss01;
 sub ihookabove by ihookabove.ss01;
+sub iigrave-cy by iigrave-cy.ss01;
 sub iinvertedbreve by iinvertedbreve.ss01;
 sub imacron by imacron.ss01;
 sub iogonek by iogonek.ss01;
@@ -665,10 +667,13 @@ sub kcommaaccent by kcommaaccent.ss01;
 sub l by l.ss01;
 sub lacute by lacute.ss01;
 sub lcaron by lcaron.ss01;
+sub lcircumflexbelow by lcircumflexbelow.ss01;
 sub lcommaaccent by lcommaaccent.ss01;
 sub ldot by ldot.ss01;
 sub ldotbelow by ldotbelow.ss01;
+sub ldotbelowmacron by ldotbelowmacron.ss01;
 sub lj by lj.ss01;
+sub lje-cy by lje-cy.ss01;
 sub lmacronbelow by lmacronbelow.ss01;
 sub lslash by lslash.ss01;
 sub m by m.ss01;
@@ -16664,7 +16669,7 @@ ref = cedillacomb;
 width = 745;
 }
 );
-unicode = (7720,7721);
+unicode = 7720;
 },
 {
 glyphname = Hcircumflex;
@@ -21339,7 +21344,7 @@ ref = circumflexbelowcomb;
 width = 526;
 }
 );
-unicode = (7740,7741);
+unicode = 7740;
 },
 {
 glyphname = Lcommaaccent;
@@ -21542,7 +21547,7 @@ ref = macroncomb.case;
 width = 526;
 }
 );
-unicode = (7736,7737);
+unicode = 7736;
 },
 {
 glyphname = Lj;
@@ -42011,7 +42016,7 @@ ref = dotaccentcomb.case;
 width = 1068;
 }
 );
-unicode = (7814,7815);
+unicode = 7814;
 },
 {
 glyphname = Wdotbelow;
@@ -42056,7 +42061,7 @@ ref = dotbelowcomb;
 width = 1068;
 }
 );
-unicode = (7816,7817);
+unicode = 7816;
 },
 {
 glyphname = Wgrave;
@@ -61978,6 +61983,103 @@ width = 55;
 };
 },
 {
+glyphname = hcedilla;
+kernRight = m;
+layers = (
+{
+layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
+shapes = (
+{
+ref = h;
+},
+{
+alignment = -1;
+pos = (-9,0);
+ref = cedillacomb;
+}
+);
+width = 592;
+},
+{
+layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
+shapes = (
+{
+ref = h;
+},
+{
+alignment = -1;
+pos = (-3,0);
+ref = cedillacomb;
+}
+);
+width = 610;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = h;
+},
+{
+alignment = -1;
+pos = (-9,0);
+ref = cedillacomb;
+}
+);
+width = 632;
+}
+);
+unicode = 7721;
+},
+{
+glyphname = hcedilla.ss01;
+kernRight = h2;
+layers = (
+{
+layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
+shapes = (
+{
+ref = h.ss01;
+},
+{
+alignment = -1;
+pos = (-9,0);
+ref = cedillacomb;
+}
+);
+width = 552;
+},
+{
+layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
+shapes = (
+{
+ref = h.ss01;
+},
+{
+alignment = -1;
+pos = (-3,0);
+ref = cedillacomb;
+}
+);
+width = 571;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = h.ss01;
+},
+{
+alignment = -1;
+pos = (-9,0);
+ref = cedillacomb;
+}
+);
+width = 585;
+}
+);
+},
+{
 glyphname = hcircumflex.ss01;
 kernRight = h2;
 layers = (
@@ -68447,6 +68549,210 @@ width = 254;
 }
 );
 unicode = 7735;
+},
+{
+glyphname = ldotbelowmacron;
+kernRight = i;
+layers = (
+{
+layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
+shapes = (
+{
+ref = l;
+},
+{
+pos = (32,0);
+ref = dotbelowcomb;
+},
+{
+pos = (-121,44);
+ref = macroncomb.case;
+}
+);
+width = 223;
+},
+{
+layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
+shapes = (
+{
+ref = l;
+},
+{
+pos = (47,-4);
+ref = dotbelowcomb;
+},
+{
+pos = (-121,44);
+ref = macroncomb.case;
+}
+);
+width = 254;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = l;
+},
+{
+pos = (76,-12);
+ref = dotbelowcomb;
+},
+{
+pos = (-119,48);
+ref = macroncomb.case;
+}
+);
+width = 313;
+}
+);
+unicode = 7737;
+},
+{
+glyphname = ldotbelowmacron.ss01;
+layers = (
+{
+layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
+shapes = (
+{
+ref = l.ss01;
+},
+{
+pos = (-13,0);
+ref = dotbelowcomb;
+},
+{
+pos = (-120,44);
+ref = macroncomb.case;
+}
+);
+width = 190;
+},
+{
+layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
+shapes = (
+{
+ref = l.ss01;
+},
+{
+pos = (-5,-1);
+ref = dotbelowcomb;
+},
+{
+pos = (-116,43);
+ref = macroncomb.case;
+}
+);
+width = 216;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = l.ss01;
+},
+{
+pos = (10,0);
+ref = dotbelowcomb;
+},
+{
+pos = (-110,44);
+ref = macroncomb.case;
+}
+);
+width = 279;
+}
+);
+},
+{
+glyphname = lcircumflexbelow;
+kernRight = i;
+layers = (
+{
+layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
+shapes = (
+{
+ref = l;
+},
+{
+pos = (-18,0);
+ref = circumflexbelowcomb;
+}
+);
+width = 223;
+},
+{
+layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
+shapes = (
+{
+ref = l;
+},
+{
+pos = (-8,-4);
+ref = circumflexbelowcomb;
+}
+);
+width = 254;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = l;
+},
+{
+pos = (-38,-12);
+ref = circumflexbelowcomb;
+}
+);
+width = 313;
+}
+);
+unicode = 7741;
+},
+{
+glyphname = lcircumflexbelow.ss01;
+layers = (
+{
+layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
+shapes = (
+{
+ref = l.ss01;
+},
+{
+pos = (-63,0);
+ref = circumflexbelowcomb;
+}
+);
+width = 190;
+},
+{
+layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
+shapes = (
+{
+ref = l.ss01;
+},
+{
+pos = (-60,-1);
+ref = circumflexbelowcomb;
+}
+);
+width = 216;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = l.ss01;
+},
+{
+pos = (-104,0);
+ref = circumflexbelowcomb;
+}
+);
+width = 279;
+}
+);
 },
 {
 glyphname = ldotbelow.ss01;
@@ -81995,6 +82301,100 @@ userData = {
 position = 253;
 width = 231;
 };
+},
+{
+glyphname = wdotbelow;
+kernLeft = v;
+kernRight = v;
+layers = (
+{
+layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
+shapes = (
+{
+ref = w;
+},
+{
+pos = (275,0);
+ref = dotbelowcomb;
+}
+);
+width = 761;
+},
+{
+layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
+shapes = (
+{
+ref = w;
+},
+{
+pos = (273,0);
+ref = dotbelowcomb;
+}
+);
+width = 762;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = w;
+},
+{
+pos = (287,0);
+ref = dotbelowcomb;
+}
+);
+width = 783;
+}
+);
+unicode = 7817;
+},
+{
+glyphname = wdotaccent;
+kernLeft = v;
+kernRight = v;
+layers = (
+{
+layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
+shapes = (
+{
+ref = w;
+},
+{
+pos = (285,5);
+ref = dotaccentcomb;
+}
+);
+width = 761;
+},
+{
+layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
+shapes = (
+{
+ref = w;
+},
+{
+pos = (273,-3);
+ref = dotaccentcomb;
+}
+);
+width = 762;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = w;
+},
+{
+pos = (260,0);
+ref = dotaccentcomb;
+}
+);
+width = 783;
+}
+);
+unicode = 7815;
 },
 {
 glyphname = x;
@@ -96219,7 +96619,7 @@ ref = gravecomb.case;
 width = 768;
 }
 );
-unicode = (1037,1117);
+unicode = 1037;
 },
 {
 glyphname = "Iigrave-cy.ss01";
@@ -101582,7 +101982,7 @@ width = 1100;
 );
 metricLeft = "El-cy";
 metricRight = "Softsign-cy";
-unicode = (1033,1113);
+unicode = 1033;
 },
 {
 color = 0;
@@ -110027,6 +110427,98 @@ width = 618;
 unicode = 1081;
 },
 {
+glyphname = "iigrave-cy";
+kernLeft = n;
+kernRight = m;
+layers = (
+{
+layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
+shapes = (
+{
+ref = "ii-cy";
+},
+{
+pos = (124,10);
+ref = gravecomb;
+}
+);
+width = 583;
+},
+{
+layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
+shapes = (
+{
+ref = "ii-cy";
+},
+{
+pos = (123,2);
+ref = gravecomb;
+}
+);
+width = 618;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = "ii-cy";
+},
+{
+pos = (127,10);
+ref = gravecomb;
+}
+);
+width = 673;
+}
+);
+unicode = 1117;
+},
+{
+glyphname = "iigrave-cy.ss01";
+kernLeft = n;
+layers = (
+{
+layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
+shapes = (
+{
+ref = "ii-cy.ss01";
+},
+{
+pos = (102,10);
+ref = gravecomb;
+}
+);
+width = 558;
+},
+{
+layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
+shapes = (
+{
+ref = "ii-cy.ss01";
+},
+{
+pos = (110,2);
+ref = gravecomb;
+}
+);
+width = 584;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = "ii-cy.ss01";
+},
+{
+pos = (118,10);
+ref = gravecomb;
+}
+);
+width = 624;
+}
+);
+},
+{
 glyphname = "iishort-cy.ss01";
 kernLeft = n;
 layers = (
@@ -116624,6 +117116,115 @@ width = 849;
 metricLeft = n;
 metricRight = "softsign-cy";
 unicode = 1114;
+},
+{
+glyphname = "lje-cy";
+kernLeft = lchook;
+kernRight = soft;
+layers = (
+{
+layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
+shapes = (
+{
+alignment = -1;
+ref = "el-cy";
+},
+{
+alignment = -1;
+pos = (375,0);
+ref = "softsign-cy.ss01";
+}
+);
+width = 851;
+},
+{
+layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
+shapes = (
+{
+alignment = -1;
+ref = "el-cy";
+},
+{
+alignment = -1;
+pos = (370,0);
+ref = "softsign-cy.ss01";
+}
+);
+width = 868;
+},
+{
+layerId = m004;
+shapes = (
+{
+alignment = -1;
+ref = "el-cy";
+},
+{
+alignment = -1;
+pos = (359,0);
+ref = "softsign-cy.ss01";
+}
+);
+width = 873;
+}
+);
+metricLeft = "el-cy";
+metricRight = "softsign-cy";
+unicode = 1113;
+},
+{
+glyphname = "lje-cy.ss01";
+kernLeft = lchook;
+kernRight = soft;
+layers = (
+{
+layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
+shapes = (
+{
+alignment = -1;
+ref = "el-cy.ss01";
+},
+{
+alignment = -1;
+pos = (331,0);
+ref = "softsign-cy.ss01";
+}
+);
+width = 807;
+},
+{
+layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
+shapes = (
+{
+alignment = -1;
+ref = "el-cy.ss01";
+},
+{
+alignment = -1;
+pos = (327,0);
+ref = "softsign-cy.ss01";
+}
+);
+width = 825;
+},
+{
+layerId = m004;
+shapes = (
+{
+alignment = -1;
+ref = "el-cy.ss01";
+},
+{
+alignment = -1;
+pos = (297,0);
+ref = "softsign-cy.ss01";
+}
+);
+width = 811;
+}
+);
+metricLeft = "el-cy.ss01";
+metricRight = "softsign-cy";
 },
 {
 glyphname = "dze-cy";
@@ -167097,6 +167698,7 @@ schwa,
 "umacron-cy.ss01",
 "io-cy.ss01",
 "Lje-cy.ss01",
+"lje-cy.ss01",
 "dje-cy",
 "Shha-cy",
 "shha-cy"
@@ -167189,6 +167791,7 @@ value = (
 "el-cy=el-cy.ss01",
 "El-cy=El-cy.ss01",
 "Lje-cy=Lje-cy.ss01",
+"lje-cy=lje-cy.ss01",
 "Ka-cy=Ka-cy.ss01",
 "Ya-cy=Ya-cy.ss01",
 "ya-cy=ya-cy.ss01"
@@ -167474,6 +168077,7 @@ schwa,
 "umacron-cy.ss01",
 "io-cy.ss01",
 "Lje-cy.ss01",
+"lje-cy.ss01",
 "dje-cy"
 );
 },
@@ -167564,6 +168168,7 @@ value = (
 "el-cy=el-cy.ss01",
 "El-cy=El-cy.ss01",
 "Lje-cy=Lje-cy.ss01",
+"lje-cy=lje-cy.ss01",
 "Ka-cy=Ka-cy.ss01"
 );
 },
@@ -167649,6 +168254,7 @@ schwa,
 "umacron-cy.ss01",
 "io-cy.ss01",
 "Lje-cy.ss01",
+"lje-cy.ss01",
 "dje-cy"
 );
 },
@@ -167739,6 +168345,7 @@ value = (
 "el-cy=el-cy.ss01",
 "El-cy=El-cy.ss01",
 "Lje-cy=Lje-cy.ss01",
+"lje-cy=lje-cy.ss01",
 "Ka-cy=Ka-cy.ss01"
 );
 },
@@ -167849,6 +168456,7 @@ schwa,
 "umacron-cy.ss01",
 "io-cy.ss01",
 "Lje-cy.ss01",
+"lje-cy.ss01",
 "dje-cy"
 );
 },
@@ -167939,6 +168547,7 @@ value = (
 "el-cy=el-cy.ss01",
 "El-cy=El-cy.ss01",
 "Lje-cy=Lje-cy.ss01",
+"lje-cy=lje-cy.ss01",
 "Ka-cy=Ka-cy.ss01"
 );
 },
@@ -168024,6 +168633,7 @@ schwa,
 "umacron-cy.ss01",
 "io-cy.ss01",
 "Lje-cy.ss01",
+"lje-cy.ss01",
 "dje-cy"
 );
 },
@@ -168114,6 +168724,7 @@ value = (
 "el-cy=el-cy.ss01",
 "El-cy=El-cy.ss01",
 "Lje-cy=Lje-cy.ss01",
+"lje-cy=lje-cy.ss01",
 "Ka-cy=Ka-cy.ss01"
 );
 },
@@ -168198,6 +168809,7 @@ schwa,
 "umacron-cy.ss01",
 "io-cy.ss01",
 "Lje-cy.ss01",
+"lje-cy.ss01",
 "dje-cy"
 );
 },
@@ -168288,6 +168900,7 @@ value = (
 "el-cy=el-cy.ss01",
 "El-cy=El-cy.ss01",
 "Lje-cy=Lje-cy.ss01",
+"lje-cy=lje-cy.ss01",
 "Ka-cy=Ka-cy.ss01"
 );
 },
@@ -168373,6 +168986,7 @@ schwa,
 "umacron-cy.ss01",
 "io-cy.ss01",
 "Lje-cy.ss01",
+"lje-cy.ss01",
 "dje-cy"
 );
 },
@@ -168463,6 +169077,7 @@ value = (
 "el-cy=el-cy.ss01",
 "El-cy=El-cy.ss01",
 "Lje-cy=Lje-cy.ss01",
+"lje-cy=lje-cy.ss01",
 "Ka-cy=Ka-cy.ss01"
 );
 },
@@ -168548,6 +169163,7 @@ schwa,
 "umacron-cy.ss01",
 "io-cy.ss01",
 "Lje-cy.ss01",
+"lje-cy.ss01",
 "dje-cy"
 );
 },
@@ -168638,6 +169254,7 @@ value = (
 "el-cy=el-cy.ss01",
 "El-cy=El-cy.ss01",
 "Lje-cy=Lje-cy.ss01",
+"lje-cy=lje-cy.ss01",
 "Ka-cy=Ka-cy.ss01"
 );
 },
@@ -168724,6 +169341,7 @@ schwa,
 "umacron-cy.ss01",
 "io-cy.ss01",
 "Lje-cy.ss01",
+"lje-cy.ss01",
 "dje-cy"
 );
 },
@@ -168814,6 +169432,7 @@ value = (
 "el-cy=el-cy.ss01",
 "El-cy=El-cy.ss01",
 "Lje-cy=Lje-cy.ss01",
+"lje-cy=lje-cy.ss01",
 "Ka-cy=Ka-cy.ss01"
 );
 },
@@ -168899,6 +169518,7 @@ schwa,
 "umacron-cy.ss01",
 "io-cy.ss01",
 "Lje-cy.ss01",
+"lje-cy.ss01",
 "dje-cy"
 );
 },
@@ -168989,6 +169609,7 @@ value = (
 "el-cy=el-cy.ss01",
 "El-cy=El-cy.ss01",
 "Lje-cy=Lje-cy.ss01",
+"lje-cy=lje-cy.ss01",
 "Ka-cy=Ka-cy.ss01"
 );
 },

@@ -2,86 +2,10 @@
 .appVersion = "3536";
 .formatVersion = 3;
 DisplayStrings = (
-"Ħ",
-"/D.ss01",
-"Ẹ",
-"ǴĞ",
-"/F.swsh",
-"/_corner.caps_vert H",
-"/_corner.left/H.ss01",
 "Ḩ",
-"̣Ǩ",
-"Ǉ",
-"/_corner.caps_swash_vert/M.swsh",
-"/_corner.caps_vert.001/_corner.caps_swash_vert/Ndotbelow.ss01",
-"Œ",
-"/Thorn.ss01",
-"RŔ",
-"Ŕ",
-"/S.swsh",
-"/S.ss01",
-"̨Ţ",
-"/_corner.caps_vert/_corner.caps_swash_vert Ú",
-"/Ycircumflex.ss01",
-"/_corner.right_swash/aacute.ss01",
-"ď",
-"/_textfstem/f.ss01",
-"ıí/i.ss01",
-"/jdotless.swsh j",
-"/ka-cy.ss01/_corner.right_swash ĺ",
-"/_corner.left/stem_lc_short/arch_n_text/stem_lc_short/arch_n/n.ss01",
-r,
-"/tdieresis.ss01",
-"ú",
-"/y.ss01",
-"/u.ss01/ubar.ss01",
-"/t_h.dlig.ss01",
-"/E.ss01 Ш/_Tse_base/Softsign-cy.ss01/H.ss01/y.ss01/hbar.ss01/hcaron.ss01/hbar.ss01/h.ss01/hbar.ss01/tshe-cy.ss01",
-"ђ",
-"/arch_n_eng ђ",
-"ң",
-"һ",
-"¾/one.dnom",
-"!",
-"?",
-"#",
-"–",
-"“",
-"©",
-"‡",
-"/D.swsh/AE.swsh",
-"/E.ss01",
-"/F.ss01",
-"/I.swsh",
-"Ĵ",
-"Ǉ",
-M,
-"/Rinvertedbreve.ss01",
-"</Y.ss01 Ùẞ",
-"/Z.ss01",
-"Ɲ",
-"/R_A.dlig.ss01",
-"/T_h.dlig.ss01",
-"/stem_lc_short/m.ss01/l.swsh h",
-"/y.ss01 vß",
-"/t_h.dlig",
-"Б",
-"Ґ",
-"/Zhe-cy.ss01",
-"/Ii-cy.ss01",
-"/Em-cy.ss01",
-"П",
-"/Sha-cy.ss01",
-"Ђ",
-"/Shha-cy.001",
-"/en-cy.ss01",
-"/shcha-cy.ss01",
-"7",
-"/_smallY",
-"/AE.swsh",
-"Ĳ",
-"/Thorn.ss01",
-m
+"/lje-cy.ss01",
+"л/el-cy.ss01",
+c
 );
 axes = (
 {
@@ -663,6 +587,7 @@ sub h by h.ss01;
 sub hbar by hbar.ss01;
 sub hbrevebelow by hbrevebelow.ss01;
 sub hcaron by hcaron.ss01;
+sub hcedilla by hcedilla.ss01;
 sub hcircumflex by hcircumflex.ss01;
 sub hdotbelow by hdotbelow.ss01;
 sub i by i.ss01;
@@ -678,6 +603,7 @@ sub idotaccent by idotaccent.ss01;
 sub idotbelow by idotbelow.ss01;
 sub igrave by igrave.ss01;
 sub ihookabove by ihookabove.ss01;
+sub iigrave-cy by iigrave-cy.ss01;
 sub iinvertedbreve by iinvertedbreve.ss01;
 sub imacron by imacron.ss01;
 sub iogonek by iogonek.ss01;
@@ -695,10 +621,13 @@ sub kcommaaccent by kcommaaccent.ss01;
 sub l by l.ss01;
 sub lacute by lacute.ss01;
 sub lcaron by lcaron.ss01;
+sub lcircumflexbelow by lcircumflexbelow.ss01;
 sub lcommaaccent by lcommaaccent.ss01;
 sub ldot by ldot.ss01;
 sub ldotbelow by ldotbelow.ss01;
+sub ldotbelowmacron by ldotbelowmacron.ss01;
 sub lj by lj.ss01;
+sub lje-cy by lje-cy.ss01;
 sub lmacronbelow by lmacronbelow.ss01;
 sub lslash by lslash.ss01;
 sub m by m.ss01;
@@ -16892,7 +16821,7 @@ ref = cedillacomb;
 width = 736;
 }
 );
-unicode = (7720,7721);
+unicode = 7720;
 },
 {
 glyphname = Hcircumflex;
@@ -21556,7 +21485,7 @@ ref = circumflexbelowcomb;
 width = 521;
 }
 );
-unicode = (7740,7741);
+unicode = 7740;
 },
 {
 glyphname = Lcommaaccent;
@@ -21759,7 +21688,7 @@ ref = macroncomb.case;
 width = 521;
 }
 );
-unicode = (7736,7737);
+unicode = 7736;
 },
 {
 glyphname = Lj;
@@ -41661,7 +41590,7 @@ ref = dotaccentcomb.case;
 width = 1051;
 }
 );
-unicode = (7814,7815);
+unicode = 7814;
 },
 {
 glyphname = Wdotbelow;
@@ -41706,7 +41635,7 @@ ref = dotbelowcomb;
 width = 1051;
 }
 );
-unicode = (7816,7817);
+unicode = 7816;
 },
 {
 glyphname = Wgrave;
@@ -46422,11 +46351,11 @@ alignment = -1;
 ref = N.ss01;
 },
 {
-pos = (434,42);
+pos = (435,42);
 ref = engtail;
 }
 );
-width = 693;
+width = 694;
 },
 {
 layerId = m004;
@@ -53259,7 +53188,7 @@ AngleInDegrees = 270;
 };
 }),
 (165,508,o),
-(60,403,o),
+(61,403,o),
 (41,244,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
@@ -53317,9 +53246,9 @@ AngleInDegrees = 270;
 };
 }),
 (212,122,o),
-(178,172,o),
+(180,172,o),
 (191,264,cs),
-(201,341,o),
+(200,341,o),
 (253,392,o),
 (306,392,cs,{
 "Letterink-NibData" = {
@@ -53953,7 +53882,7 @@ shapes = (
 ref = c;
 },
 {
-pos = (172,-11);
+pos = (174,0);
 ref = cedillacomb;
 }
 );
@@ -54058,7 +53987,7 @@ shapes = (
 ref = c;
 },
 {
-pos = (172,-11);
+pos = (174,0);
 ref = cedillacomb;
 },
 {
@@ -59076,6 +59005,103 @@ width = 55;
 };
 },
 {
+glyphname = hcedilla;
+kernRight = m;
+layers = (
+{
+layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
+shapes = (
+{
+ref = h;
+},
+{
+alignment = -1;
+pos = (-8,0);
+ref = cedillacomb;
+}
+);
+width = 581;
+},
+{
+layerId = "E3F1072B-0B24-4A31-98F2-2D5ADE0E752A";
+shapes = (
+{
+ref = h;
+},
+{
+alignment = -1;
+pos = (-1,0);
+ref = cedillacomb;
+}
+);
+width = 598;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = h;
+},
+{
+alignment = -1;
+pos = (-4,0);
+ref = cedillacomb;
+}
+);
+width = 613;
+}
+);
+unicode = 7721;
+},
+{
+glyphname = hcedilla.ss01;
+kernRight = h2;
+layers = (
+{
+layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
+shapes = (
+{
+ref = h.ss01;
+},
+{
+alignment = -1;
+pos = (-8,0);
+ref = cedillacomb;
+}
+);
+width = 545;
+},
+{
+layerId = "E3F1072B-0B24-4A31-98F2-2D5ADE0E752A";
+shapes = (
+{
+ref = h.ss01;
+},
+{
+alignment = -1;
+pos = (1,0);
+ref = cedillacomb;
+}
+);
+width = 570;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = h.ss01;
+},
+{
+alignment = -1;
+pos = (4,0);
+ref = cedillacomb;
+}
+);
+width = 589;
+}
+);
+},
+{
 glyphname = hcircumflex.ss01;
 layers = (
 {
@@ -61400,18 +61426,18 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(211,194,l),
-(253,511,l,{
+(213,194,l),
+(255,511,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(88,511,l,{
+(90,511,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(46,194,l,{
+(48,194,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -61419,15 +61445,15 @@ AngleInDegrees = 90;
 );
 },
 {
-pos = (-8,0);
+pos = (-6,0);
 ref = dotaccentcomb;
 },
 {
-pos = (270,0);
+pos = (272,0);
 ref = j.swsh;
 }
 );
-width = 548;
+width = 550;
 },
 {
 hints = (
@@ -61508,21 +61534,21 @@ layerId = m004;
 shapes = (
 {
 alignment = -1;
-pos = (-7,0);
+pos = (-5,0);
 ref = i.ss01;
 },
 {
 alignment = -1;
-pos = (280,0);
+pos = (282,0);
 ref = jdotless;
 },
 {
 alignment = -1;
-pos = (285,0);
+pos = (287,0);
 ref = dotaccentcomb;
 }
 );
-width = 556;
+width = 558;
 },
 {
 layerId = "E3F1072B-0B24-4A31-98F2-2D5ADE0E752A";
@@ -64504,7 +64530,7 @@ shapes = (
 ref = "ka-cy.ss01";
 }
 );
-width = 515;
+width = 516;
 }
 );
 unicode = 312;
@@ -65436,6 +65462,209 @@ width = 251;
 }
 );
 unicode = 7735;
+},
+{
+glyphname = ldotbelowmacron;
+kernRight = m;
+layers = (
+{
+layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
+shapes = (
+{
+ref = l;
+},
+{
+ref = dotbelowcomb;
+},
+{
+pos = (-118,44);
+ref = macroncomb.case;
+}
+);
+width = 220;
+},
+{
+layerId = "E3F1072B-0B24-4A31-98F2-2D5ADE0E752A";
+shapes = (
+{
+ref = l;
+},
+{
+pos = (-1,-4);
+ref = dotbelowcomb;
+},
+{
+pos = (-114,43);
+ref = macroncomb.case;
+}
+);
+width = 251;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = l;
+},
+{
+pos = (17,-12);
+ref = dotbelowcomb;
+},
+{
+pos = (-121,43);
+ref = macroncomb.case;
+}
+);
+width = 317;
+}
+);
+unicode = 7737;
+},
+{
+glyphname = ldotbelowmacron.ss01;
+layers = (
+{
+layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
+shapes = (
+{
+ref = l.ss01;
+},
+{
+pos = (-14,0);
+ref = dotbelowcomb;
+},
+{
+pos = (-118,44);
+ref = macroncomb.case;
+}
+);
+width = 186;
+},
+{
+layerId = "E3F1072B-0B24-4A31-98F2-2D5ADE0E752A";
+shapes = (
+{
+ref = l.ss01;
+},
+{
+pos = (-6,-1);
+ref = dotbelowcomb;
+},
+{
+pos = (-112,43);
+ref = macroncomb.case;
+}
+);
+width = 216;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = l.ss01;
+},
+{
+pos = (1,0);
+ref = dotbelowcomb;
+},
+{
+pos = (-113,43);
+ref = macroncomb.case;
+}
+);
+width = 276;
+}
+);
+},
+{
+glyphname = lcircumflexbelow;
+kernRight = m;
+layers = (
+{
+layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
+shapes = (
+{
+ref = l;
+},
+{
+pos = (-56,0);
+ref = circumflexbelowcomb;
+}
+);
+width = 220;
+},
+{
+layerId = "E3F1072B-0B24-4A31-98F2-2D5ADE0E752A";
+shapes = (
+{
+ref = l;
+},
+{
+pos = (-61,-4);
+ref = circumflexbelowcomb;
+}
+);
+width = 251;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = l;
+},
+{
+pos = (-81,-12);
+ref = circumflexbelowcomb;
+}
+);
+width = 317;
+}
+);
+unicode = 7741;
+},
+{
+glyphname = lcircumflexbelow.ss01;
+layers = (
+{
+layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
+shapes = (
+{
+ref = l.ss01;
+},
+{
+pos = (-70,0);
+ref = circumflexbelowcomb;
+}
+);
+width = 186;
+},
+{
+layerId = "E3F1072B-0B24-4A31-98F2-2D5ADE0E752A";
+shapes = (
+{
+ref = l.ss01;
+},
+{
+pos = (-66,-1);
+ref = circumflexbelowcomb;
+}
+);
+width = 216;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = l.ss01;
+},
+{
+pos = (-97,0);
+ref = circumflexbelowcomb;
+}
+);
+width = 276;
+}
+);
 },
 {
 glyphname = ldotbelow.ss01;
@@ -78368,6 +78597,100 @@ width = 231;
 };
 },
 {
+glyphname = wdotbelow;
+kernLeft = v;
+kernRight = v;
+layers = (
+{
+layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
+shapes = (
+{
+ref = w;
+},
+{
+pos = (270,0);
+ref = dotbelowcomb;
+}
+);
+width = 749;
+},
+{
+layerId = "E3F1072B-0B24-4A31-98F2-2D5ADE0E752A";
+shapes = (
+{
+ref = w;
+},
+{
+pos = (272,0);
+ref = dotbelowcomb;
+}
+);
+width = 759;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = w;
+},
+{
+pos = (274,0);
+ref = dotbelowcomb;
+}
+);
+width = 769;
+}
+);
+unicode = 7817;
+},
+{
+glyphname = wdotaccent;
+kernLeft = v;
+kernRight = v;
+layers = (
+{
+layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
+shapes = (
+{
+ref = w;
+},
+{
+pos = (277,5);
+ref = dotaccentcomb;
+}
+);
+width = 749;
+},
+{
+layerId = "E3F1072B-0B24-4A31-98F2-2D5ADE0E752A";
+shapes = (
+{
+ref = w;
+},
+{
+pos = (275,-3);
+ref = dotaccentcomb;
+}
+);
+width = 759;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = w;
+},
+{
+pos = (243,0);
+ref = dotaccentcomb;
+}
+);
+width = 769;
+}
+);
+unicode = 7815;
+},
+{
 glyphname = x;
 kernLeft = x;
 kernRight = x;
@@ -83196,7 +83519,7 @@ pos = (5,0);
 ref = _textfstem;
 }
 );
-width = 736;
+width = 735;
 },
 {
 anchors = (
@@ -83302,7 +83625,7 @@ pos = (3,0);
 ref = _textfstem;
 }
 );
-width = 1018;
+width = 1015;
 },
 {
 anchors = (
@@ -83739,7 +84062,7 @@ pos = (6,0);
 ref = _textfstem;
 }
 );
-width = 769;
+width = 768;
 }
 );
 metricLeft = f.ss01;
@@ -83887,7 +84210,7 @@ AngleInDegrees = "90";
 );
 }
 );
-width = 718;
+width = 717;
 },
 {
 anchors = (
@@ -84792,7 +85115,7 @@ pos = (-5,0);
 ref = _textfstem;
 }
 );
-width = 496;
+width = 495;
 },
 {
 anchors = (
@@ -84833,7 +85156,7 @@ pos = (-5,0);
 ref = _textfstem;
 }
 );
-width = 670;
+width = 667;
 },
 {
 anchors = (
@@ -85011,7 +85334,7 @@ pos = (-4,0);
 ref = _textfstem;
 }
 );
-width = 508;
+width = 507;
 }
 );
 metricLeft = f.ss01;
@@ -92176,7 +92499,7 @@ ref = gravecomb.case;
 width = 757;
 }
 );
-unicode = (1037,1117);
+unicode = 1037;
 },
 {
 glyphname = "Iigrave-cy.ss01";
@@ -97511,7 +97834,7 @@ layers = (
 anchors = (
 {
 name = top;
-pos = (331,684);
+pos = (338,684);
 }
 );
 layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
@@ -97519,22 +97842,22 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(266,648,l,{
+(273,648,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 358.5679;
 };
 }),
-(270,684,l,{
+(277,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(62,684,l,{
+(69,684,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(58,648,l,{
+(65,648,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -97542,11 +97865,11 @@ AngleInDegrees = 90;
 );
 },
 {
-pos = (98,0);
+pos = (105,0);
 ref = "Softsign-cy.ss01";
 }
 );
-width = 649;
+width = 653;
 },
 {
 anchors = (
@@ -97624,7 +97947,7 @@ pos = (129,0);
 ref = "Softsign-cy.ss01";
 }
 );
-width = 684;
+width = 681;
 }
 );
 metricRight = "Softsign-cy";
@@ -97855,7 +98178,7 @@ width = 1089;
 );
 metricLeft = "El-cy";
 metricRight = "Softsign-cy";
-unicode = (1033,1113);
+unicode = 1033;
 },
 {
 glyphname = "Lje-cy.ss01";
@@ -105589,6 +105912,99 @@ width = 604;
 unicode = 1081;
 },
 {
+glyphname = "iigrave-cy";
+kernLeft = n;
+kernRight = m;
+layers = (
+{
+layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
+shapes = (
+{
+ref = "ii-cy";
+},
+{
+pos = (98,2);
+ref = gravecomb;
+}
+);
+width = 579;
+},
+{
+layerId = "E3F1072B-0B24-4A31-98F2-2D5ADE0E752A";
+shapes = (
+{
+ref = "ii-cy";
+},
+{
+pos = (90,0);
+ref = gravecomb;
+}
+);
+width = 604;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = "ii-cy";
+},
+{
+pos = (71,10);
+ref = gravecomb;
+}
+);
+width = 640;
+}
+);
+unicode = 1117;
+},
+{
+glyphname = "iigrave-cy.ss01";
+kernLeft = n;
+kernRight = n;
+layers = (
+{
+layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
+shapes = (
+{
+ref = "ii-cy.ss01";
+},
+{
+pos = (91,0);
+ref = gravecomb;
+}
+);
+width = 551;
+},
+{
+layerId = "E3F1072B-0B24-4A31-98F2-2D5ADE0E752A";
+shapes = (
+{
+ref = "ii-cy.ss01";
+},
+{
+pos = (82,0);
+ref = gravecomb;
+}
+);
+width = 576;
+},
+{
+layerId = m004;
+shapes = (
+{
+ref = "ii-cy.ss01";
+},
+{
+pos = (68,10);
+ref = gravecomb;
+}
+);
+width = 594;
+}
+);
+},
+{
 glyphname = "iishort-cy.ss01";
 kernLeft = n;
 layers = (
@@ -105844,11 +106260,11 @@ width = 561;
 anchors = (
 {
 name = bottomright;
-pos = (496,0);
+pos = (497,0);
 },
 {
 name = top;
-pos = (272,498);
+pos = (273,498);
 }
 );
 layerId = "E3F1072B-0B24-4A31-98F2-2D5ADE0E752A";
@@ -105856,116 +106272,116 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(471,41,l,{
+(472,41,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 285.70864;
 };
 }),
-(422,55,o),
-(405,108,o),
-(387,153,cs),
-(357,225,o),
-(315,267,o),
-(238,267,c,{
+(423,55,o),
+(406,108,o),
+(388,153,cs),
+(358,225,o),
+(316,267,o),
+(239,267,c,{
 "Letterink-NibData" = {
 AngleInDegrees = 62.1759;
 };
 }),
-(236,251,l,{
+(237,251,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 62.1759;
 };
 }),
-(287,251,o),
-(335,286,o),
-(367,333,cs),
-(380,352,o),
-(387,368,o),
-(399,396,cs),
-(413,429,o),
-(421,453,o),
-(457,453,cs,{
+(288,251,o),
+(336,286,o),
+(368,333,cs),
+(381,352,o),
+(388,368,o),
+(400,396,cs),
+(414,429,o),
+(422,453,o),
+(458,453,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 59.03624;
 };
 }),
-(473,453,o),
-(485,447,o),
-(492,440,c,{
+(474,453,o),
+(486,447,o),
+(493,440,c,{
 "Letterink-NibData" = {
 AngleInDegrees = 20.09523;
 };
 }),
-(526,494,l,{
+(527,494,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 290.1363;
 };
 }),
-(510,509,o),
-(484,518,o),
-(458,518,cs),
-(390,518,o),
-(360,467,o),
-(337,414,cs,{
+(511,509,o),
+(485,518,o),
+(459,518,cs),
+(391,518,o),
+(361,467,o),
+(338,414,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 194.47029;
 };
 }),
-(326,390,o),
-(317,366,o),
-(301,344,cs,{
+(327,390,o),
+(318,366,o),
+(302,344,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 214.38035;
 };
 }),
-(287,325,o),
-(253,291,o),
-(198,291,c,{
+(288,325,o),
+(254,291,o),
+(199,291,c,{
 "Letterink-NibData" = {
 AngleInDegrees = 264.28941;
 };
 }),
-(136,291,l),
-(162,499,l,{
+(137,291,l),
+(163,499,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(90,499,l,{
+(91,499,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(29,0,l,{
+(30,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(101,0,l),
-(128,223,l,{
+(102,0,l),
+(129,223,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 89.04516;
 };
 }),
-(190,223,l,{
+(191,223,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 92.1211;
 };
 }),
-(262,223,o),
-(297,185,o,{
+(263,223,o),
+(298,185,o,{
 "Letterink-NibData" = {
 AngleInDegrees = 153.43495;
 };
 }),
-(326,118,cs,{
+(327,118,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 153.43495;
 };
 }),
-(347,68,o),
-(365,4,o),
-(445,-18,c,{
+(348,68,o),
+(366,4,o),
+(446,-18,c,{
 "Letterink-NibData" = {
 AngleInDegrees = 14.67639;
 };
@@ -105973,7 +106389,7 @@ AngleInDegrees = 14.67639;
 );
 }
 );
-width = 516;
+width = 517;
 }
 );
 metricLeft = "pe-cy";
@@ -106168,11 +106584,11 @@ width = 558;
 anchors = (
 {
 name = bottomright;
-pos = (487,0);
+pos = (488,0);
 },
 {
 name = top;
-pos = (285,499);
+pos = (286,499);
 }
 );
 layerId = "E3F1072B-0B24-4A31-98F2-2D5ADE0E752A";
@@ -106180,103 +106596,103 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(236,249,l,{
+(237,249,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 65.96571;
 };
 }),
-(310,249,o),
-(362,302,o),
-(393,341,cs,{
+(311,249,o),
+(363,302,o),
+(394,341,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 26.56505;
 };
 }),
-(408,360,o),
-(426,386,o),
-(447,409,cs,{
+(409,360,o),
+(427,386,o),
+(448,409,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 39.80557;
 };
 }),
-(464,427,o),
-(486,447,o),
-(504,451,c,{
+(465,427,o),
+(487,447,o),
+(505,451,c,{
 "Letterink-NibData" = {
 AngleInDegrees = 344.0546;
 };
 }),
-(492,512,l,{
+(493,512,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 253.88658;
 };
 }),
-(424,494,o),
-(385,428,o),
-(357,391,cs),
-(320,342,o),
-(262,290,o),
-(196,290,c,{
+(425,494,o),
+(386,428,o),
+(358,391,cs),
+(321,342,o),
+(263,290,o),
+(197,290,c,{
 "Letterink-NibData" = {
 AngleInDegrees = 272.2026;
 };
 }),
-(136,290,l),
-(162,500,l,{
+(137,290,l),
+(163,500,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(90,500,l,{
+(91,500,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(29,0,l,{
+(30,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(101,0,l),
-(128,223,l,{
+(102,0,l),
+(129,223,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(190,223,ls,{
+(191,223,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = 97.47156;
 };
 }),
-(262,223,o),
-(297,185,o,{
+(263,223,o),
+(298,185,o,{
 "Letterink-NibData" = {
 AngleInDegrees = "153.43495";
 };
 }),
-(326,118,cs,{
+(327,118,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "153.43495";
 };
 }),
-(347,68,o),
-(365,4,o),
-(445,-18,c,{
+(348,68,o),
+(366,4,o),
+(446,-18,c,{
 "Letterink-NibData" = {
 AngleInDegrees = "14.67639";
 };
 }),
-(471,41,l,{
+(472,41,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "285.70864";
 };
 }),
-(421,55,o),
-(404,113,o),
-(387,153,cs),
-(357,223,o),
-(318,267,o),
-(238,267,c,{
+(422,55,o),
+(405,113,o),
+(388,153,cs),
+(358,223,o),
+(319,267,o),
+(239,267,c,{
 "Letterink-NibData" = {
 AngleInDegrees = "62.1759";
 };
@@ -106284,7 +106700,7 @@ AngleInDegrees = "62.1759";
 );
 }
 );
-width = 515;
+width = 516;
 }
 );
 metricLeft = "pe-cy";
@@ -106326,11 +106742,11 @@ shapes = (
 ref = "ka-cy";
 },
 {
-pos = (137,-2);
+pos = (138,-2);
 ref = acutecomb;
 }
 );
-width = 516;
+width = 517;
 }
 );
 unicode = 1116;
@@ -106372,11 +106788,11 @@ shapes = (
 ref = "ka-cy.ss01";
 },
 {
-pos = (150,-1);
+pos = (151,-1);
 ref = acutecomb;
 }
 );
-width = 515;
+width = 516;
 }
 );
 },
@@ -106724,20 +107140,20 @@ nodes = (
 (201,106,o),
 (222,182,cs),
 (246,265,o),
-(264,370,o),
-(270,450,c),
-(237,431,l),
-(492,431,l),
-(464,450,l),
-(445,320,o),
+(264,371,o),
+(270,451,c),
+(237,432,l),
+(492,432,l),
+(464,451,l),
+(445,321,o),
 (420,90,o),
 (414,0,c),
 (486,0,l),
 (492,103,o),
-(523,390,o),
-(545,499,c),
-(201,499,l),
-(200,423,o),
+(523,391,o),
+(543,500,c),
+(201,500,l),
+(200,424,o),
 (180,293,o),
 (151,192,cs),
 (133,124,o),
@@ -107438,20 +107854,20 @@ nodes = (
 (159,110,o),
 (179,181,cs),
 (208,286,o),
-(221,370,o),
-(227,450,c),
-(194,431,l),
-(449,431,l),
-(420,450,l),
-(401,320,o),
+(221,371,o),
+(227,451,c),
+(194,432,l),
+(449,432,l),
+(420,451,l),
+(401,321,o),
 (377,90,o),
 (371,0,c),
 (443,0,l),
 (449,103,o),
-(480,391,o),
-(501,499,c),
-(158,499,l),
-(155,394,o),
+(480,392,o),
+(499,500,c),
+(158,500,l),
+(155,395,o),
 (135,293,o),
 (108,190,cs),
 (90,124,o),
@@ -108830,7 +109246,7 @@ AngleInDegrees = 90;
 );
 }
 );
-width = 553;
+width = 552;
 }
 );
 metricRight = "pe-cy";
@@ -108995,7 +109411,7 @@ width = 559;
 anchors = (
 {
 name = bottomright;
-pos = (498,0);
+pos = (499,0);
 }
 );
 layerId = "E3F1072B-0B24-4A31-98F2-2D5ADE0E752A";
@@ -109003,34 +109419,34 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(102,0,l),
-(155,433,l,{
+(103,0,l),
+(156,433,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(420,433,l,{
+(421,433,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(367,0,l,{
+(368,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(438,0,l),
-(499,500,l,{
+(439,0,l),
+(500,500,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(90,500,l,{
+(91,500,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(29,0,l,{
+(30,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -110148,7 +110564,7 @@ AngleInDegrees = "90";
 );
 }
 );
-width = 570;
+width = 569;
 }
 );
 metricRight = "pe-cy";
@@ -110390,7 +110806,7 @@ AngleInDegrees = 90;
 );
 }
 );
-width = 523;
+width = 522;
 }
 );
 metricRight = "pe-cy";
@@ -110824,7 +111240,7 @@ pos = (-91,0);
 ref = _desc_cy.lc;
 }
 );
-width = 984;
+width = 985;
 },
 {
 anchors = (
@@ -110972,7 +111388,7 @@ pos = (-119,0);
 ref = _desc_cy.lc;
 }
 );
-width = 880;
+width = 879;
 }
 );
 metricRight = "endescender-cy";
@@ -111260,7 +111676,7 @@ pos = (-126,0);
 ref = _desc_cy.lc;
 }
 );
-width = 949;
+width = 950;
 },
 {
 anchors = (
@@ -111400,7 +111816,7 @@ pos = (-146,0);
 ref = _desc_cy.lc;
 }
 );
-width = 853;
+width = 852;
 }
 );
 metricLeft = n;
@@ -111633,7 +112049,7 @@ AngleInDegrees = "90.1345";
 );
 }
 );
-width = 543;
+width = 542;
 }
 );
 metricLeft = n;
@@ -111712,28 +112128,28 @@ layerId = "E3F1072B-0B24-4A31-98F2-2D5ADE0E752A";
 shapes = (
 {
 angle = 180;
-pos = (528,500);
+pos = (530,500);
 ref = "pe-cy";
 },
 {
 closed = 1;
 nodes = (
-(171,-140,l,{
+(173,-140,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(243,-140,l,{
+(245,-140,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "0.3237";
 };
 }),
-(265,39,l,{
+(267,39,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(193,39,l)
+(195,39,l)
 );
 }
 );
@@ -111988,40 +112404,40 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(50,178,ls),
-(36,60,o),
-(100,-10,o),
-(219,-10,cs),
-(236,-10,ls),
-(333,-10,o),
-(426,43,o),
-(438,136,cs),
-(450,227,o),
-(384,298,o),
-(266,297,cs),
-(218,297,o),
-(149,294,o),
-(100,278,c),
-(124,224,l),
-(163,229,o),
-(219,230,o),
-(266,230,cs),
-(338,231,o),
-(373,198,o),
-(366,144,cs),
-(358,85,o),
-(309,57,o),
-(236,57,cs),
-(219,57,ls),
-(143,57,o),
-(112,93,o),
-(122,170,cs),
-(163,500,l),
-(90,500,l)
+(49,178,ls),
+(35,60,o),
+(99,-10,o),
+(218,-10,cs),
+(235,-10,ls),
+(332,-10,o),
+(425,43,o),
+(437,136,cs),
+(449,227,o),
+(383,298,o),
+(265,297,cs),
+(217,297,o),
+(148,294,o),
+(99,278,c),
+(123,224,l),
+(162,229,o),
+(218,230,o),
+(265,230,cs),
+(337,231,o),
+(372,198,o),
+(365,144,cs),
+(357,85,o),
+(308,57,o),
+(235,57,cs),
+(218,57,ls),
+(142,57,o),
+(111,93,o),
+(121,170,cs),
+(162,500,l),
+(89,500,l)
 );
 }
 );
-width = 476;
+width = 475;
 }
 );
 metricLeft = "=|pe-cy";
@@ -112234,7 +112650,7 @@ pos = (86,0);
 ref = "softsign-cy.ss01";
 }
 );
-width = 614;
+width = 612;
 },
 {
 layerId = "E3F1072B-0B24-4A31-98F2-2D5ADE0E752A";
@@ -112269,7 +112685,7 @@ pos = (78,0);
 ref = "softsign-cy.ss01";
 }
 );
-width = 553;
+width = 554;
 }
 );
 metricRight = "softsign-cy";
@@ -112478,6 +112894,259 @@ width = 814;
 metricLeft = n;
 metricRight = "softsign-cy";
 unicode = 1114;
+},
+{
+glyphname = "lje-cy";
+kernLeft = lchook;
+kernRight = soft;
+layers = (
+{
+layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
+shapes = (
+{
+closed = 1;
+nodes = (
+(-4,7,o),
+(17,-8,o),
+(46,-8,cs),
+(130,-8,o),
+(164,109,o),
+(182,176,cs),
+(210,269,o),
+(229,392,o),
+(236,473,c),
+(218,464,l),
+(489,464,l),
+(518,500,l),
+(199,500,l),
+(196,421,o),
+(174,284,o),
+(145,182,cs),
+(127,115,o),
+(99,28,o),
+(50,28,cs),
+(37,28,o),
+(22,37,o),
+(13,50,c),
+(-18,28,l)
+);
+},
+{
+alignment = -1;
+pos = (392,0);
+ref = "softsign-cy.ss01";
+}
+);
+width = 843;
+},
+{
+layerId = "E3F1072B-0B24-4A31-98F2-2D5ADE0E752A";
+shapes = (
+{
+closed = 1;
+nodes = (
+(1,1,o),
+(30,-14,o),
+(60,-14,cs),
+(164,-14,o),
+(201,106,o),
+(222,182,cs),
+(246,265,o),
+(264,371,o),
+(270,451,c),
+(237,432,l),
+(492,432,l),
+(545,500,l),
+(201,500,l),
+(200,424,o),
+(180,293,o),
+(151,192,cs),
+(133,124,o),
+(112,54,o),
+(71,54,cs),
+(59,54,o),
+(46,60,o),
+(37,71,c),
+(-19,27,l)
+);
+},
+{
+alignment = -1;
+pos = (382,0);
+ref = "softsign-cy.ss01";
+}
+);
+width = 857;
+},
+{
+layerId = m004;
+shapes = (
+{
+closed = 1;
+nodes = (
+(-14,-6,o),
+(31,-30,o),
+(84,-30,cs),
+(207,-30,o),
+(270,59,o),
+(301,171,cs),
+(321,238,o),
+(335,323,o),
+(349,415,c),
+(270,361,l),
+(501,361,l),
+(621,510,l),
+(197,510,l),
+(178,379,o),
+(166,269,o),
+(142,193,cs),
+(126,134,o),
+(113,118,o),
+(98,118,cs),
+(91,118,o),
+(86,119,o),
+(79,127,c),
+(-38,19,l)
+);
+},
+{
+alignment = -1;
+pos = (379,0);
+ref = "softsign-cy.ss01";
+}
+);
+width = 905;
+}
+);
+metricLeft = "el-cy";
+metricRight = "softsign-cy";
+unicode = 1113;
+},
+{
+glyphname = "lje-cy.ss01";
+kernLeft = lchook;
+kernRight = soft;
+layers = (
+{
+layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
+shapes = (
+{
+closed = 1;
+nodes = (
+(-23,-1,l),
+(-15,-6,o),
+(-7,-8,o),
+(3,-8,cs),
+(86,-8,o),
+(121,113,o),
+(138,174,cs),
+(169,288,o),
+(185,392,o),
+(192,473,c),
+(174,464,l),
+(445,464,l),
+(474,500,l),
+(155,500,l),
+(150,405,o),
+(129,284,o),
+(101,180,cs),
+(84,121,o),
+(55,28,o),
+(8,28,cs),
+(3,28,o),
+(-1,29,o),
+(-5,30,c)
+);
+},
+{
+alignment = -1;
+pos = (349,0);
+ref = "softsign-cy.ss01";
+}
+);
+width = 800;
+},
+{
+layerId = "E3F1072B-0B24-4A31-98F2-2D5ADE0E752A";
+shapes = (
+{
+closed = 1;
+nodes = (
+(-23,-2,l),
+(-11,-11,o),
+(2,-14,o),
+(18,-14,cs),
+(121,-14,o),
+(159,110,o),
+(179,181,cs),
+(208,286,o),
+(221,371,o),
+(227,451,c),
+(194,432,l),
+(449,432,l),
+(501,500,l),
+(158,500,l),
+(155,395,o),
+(135,293,o),
+(108,190,cs),
+(90,124,o),
+(68,54,o),
+(28,54,cs),
+(23,54,o),
+(18,55,o),
+(13,57,c)
+);
+},
+{
+alignment = -1;
+pos = (340,0);
+ref = "softsign-cy.ss01";
+}
+);
+width = 815;
+},
+{
+layerId = m004;
+shapes = (
+{
+closed = 1;
+nodes = (
+(-37,-13,l),
+(-19,-25,o),
+(1,-30,o),
+(29,-30,cs),
+(145,-30,o),
+(203,54,o),
+(240,175,cs),
+(259,238,o),
+(277,323,o),
+(291,415,c),
+(208,361,l),
+(439,361,l),
+(559,510,l),
+(139,510,l),
+(122,397,o),
+(104,275,o),
+(81,194,cs),
+(66,139,o),
+(51,118,o),
+(36,118,cs),
+(34,118,o),
+(29,118,o),
+(27,119,c)
+);
+},
+{
+alignment = -1;
+pos = (318,0);
+ref = "softsign-cy.ss01";
+}
+);
+width = 844;
+}
+);
+metricLeft = "el-cy.ss01";
+metricRight = "softsign-cy";
 },
 {
 glyphname = "dze-cy";
@@ -113264,7 +113933,7 @@ width = 797;
 anchors = (
 {
 name = top;
-pos = (376,500);
+pos = (377,500);
 }
 );
 layerId = "E3F1072B-0B24-4A31-98F2-2D5ADE0E752A";
@@ -113272,53 +113941,53 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(574,-19,o),
-(696,83,o),
-(716,244,cs),
-(737,414,o),
-(638,516,o),
-(499,516,cs,{
+(575,-19,o),
+(697,83,o),
+(717,244,cs),
+(738,414,o),
+(639,516,o),
+(500,516,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(385,516,o),
-(261,439,o),
-(227,284,c,{
+(386,516,o),
+(262,439,o),
+(228,284,c,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(136,284,l),
-(163,500,l,{
+(137,284,l),
+(164,500,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(90,500,l,{
+(91,500,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(29,0,l,{
+(30,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(101,0,l),
-(128,217,l,{
+(102,0,l),
+(129,217,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(219,217,l,{
+(220,217,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 177.22419;
 };
 }),
-(215,60,o),
-(324,-19,o),
-(440,-19,cs,{
+(216,60,o),
+(325,-19,o),
+(441,-19,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -113328,26 +113997,26 @@ AngleInDegrees = 90;
 {
 closed = 1;
 nodes = (
-(348,45,o),
-(279,123,o),
-(294,243,cs),
-(309,368,o),
-(398,451,o),
-(497,451,cs,{
+(349,45,o),
+(280,123,o),
+(295,243,cs),
+(310,368,o),
+(399,451,o),
+(498,451,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
 }),
-(593,451,o),
-(658,378,o),
-(643,254,cs,{
+(594,451,o),
+(659,378,o),
+(644,254,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(628,137,o),
-(548,45,o),
-(442,45,cs,{
+(629,137,o),
+(549,45,o),
+(443,45,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
@@ -113355,7 +114024,7 @@ AngleInDegrees = 270;
 );
 }
 );
-width = 755;
+width = 756;
 }
 );
 metricLeft = "pe-cy";
@@ -113916,7 +114585,7 @@ nodes = (
 );
 }
 );
-width = 498;
+width = 497;
 },
 {
 associatedMasterId = m004;
@@ -115000,7 +115669,7 @@ nodes = (
 );
 }
 );
-width = 480;
+width = 479;
 },
 {
 associatedMasterId = m004;
@@ -115736,7 +116405,7 @@ pos = (-426,0);
 ref = _desc_cy.lc;
 }
 );
-width = 573;
+width = 572;
 }
 );
 metricLeft = "tse-cy";
@@ -115785,7 +116454,7 @@ pos = (-401,0);
 ref = _desc_cy.lc;
 }
 );
-width = 600;
+width = 599;
 }
 );
 metricLeft = "=|n";
@@ -115835,7 +116504,7 @@ pos = (-448,0);
 ref = _desc_cy.lc;
 }
 );
-width = 553;
+width = 552;
 }
 );
 metricRight = "=+30";
@@ -165480,6 +166149,7 @@ schwa,
 "Io-cy.ss01",
 "Iishort-cy.ss01",
 "Iigrave-cy.ss01",
+"iigrave-cy.ss01",
 "Em-cy.ss01",
 "En-cy.ss01",
 "Er-cy.ss01",
@@ -165514,6 +166184,7 @@ schwa,
 "dje-cy",
 "endescender-cy",
 "Lje-cy.ss01",
+"lje-cy.ss01",
 "Shha-cy",
 "shha-cy",
 "Hardsign-cy"
@@ -165742,6 +166413,7 @@ value = (
 "hbrevebelow=hbrevebelow.ss01",
 "hcaron=hcaron.ss01",
 "hcircumflex=hcircumflex.ss01",
+"hcedilla=hcedilla.ss01",
 "hdotbelow=hdotbelow.ss01",
 "i=i.ss01",
 "idotless=idotless.ss01",
@@ -165776,6 +166448,8 @@ value = (
 "lcommaaccent=lcommaaccent.ss01",
 "ldot=ldot.ss01",
 "ldotbelow=ldotbelow.ss01",
+"ldotbelowmacron=ldotbelowmacron.ss01",
+"lcircumflexbelow=lcircumflexbelow.ss01",
 "lmacronbelow=lmacronbelow.ss01",
 "lslash=lslash.ss01",
 "m=m.ss01",
@@ -165853,6 +166527,7 @@ value = (
 "Ii-cy=Ii-cy.ss01",
 "Iishort-cy=Iishort-cy.ss01",
 "Iigrave-cy=Iigrave-cy.ss01",
+"iigrave-cy=iigrave-cy.ss01",
 "Em-cy=Em-cy.ss01",
 "En-cy=En-cy.ss01",
 "Er-cy=Er-cy.ss01",
@@ -165913,6 +166588,7 @@ value = (
 "El-cy=El-cy.ss01",
 "el-cy=el-cy.ss01",
 "Lje-cy=Lje-cy.ss01",
+"lje-cy=lje-cy.ss01",
 "ya-cy=ya-cy.ss01"
 );
 },
@@ -166236,6 +166912,7 @@ schwa,
 "Io-cy.ss01",
 "Iishort-cy.ss01",
 "Iigrave-cy.ss01",
+"iigrave-cy.ss01",
 "Em-cy.ss01",
 "En-cy.ss01",
 "Er-cy.ss01",
@@ -166522,6 +167199,7 @@ value = (
 "hbrevebelow=hbrevebelow.ss01",
 "hcaron=hcaron.ss01",
 "hcircumflex=hcircumflex.ss01",
+"hcedilla=hcedilla.ss01",
 "hdotbelow=hdotbelow.ss01",
 "i=i.ss01",
 "idotless=idotless.ss01",
@@ -166556,6 +167234,8 @@ value = (
 "lcommaaccent=lcommaaccent.ss01",
 "ldot=ldot.ss01",
 "ldotbelow=ldotbelow.ss01",
+"ldotbelowmacron=ldotbelowmacron.ss01",
+"lcircumflexbelow=lcircumflexbelow.ss01",
 "lmacronbelow=lmacronbelow.ss01",
 "lslash=lslash.ss01",
 "m=m.ss01",
@@ -166633,6 +167313,7 @@ value = (
 "Ii-cy=Ii-cy.ss01",
 "Iishort-cy=Iishort-cy.ss01",
 "Iigrave-cy=Iigrave-cy.ss01",
+"iigrave-cy=iigrave-cy.ss01",
 "Em-cy=Em-cy.ss01",
 "En-cy=En-cy.ss01",
 "Er-cy=Er-cy.ss01",
@@ -166739,6 +167420,7 @@ schwa,
 "Io-cy.ss01",
 "Iishort-cy.ss01",
 "Iigrave-cy.ss01",
+"iigrave-cy.ss01",
 "Em-cy.ss01",
 "En-cy.ss01",
 "Er-cy.ss01",
@@ -167025,6 +167707,7 @@ value = (
 "hbrevebelow=hbrevebelow.ss01",
 "hcaron=hcaron.ss01",
 "hcircumflex=hcircumflex.ss01",
+"hcedilla=hcedilla.ss01",
 "hdotbelow=hdotbelow.ss01",
 "i=i.ss01",
 "idotless=idotless.ss01",
@@ -167059,6 +167742,8 @@ value = (
 "lcommaaccent=lcommaaccent.ss01",
 "ldot=ldot.ss01",
 "ldotbelow=ldotbelow.ss01",
+"ldotbelowmacron=ldotbelowmacron.ss01",
+"lcircumflexbelow=lcircumflexbelow.ss01",
 "lmacronbelow=lmacronbelow.ss01",
 "lslash=lslash.ss01",
 "m=m.ss01",
@@ -167136,6 +167821,7 @@ value = (
 "Ii-cy=Ii-cy.ss01",
 "Iishort-cy=Iishort-cy.ss01",
 "Iigrave-cy=Iigrave-cy.ss01",
+"iigrave-cy=iigrave-cy.ss01",
 "Em-cy=Em-cy.ss01",
 "En-cy=En-cy.ss01",
 "Er-cy=Er-cy.ss01",
@@ -167266,6 +167952,7 @@ schwa,
 "Io-cy.ss01",
 "Iishort-cy.ss01",
 "Iigrave-cy.ss01",
+"iigrave-cy.ss01",
 "Em-cy.ss01",
 "En-cy.ss01",
 "Er-cy.ss01",
@@ -167528,6 +168215,7 @@ value = (
 "hbrevebelow=hbrevebelow.ss01",
 "hcaron=hcaron.ss01",
 "hcircumflex=hcircumflex.ss01",
+"hcedilla=hcedilla.ss01",
 "hdotbelow=hdotbelow.ss01",
 "i=i.ss01",
 "idotless=idotless.ss01",
@@ -167562,6 +168250,8 @@ value = (
 "lcommaaccent=lcommaaccent.ss01",
 "ldot=ldot.ss01",
 "ldotbelow=ldotbelow.ss01",
+"ldotbelowmacron=ldotbelowmacron.ss01",
+"lcircumflexbelow=lcircumflexbelow.ss01",
 "lmacronbelow=lmacronbelow.ss01",
 "lslash=lslash.ss01",
 "m=m.ss01",
@@ -167639,6 +168329,7 @@ value = (
 "Ii-cy=Ii-cy.ss01",
 "Iishort-cy=Iishort-cy.ss01",
 "Iigrave-cy=Iigrave-cy.ss01",
+"iigrave-cy=iigrave-cy.ss01",
 "Em-cy=Em-cy.ss01",
 "En-cy=En-cy.ss01",
 "Er-cy=Er-cy.ss01",
@@ -167744,6 +168435,7 @@ schwa,
 "Io-cy.ss01",
 "Iishort-cy.ss01",
 "Iigrave-cy.ss01",
+"iigrave-cy.ss01",
 "Em-cy.ss01",
 "En-cy.ss01",
 "Er-cy.ss01",
@@ -168030,6 +168722,7 @@ value = (
 "hbrevebelow=hbrevebelow.ss01",
 "hcaron=hcaron.ss01",
 "hcircumflex=hcircumflex.ss01",
+"hcedilla=hcedilla.ss01",
 "hdotbelow=hdotbelow.ss01",
 "i=i.ss01",
 "idotless=idotless.ss01",
@@ -168064,6 +168757,8 @@ value = (
 "lcommaaccent=lcommaaccent.ss01",
 "ldot=ldot.ss01",
 "ldotbelow=ldotbelow.ss01",
+"ldotbelowmacron=ldotbelowmacron.ss01",
+"lcircumflexbelow=lcircumflexbelow.ss01",
 "lmacronbelow=lmacronbelow.ss01",
 "lslash=lslash.ss01",
 "m=m.ss01",
@@ -168141,6 +168836,7 @@ value = (
 "Ii-cy=Ii-cy.ss01",
 "Iishort-cy=Iishort-cy.ss01",
 "Iigrave-cy=Iigrave-cy.ss01",
+"iigrave-cy=iigrave-cy.ss01",
 "Em-cy=Em-cy.ss01",
 "En-cy=En-cy.ss01",
 "Er-cy=Er-cy.ss01",
@@ -168246,6 +168942,7 @@ schwa,
 "Io-cy.ss01",
 "Iishort-cy.ss01",
 "Iigrave-cy.ss01",
+"iigrave-cy.ss01",
 "Em-cy.ss01",
 "En-cy.ss01",
 "Er-cy.ss01",
@@ -168532,6 +169229,7 @@ value = (
 "hbrevebelow=hbrevebelow.ss01",
 "hcaron=hcaron.ss01",
 "hcircumflex=hcircumflex.ss01",
+"hcedilla=hcedilla.ss01",
 "hdotbelow=hdotbelow.ss01",
 "i=i.ss01",
 "idotless=idotless.ss01",
@@ -168566,6 +169264,8 @@ value = (
 "lcommaaccent=lcommaaccent.ss01",
 "ldot=ldot.ss01",
 "ldotbelow=ldotbelow.ss01",
+"ldotbelowmacron=ldotbelowmacron.ss01",
+"lcircumflexbelow=lcircumflexbelow.ss01",
 "lmacronbelow=lmacronbelow.ss01",
 "lslash=lslash.ss01",
 "m=m.ss01",
@@ -168643,6 +169343,7 @@ value = (
 "Ii-cy=Ii-cy.ss01",
 "Iishort-cy=Iishort-cy.ss01",
 "Iigrave-cy=Iigrave-cy.ss01",
+"iigrave-cy=iigrave-cy.ss01",
 "Em-cy=Em-cy.ss01",
 "En-cy=En-cy.ss01",
 "Er-cy=Er-cy.ss01",
@@ -168748,6 +169449,7 @@ schwa,
 "Io-cy.ss01",
 "Iishort-cy.ss01",
 "Iigrave-cy.ss01",
+"iigrave-cy.ss01",
 "Em-cy.ss01",
 "En-cy.ss01",
 "Er-cy.ss01",
@@ -169034,6 +169736,7 @@ value = (
 "hbrevebelow=hbrevebelow.ss01",
 "hcaron=hcaron.ss01",
 "hcircumflex=hcircumflex.ss01",
+"hcedilla=hcedilla.ss01",
 "hdotbelow=hdotbelow.ss01",
 "i=i.ss01",
 "idotless=idotless.ss01",
@@ -169068,6 +169771,8 @@ value = (
 "lcommaaccent=lcommaaccent.ss01",
 "ldot=ldot.ss01",
 "ldotbelow=ldotbelow.ss01",
+"ldotbelowmacron=ldotbelowmacron.ss01",
+"lcircumflexbelow=lcircumflexbelow.ss01",
 "lmacronbelow=lmacronbelow.ss01",
 "lslash=lslash.ss01",
 "m=m.ss01",
@@ -169145,6 +169850,7 @@ value = (
 "Ii-cy=Ii-cy.ss01",
 "Iishort-cy=Iishort-cy.ss01",
 "Iigrave-cy=Iigrave-cy.ss01",
+"iigrave-cy=iigrave-cy.ss01",
 "Em-cy=Em-cy.ss01",
 "En-cy=En-cy.ss01",
 "Er-cy=Er-cy.ss01",
@@ -169250,6 +169956,7 @@ schwa,
 "Io-cy.ss01",
 "Iishort-cy.ss01",
 "Iigrave-cy.ss01",
+"iigrave-cy.ss01",
 "Em-cy.ss01",
 "En-cy.ss01",
 "Er-cy.ss01",
@@ -169536,6 +170243,7 @@ value = (
 "hbrevebelow=hbrevebelow.ss01",
 "hcaron=hcaron.ss01",
 "hcircumflex=hcircumflex.ss01",
+"hcedilla=hcedilla.ss01",
 "hdotbelow=hdotbelow.ss01",
 "i=i.ss01",
 "idotless=idotless.ss01",
@@ -169570,6 +170278,8 @@ value = (
 "lcommaaccent=lcommaaccent.ss01",
 "ldot=ldot.ss01",
 "ldotbelow=ldotbelow.ss01",
+"ldotbelowmacron=ldotbelowmacron.ss01",
+"lcircumflexbelow=lcircumflexbelow.ss01",
 "lmacronbelow=lmacronbelow.ss01",
 "lslash=lslash.ss01",
 "m=m.ss01",
@@ -169647,6 +170357,7 @@ value = (
 "Ii-cy=Ii-cy.ss01",
 "Iishort-cy=Iishort-cy.ss01",
 "Iigrave-cy=Iigrave-cy.ss01",
+"iigrave-cy=iigrave-cy.ss01",
 "Em-cy=Em-cy.ss01",
 "En-cy=En-cy.ss01",
 "Er-cy=Er-cy.ss01",
@@ -169754,6 +170465,7 @@ schwa,
 "Io-cy.ss01",
 "Iishort-cy.ss01",
 "Iigrave-cy.ss01",
+"iigrave-cy.ss01",
 "Em-cy.ss01",
 "En-cy.ss01",
 "Er-cy.ss01",
@@ -170040,6 +170752,7 @@ value = (
 "hbrevebelow=hbrevebelow.ss01",
 "hcaron=hcaron.ss01",
 "hcircumflex=hcircumflex.ss01",
+"hcedilla=hcedilla.ss01",
 "hdotbelow=hdotbelow.ss01",
 "i=i.ss01",
 "idotless=idotless.ss01",
@@ -170074,6 +170787,8 @@ value = (
 "lcommaaccent=lcommaaccent.ss01",
 "ldot=ldot.ss01",
 "ldotbelow=ldotbelow.ss01",
+"ldotbelowmacron=ldotbelowmacron.ss01",
+"lcircumflexbelow=lcircumflexbelow.ss01",
 "lmacronbelow=lmacronbelow.ss01",
 "lslash=lslash.ss01",
 "m=m.ss01",
@@ -170151,6 +170866,7 @@ value = (
 "Ii-cy=Ii-cy.ss01",
 "Iishort-cy=Iishort-cy.ss01",
 "Iigrave-cy=Iigrave-cy.ss01",
+"iigrave-cy=iigrave-cy.ss01",
 "Em-cy=Em-cy.ss01",
 "En-cy=En-cy.ss01",
 "Er-cy=Er-cy.ss01",
@@ -170256,6 +170972,7 @@ schwa,
 "Io-cy.ss01",
 "Iishort-cy.ss01",
 "Iigrave-cy.ss01",
+"iigrave-cy.ss01",
 "Em-cy.ss01",
 "En-cy.ss01",
 "Er-cy.ss01",
@@ -170542,6 +171259,7 @@ value = (
 "hbrevebelow=hbrevebelow.ss01",
 "hcaron=hcaron.ss01",
 "hcircumflex=hcircumflex.ss01",
+"hcedilla=hcedilla.ss01",
 "hdotbelow=hdotbelow.ss01",
 "i=i.ss01",
 "idotless=idotless.ss01",
@@ -170576,6 +171294,8 @@ value = (
 "lcommaaccent=lcommaaccent.ss01",
 "ldot=ldot.ss01",
 "ldotbelow=ldotbelow.ss01",
+"ldotbelowmacron=ldotbelowmacron.ss01",
+"lcircumflexbelow=lcircumflexbelow.ss01",
 "lmacronbelow=lmacronbelow.ss01",
 "lslash=lslash.ss01",
 "m=m.ss01",
@@ -170653,6 +171373,7 @@ value = (
 "Ii-cy=Ii-cy.ss01",
 "Iishort-cy=Iishort-cy.ss01",
 "Iigrave-cy=Iigrave-cy.ss01",
+"iigrave-cy=iigrave-cy.ss01",
 "Em-cy=Em-cy.ss01",
 "En-cy=En-cy.ss01",
 "Er-cy=Er-cy.ss01",
