@@ -294,6 +294,38 @@ def iter_layers(ufos):
             yield ufo, layer
 
 
+# OpenType script tag → Unicode range that shows the font supports the script
+EXTRA_SCRIPTS = {"cyrl": (0x0400, 0x052F), "grek": (0x0370, 0x03FF)}
+
+
+def declare_scripts(ufos, default_layer):
+    """Add the missing 'languagesystem' lines for Cyrillic and Greek.
+
+    The automatic Languagesystems prefix in the sources only names DFLT and
+    latn. At compile time the kerning writer adds cyrl and grek on its own, but
+    with kerning only, so text in those scripts loses accent positioning (mark,
+    mkmk) and capital spacing (cpsp). Declaring the scripts gives them the same
+    features as latn. Returns the tags added."""
+    codes = [u for glyph in default_layer for u in glyph.unicodes]
+    added = []
+    for ufo in ufos:
+        lines = ufo.features.text.split("\n")
+        declared = [i for i, line in enumerate(lines)
+                    if line.strip().startswith("languagesystem ")]
+        if not declared:
+            continue  # no declarations: features already apply to every script
+        added = [
+            tag for tag, (first, last) in EXTRA_SCRIPTS.items()
+            if any(first <= u <= last for u in codes)
+            and not any(lines[i].split()[1] == tag for i in declared)
+        ]
+        lines[declared[-1] + 1:declared[-1] + 1] = [
+            f"languagesystem {tag} dflt;" for tag in added
+        ]
+        ufo.features.text = "\n".join(lines)
+    return added
+
+
 def decompose(layer, glyph, only=None):
     """Decompose all components of `glyph` (or only those whose base is in `only`)."""
     pen = DecomposingRecordingPointPen(
@@ -587,6 +619,11 @@ def build_target(glyphs_path, vf_index, out_dir, default_location):
     default_ufo = designspace.findDefault().font
     default_layer = default_ufo.layers.defaultLayer
 
+    scripts = declare_scripts(ufos, default_layer)
+    if scripts:
+        log.info("  added languagesystem: %s", ", ".join(scripts))
+    elif "languagesystem cyrl" not in default_ufo.features.text:
+        log.warning("  no 'languagesystem' lines added: check Cyrillic accents")
     bake_glyphs_filters(ufos)
     apply_decompose(ufos, tf["decompose"])
     swaps = parse_renames(tf["rename"], default_layer)
