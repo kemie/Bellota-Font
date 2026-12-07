@@ -14,7 +14,7 @@ DisplayStrings = (
 "ы я ъ є",
 "1",
 "74",
-"roroгo",
+"roroЯgыЯгo",
 "/fl.ss01",
 "Б",
 "/El-cy.ss01",
@@ -29,7 +29,9 @@ v,
 "/_desc_cy.lc.curved қ",
 "/_desc_cy.lc.curved қ",
 "/_desc_cy.lc.curved/kadescender-cy.ss01",
-"ЫЯо"
+"ЫЯо",
+"g/g_g.dlig",
+"Њ and Љ don't have the right-side kerning group that Ь/Ya-cy.ss01/yeru-cy.ss01 g"
 );
 axes = (
 {
@@ -40,7 +42,7 @@ tag = wght;
 classes = (
 {
 automatic = 1;
-code = "A A.ss01 A.swsh Aacute Abreve Abreveacute Abrevedotbelow Abrevegrave Abrevehookabove Abrevetilde Acaron Acircumflex Acircumflexacute Acircumflexdotbelow Acircumflexgrave Acircumflexhookabove Acircumflextilde Adblgrave Adieresis Adieresismacron Adotaccent Adotbelow Adotmacron Agrave Ahookabove Ainvertedbreve Amacron Aogonek Aring Aringacute Atilde Atilde.ss01 AE AE.ss01 AE.swsh AEacute AEacute.ss01 AEmacron AEmacron.ss01 B B.ss01 B.swsh Bdotaccent Bdotaccent.ss01 Bdotbelow Bdotbelow.ss01 Bmacronbelow C C.ss01 C.swsh Cacute Cacute.ss01 Ccaron Ccaron.ss01 Ccedilla Ccedilla.ss01 Ccedillaacute Ccedillaacute.ss01 Ccircumflex Ccircumflex.ss01 Cdotaccent Cdotaccent.ss01 D D.ss01 D.swsh DZ DZ.ss01 DZcaron DZcaron.ss01 Dcaron Dcaron.ss01 Dcedilla Dcircumflexbelow Dcroat Dcroat.ss01 Ddotaccent Ddotaccent.ss01 Ddotbelow Ddotbelow.ss01 Dmacronbelow Dz Dz.ss01 Dzcaron Dzcaron.ss01 Eth Eth.ss01 E E.ss01 E.swsh Eacute Eacute.ss01 Ebreve Ebreve.ss01 Ecaron Ecaron.ss01 Ecedilla Ecedilla.ss01 Ecedillabreve Ecircumflex Ecircumflex.ss01 Ecircumflexacute Ecircumflexacute.ss01 Ecircumflexbelow Ecircumflexdotbelow Ecircumflexdotbelow.ss01 Ecircumflexgrave Ecircumflexgrave.ss01 Ecircumflexhookabove Ecircumflexhookabove.ss01 Ecircumflextilde Ecircumflextilde.ss01 Edblgrave Edblgrave.ss01 Edieresis Edieresis.ss01 Edotaccent Edotaccent.ss01 Edotbelow Edotbelow.ss01 Egrave Egrave.ss01 Ehookabove Ehookabove.ss01 Einvertedbreve Einvertedbreve.ss01 Emacron Emacron.ss01 Emacronacute Emacronacute.ss01 Emacrongrave Emacrongrave.ss01 Eogonek Eogonek.ss01 Etilde Etilde.ss01 Schwa F F.ss01 F.swsh Fdotaccent Fdotaccent.ss01 G G.ss01 G.swsh Gacute Gacute.ss01 Gbreve Gbreve.ss01 Gcaron Gcaron.ss01 Gcircumflex Gcircumflex.ss01 Gcommaaccent Gcommaaccent.ss01 Gdotaccent Gdotaccent.ss01 Gmacron Gmacron.ss01 H H.ss01 H.swsh Hbar Hbar.ss01 Hbrevebelow Hbrevebelow.ss01 Hcaron Hcaron.ss01 Hcedilla Hcircumflex Hcircumflex.ss01 Hdieresis Hdieresis.ss01 Hdotaccent Hdotbelow Hdotbelow.ss01 I I.swsh IJ IJ.ss01 Iacute Ibreve Icaron Icircumflex Idblgrave Idieresis Idieresisacute Idotaccent Idotbelow Igrave Ihookabove Iinvertedbreve Imacron Iogonek Istroke Itilde J J.ss01 J.swsh Jacute Jacute.ss01 Jcircumflex Jcircumflex.ss01 K K.ss01 K.swsh Kcaron Kcaron.ss01 Kcommaaccent Kcommaaccent.ss01 Kdotbelow L L.swsh LJ LJ.ss01 Lacute Lcaron Lcircumflexbelow Lcommaaccent Ldot Ldotbelow Ldotbelowmacron Lj Lmacronbelow Lslash M M.ss01 M.swsh Macute Mdotaccent Mdotaccent.ss01 Mdotbelow Mdotbelow.ss01 N N.ss01 N.swsh NJ NJ.ss01 Nacute Nacute.ss01 Ncaron Ncaron.ss01 Ncircumflexbelow Ncommaaccent Ncommaaccent.ss01 Ndotaccent Ndotaccent.ss01 Ndotbelow Ndotbelow.ss01 Ngrave Ngrave.ss01 Nj Nj.ss01 Nmacronbelow Nmacronbelow.ss01 Ntilde Ntilde.ss01 O Oacute Obreve Ocaron Ocircumflex Ocircumflexacute Ocircumflexdotbelow Ocircumflexgrave Ocircumflexhookabove Ocircumflextilde Odblgrave Odieresis Odieresismacron Odotaccent Odotaccentmacron Odotbelow Ograve Ohookabove Ohorn Ohornacute Ohorndotbelow Ohorngrave Ohornhookabove Ohorntilde Ohungarumlaut Oinvertedbreve Omacron Omacronacute Omacrongrave Oogonek Oogonekmacron Oslash Oslashacute Otilde Otildeacute Otildedieresis Otildemacron OE P P.ss01 P.swsh Pacute Pdotaccent Pdotaccent.ss01 Thorn Thorn.ss01 Q Q.swsh R R.ss01 R.swsh Racute Racute.ss01 Rcaron Rcaron.ss01 Rcommaaccent Rcommaaccent.ss01 Rdblgrave Rdblgrave.ss01 Rdotaccent Rdotbelow Rdotbelow.ss01 Rdotbelowmacron Rinvertedbreve Rinvertedbreve.ss01 Rmacronbelow Rmacronbelow.ss01 S S.ss01 S.swsh Sacute Sacute.ss01 Sacutedotaccent Sacutedotaccent.ss01 Scaron Scaron.ss01 Scarondotaccent Scarondotaccent.ss01 Scedilla Scedilla.ss01 Scircumflex Scircumflex.ss01 Scommaaccent Scommaaccent.ss01 Sdotaccent Sdotaccent.ss01 Sdotbelow Sdotbelow.ss01 Sdotbelowdotaccent Sdotbelowdotaccent.ss01 Germandbls Germandbls.swsh T T.ss01 T.swsh Tbar Tbar.ss01 Tcaron Tcaron.ss01 Tcedilla Tcedilla.ss01 Tcommaaccent Tcommaaccent.ss01 Tdotaccent Tdotaccent.ss01 Tdotbelow Tdotbelow.ss01 Tmacronbelow Tmacronbelow.ss01 U U.ss01 U.swsh Uacute Uacute.ss01 Ubreve Ubreve.ss01 Ucaron Ucaron.ss01 Ucircumflex Ucircumflex.ss01 Ucircumflexbelow Udblgrave Udblgrave.ss01 Udieresis Udieresis.ss01 Udieresisacute Udieresisacute.ss01 Udieresisbelow Udieresiscaron Udieresiscaron.ss01 Udieresisgrave Udieresisgrave.ss01 Udieresismacron Udieresismacron.ss01 Udotbelow Udotbelow.ss01 Ugrave Ugrave.ss01 Uhookabove Uhookabove.ss01 Uhorn Uhorn.ss01 Uhornacute Uhornacute.ss01 Uhorndotbelow Uhorndotbelow.ss01 Uhorngrave Uhorngrave.ss01 Uhornhookabove Uhornhookabove.ss01 Uhorntilde Uhorntilde.ss01 Uhungarumlaut Uhungarumlaut.ss01 Uinvertedbreve Uinvertedbreve.ss01 Umacron Umacron.ss01 Umacrondieresis Umacrondieresis.ss01 Uogonek Uogonek.ss01 Uring Uring.ss01 Utilde Utilde.ss01 Utildeacute Utildeacute.ss01 V V.ss01 V.swsh Vdotbelow Vtilde W W.ss01 W.swsh Wacute Wacute.ss01 Wcircumflex Wcircumflex.ss01 Wdieresis Wdieresis.ss01 Wdotaccent Wdotbelow Wgrave Wgrave.ss01 X X.ss01 X.swsh Xdieresis Xdieresis.ss01 Xdotaccent Y Y.ss01 Y.swsh Yacute Yacute.ss01 Ycircumflex Ycircumflex.ss01 Ydieresis Ydieresis.ss01 Ydotaccent Ydotaccent.ss01 Ydotbelow Ydotbelow.ss01 Ygrave Ygrave.ss01 Yhookabove Yhookabove.ss01 Ymacron Ymacron.ss01 Ytilde Ytilde.ss01 Z Z.ss01 Z.swsh Zacute Zacute.ss01 Zcaron Zcaron.ss01 Zcircumflex Zdotaccent Zdotaccent.ss01 Zdotbelow Zdotbelow.ss01 Zmacronbelow Zstroke Saltillo Nhookleft Eng Eng.ss01 Ubar Ubar.ss01 R_A.dlig R_A.dlig.ss01 T_h.dlig T_h.dlig.ss01 A-cy A-cy.ss01 Be-cy Ve-cy Ve-cy.ss01 Ge-cy Gestroke-cy Gje-cy Geupturn-cy De-cy Ie-cy Ie-cy.ss01 Iegrave-cy Iegrave-cy.ss01 Io-cy Io-cy.ss01 Zhe-cy Zhe-cy.ss01 Ze-cy Ii-cy Ii-cy.ss01 Iishort-cy Iishort-cy.ss01 Iigrave-cy Iigrave-cy.ss01 Ka-cy Ka-cy.ss01 Kadescender-cy Kadescender-cy.ss01 Kje-cy El-cy El-cy.ss01 Em-cy Em-cy.ss01 En-cy En-cy.ss01 O-cy Pe-cy Er-cy Er-cy.ss01 Es-cy Es-cy.ss01 Te-cy Te-cy.ss01 U-cy U-cy.ss01 Ushort-cy Ushort-cy.ss01 Ef-cy Ha-cy Ha-cy.ss01 Hadescender-cy Tse-cy Tse-cy.ss01 Che-cy Che-cy.ss01 Sha-cy Sha-cy.ss01 Shcha-cy Shcha-cy.ss01 Dzhe-cy Dzhe-cy.ss01 Softsign-cy Yeru-cy Hardsign-cy Lje-cy Lje-cy.ss01 Nje-cy Dze-cy Dze-cy.ss01 E-cy Ereversed-cy I-cy Yi-cy Je-cy Je-cy.ss01 Tshe-cy Tshe-cy.ss01 Yu-cy Ya-cy Ya-cy.ss01 Dje-cy Dje-cy.ss01 Endescender-cy Endescender-cy.ss01 Chedescender-cy Chedescender-cy.ss01 Shha-cy Abreve-cy Abreve-cy.ss01 Schwa-cy Imacron-cy Imacron-cy.ss01 Umacron-cy Umacron-cy.ss01 Delta Omega";
+code = "A A.ss01 A.swsh Aacute Abreve Abreveacute Abrevedotbelow Abrevegrave Abrevehookabove Abrevetilde Acaron Acircumflex Acircumflexacute Acircumflexdotbelow Acircumflexgrave Acircumflexhookabove Acircumflextilde Adblgrave Adieresis Adieresismacron Adotaccent Adotbelow Adotmacron Agrave Ahookabove Ainvertedbreve Amacron Aogonek Aring Aringacute Atilde Atilde.ss01 AE AE.ss01 AE.swsh AEacute AEacute.ss01 AEmacron AEmacron.ss01 B B.ss01 B.swsh Bdotaccent Bdotaccent.ss01 Bdotbelow Bdotbelow.ss01 Bmacronbelow C C.ss01 C.swsh Cacute Cacute.ss01 Ccaron Ccaron.ss01 Ccedilla Ccedilla.ss01 Ccedillaacute Ccedillaacute.ss01 Ccircumflex Ccircumflex.ss01 Cdotaccent Cdotaccent.ss01 D D.ss01 D.swsh DZ DZ.ss01 DZcaron DZcaron.ss01 Dcaron Dcaron.ss01 Dcedilla Dcircumflexbelow Dcroat Dcroat.ss01 Ddotaccent Ddotaccent.ss01 Ddotbelow Ddotbelow.ss01 Dmacronbelow Dz Dz.ss01 Dzcaron Dzcaron.ss01 Eth Eth.ss01 E E.ss01 E.swsh Eacute Eacute.ss01 Ebreve Ebreve.ss01 Ecaron Ecaron.ss01 Ecedilla Ecedilla.ss01 Ecedillabreve Ecircumflex Ecircumflex.ss01 Ecircumflexacute Ecircumflexacute.ss01 Ecircumflexbelow Ecircumflexdotbelow Ecircumflexdotbelow.ss01 Ecircumflexgrave Ecircumflexgrave.ss01 Ecircumflexhookabove Ecircumflexhookabove.ss01 Ecircumflextilde Ecircumflextilde.ss01 Edblgrave Edblgrave.ss01 Edieresis Edieresis.ss01 Edotaccent Edotaccent.ss01 Edotbelow Edotbelow.ss01 Egrave Egrave.ss01 Ehookabove Ehookabove.ss01 Einvertedbreve Einvertedbreve.ss01 Emacron Emacron.ss01 Emacronacute Emacronacute.ss01 Emacrongrave Emacrongrave.ss01 Eogonek Eogonek.ss01 Etilde Etilde.ss01 Schwa F F.ss01 F.swsh Fdotaccent Fdotaccent.ss01 G G.ss01 G.swsh Gacute Gacute.ss01 Gbreve Gbreve.ss01 Gcaron Gcaron.ss01 Gcircumflex Gcircumflex.ss01 Gcommaaccent Gcommaaccent.ss01 Gdotaccent Gdotaccent.ss01 Gmacron Gmacron.ss01 H H.ss01 H.swsh Hbar Hbar.ss01 Hbrevebelow Hbrevebelow.ss01 Hcaron Hcaron.ss01 Hcedilla Hcircumflex Hcircumflex.ss01 Hdieresis Hdieresis.ss01 Hdotaccent Hdotbelow Hdotbelow.ss01 I I.swsh IJ IJ.ss01 Iacute Ibreve Icaron Icircumflex Idblgrave Idieresis Idieresisacute Idotaccent Idotbelow Igrave Ihookabove Iinvertedbreve Imacron Iogonek Istroke Itilde J J.ss01 J.swsh Jacute Jacute.ss01 Jcircumflex Jcircumflex.ss01 K K.ss01 K.swsh Kcaron Kcaron.ss01 Kcommaaccent Kcommaaccent.ss01 Kdotbelow L L.swsh LJ LJ.ss01 Lacute Lcaron Lcircumflexbelow Lcommaaccent Ldot Ldotbelow Ldotbelowmacron Lj Lmacronbelow Lslash M M.ss01 M.swsh Macute Mdotaccent Mdotaccent.ss01 Mdotbelow Mdotbelow.ss01 N N.ss01 N.swsh NJ NJ.ss01 Nacute Nacute.ss01 Ncaron Ncaron.ss01 Ncircumflexbelow Ncommaaccent Ncommaaccent.ss01 Ndotaccent Ndotaccent.ss01 Ndotbelow Ndotbelow.ss01 Ngrave Ngrave.ss01 Nj Nj.ss01 Nmacronbelow Nmacronbelow.ss01 Ntilde Ntilde.ss01 O Oacute Obreve Ocaron Ocircumflex Ocircumflexacute Ocircumflexdotbelow Ocircumflexgrave Ocircumflexhookabove Ocircumflextilde Odblgrave Odieresis Odieresismacron Odotaccent Odotaccentmacron Odotbelow Ograve Ohookabove Ohorn Ohornacute Ohorndotbelow Ohorngrave Ohornhookabove Ohorntilde Ohungarumlaut Oinvertedbreve Omacron Omacronacute Omacrongrave Oogonek Oogonekmacron Oslash Oslashacute Otilde Otildeacute Otildedieresis Otildemacron OE P P.ss01 P.swsh Pacute Pdotaccent Pdotaccent.ss01 Thorn Thorn.ss01 Q Q.swsh R R.ss01 R.swsh Racute Racute.ss01 Rcaron Rcaron.ss01 Rcommaaccent Rcommaaccent.ss01 Rdblgrave Rdblgrave.ss01 Rdotaccent Rdotbelow Rdotbelow.ss01 Rdotbelowmacron Rinvertedbreve Rinvertedbreve.ss01 Rmacronbelow Rmacronbelow.ss01 S S.ss01 S.swsh Sacute Sacute.ss01 Sacutedotaccent Sacutedotaccent.ss01 Scaron Scaron.ss01 Scarondotaccent Scarondotaccent.ss01 Scedilla Scedilla.ss01 Scircumflex Scircumflex.ss01 Scommaaccent Scommaaccent.ss01 Sdotaccent Sdotaccent.ss01 Sdotbelow Sdotbelow.ss01 Sdotbelowdotaccent Sdotbelowdotaccent.ss01 Germandbls Germandbls.swsh T T.ss01 T.swsh Tbar Tbar.ss01 Tcaron Tcaron.ss01 Tcedilla Tcedilla.ss01 Tcommaaccent Tcommaaccent.ss01 Tdotaccent Tdotaccent.ss01 Tdotbelow Tdotbelow.ss01 Tmacronbelow Tmacronbelow.ss01 U U.ss01 U.swsh Uacute Uacute.ss01 Ubreve Ubreve.ss01 Ucaron Ucaron.ss01 Ucircumflex Ucircumflex.ss01 Ucircumflexbelow Udblgrave Udblgrave.ss01 Udieresis Udieresis.ss01 Udieresisacute Udieresisacute.ss01 Udieresisbelow Udieresiscaron Udieresiscaron.ss01 Udieresisgrave Udieresisgrave.ss01 Udieresismacron Udieresismacron.ss01 Udotbelow Udotbelow.ss01 Ugrave Ugrave.ss01 Uhookabove Uhookabove.ss01 Uhorn Uhorn.ss01 Uhornacute Uhornacute.ss01 Uhorndotbelow Uhorndotbelow.ss01 Uhorngrave Uhorngrave.ss01 Uhornhookabove Uhornhookabove.ss01 Uhorntilde Uhorntilde.ss01 Uhungarumlaut Uhungarumlaut.ss01 Uinvertedbreve Uinvertedbreve.ss01 Umacron Umacron.ss01 Umacrondieresis Umacrondieresis.ss01 Uogonek Uogonek.ss01 Uring Uring.ss01 Utilde Utilde.ss01 Utildeacute Utildeacute.ss01 V V.ss01 V.swsh Vdotbelow Vtilde W W.ss01 W.swsh Wacute Wacute.ss01 Wcircumflex Wcircumflex.ss01 Wdieresis Wdieresis.ss01 Wdotaccent Wdotbelow Wgrave Wgrave.ss01 X X.ss01 X.swsh Xdieresis Xdieresis.ss01 Xdotaccent Y Y.ss01 Y.swsh Yacute Yacute.ss01 Ycircumflex Ycircumflex.ss01 Ydieresis Ydieresis.ss01 Ydotaccent Ydotaccent.ss01 Ydotbelow Ydotbelow.ss01 Ygrave Ygrave.ss01 Yhookabove Yhookabove.ss01 Ymacron Ymacron.ss01 Ytilde Ytilde.ss01 Z Z.ss01 Z.swsh Zacute Zacute.ss01 Zcaron Zcaron.ss01 Zcircumflex Zdotaccent Zdotaccent.ss01 Zdotbelow Zdotbelow.ss01 Zmacronbelow Zstroke Saltillo Nhookleft Eng Eng.ss01 Ubar Ubar.ss01 R_A.dlig R_A.dlig.ss01 T_h.dlig T_h.dlig.ss01 A-cy A-cy.ss01 Be-cy Ve-cy Ve-cy.ss01 Ge-cy Gje-cy Geupturn-cy Gestroke-cy De-cy Ie-cy Ie-cy.ss01 Iegrave-cy Iegrave-cy.ss01 Io-cy Io-cy.ss01 Zhe-cy Zhe-cy.ss01 Ze-cy Ii-cy Ii-cy.ss01 Iishort-cy Iishort-cy.ss01 Iigrave-cy Iigrave-cy.ss01 Ka-cy Ka-cy.ss01 Kje-cy El-cy El-cy.ss01 Em-cy Em-cy.ss01 En-cy En-cy.ss01 O-cy Pe-cy Er-cy Er-cy.ss01 Es-cy Es-cy.ss01 Te-cy Te-cy.ss01 U-cy U-cy.ss01 Ushort-cy Ushort-cy.ss01 Ef-cy Ha-cy Ha-cy.ss01 Tse-cy Tse-cy.ss01 Che-cy Che-cy.ss01 Sha-cy Sha-cy.ss01 Shcha-cy Shcha-cy.ss01 Dzhe-cy Dzhe-cy.ss01 Softsign-cy Yeru-cy Hardsign-cy Lje-cy Lje-cy.ss01 Nje-cy Dze-cy Dze-cy.ss01 E-cy Ereversed-cy I-cy Yi-cy Je-cy Je-cy.ss01 Tshe-cy Tshe-cy.ss01 Yu-cy Ya-cy Ya-cy.ss01 Dje-cy Dje-cy.ss01 Kadescender-cy Kadescender-cy.ss01 Endescender-cy Endescender-cy.ss01 Hadescender-cy Chedescender-cy Chedescender-cy.ss01 Shha-cy Abreve-cy Abreve-cy.ss01 Schwa-cy Imacron-cy Imacron-cy.ss01 Umacron-cy Umacron-cy.ss01 Delta Omega";
 name = Uppercase;
 }
 );
@@ -472,7 +474,6 @@ sub Ngrave by Ngrave.ss01;
 sub Nj by Nj.ss01;
 sub Nmacronbelow by Nmacronbelow.ss01;
 sub Ntilde by Ntilde.ss01;
-sub Eng by Eng.ss01;
 sub P by P.ss01;
 sub Pdotaccent by Pdotaccent.ss01;
 sub Thorn by Thorn.ss01;
@@ -505,7 +506,6 @@ sub Tdotbelow by Tdotbelow.ss01;
 sub Tmacronbelow by Tmacronbelow.ss01;
 sub U by U.ss01;
 sub Uacute by Uacute.ss01;
-sub Ubar by Ubar.ss01;
 sub Ubreve by Ubreve.ss01;
 sub Ucaron by Ucaron.ss01;
 sub Ucircumflex by Ucircumflex.ss01;
@@ -555,6 +555,8 @@ sub Zacute by Zacute.ss01;
 sub Zcaron by Zcaron.ss01;
 sub Zdotaccent by Zdotaccent.ss01;
 sub Zdotbelow by Zdotbelow.ss01;
+sub Eng by Eng.ss01;
+sub Ubar by Ubar.ss01;
 sub R_A.dlig by R_A.dlig.ss01;
 sub T_h.dlig by T_h.dlig.ss01;
 sub a by a.ss01;
@@ -653,7 +655,6 @@ sub idotaccent by idotaccent.ss01;
 sub idotbelow by idotbelow.ss01;
 sub igrave by igrave.ss01;
 sub ihookabove by ihookabove.ss01;
-sub iigrave-cy by iigrave-cy.ss01;
 sub iinvertedbreve by iinvertedbreve.ss01;
 sub imacron by imacron.ss01;
 sub iogonek by iogonek.ss01;
@@ -677,7 +678,6 @@ sub ldot by ldot.ss01;
 sub ldotbelow by ldotbelow.ss01;
 sub ldotbelowmacron by ldotbelowmacron.ss01;
 sub lj by lj.ss01;
-sub lje-cy by lje-cy.ss01;
 sub lmacronbelow by lmacronbelow.ss01;
 sub lslash by lslash.ss01;
 sub m by m.ss01;
@@ -688,8 +688,8 @@ sub nacute by nacute.ss01;
 sub ncaron by ncaron.ss01;
 sub ncommaaccent by ncommaaccent.ss01;
 sub ndotaccent by ndotaccent.ss01;
+sub ndotbelow by ndotbelow.ss01;
 sub ngrave by ngrave.ss01;
-sub nhookleft by nhookleft.ss01;
 sub nj by nj.ss01;
 sub nmacronbelow by nmacronbelow.ss01;
 sub ntilde by ntilde.ss01;
@@ -705,7 +705,6 @@ sub tdotbelow by tdotbelow.ss01;
 sub tmacronbelow by tmacronbelow.ss01;
 sub u by u.ss01;
 sub uacute by uacute.ss01;
-sub ubar by ubar.ss01;
 sub ubreve by ubreve.ss01;
 sub ucaron by ucaron.ss01;
 sub ucircumflex by ucircumflex.ss01;
@@ -747,6 +746,8 @@ sub zacute by zacute.ss01;
 sub zcaron by zcaron.ss01;
 sub zdotaccent by zdotaccent.ss01;
 sub zdotbelow by zdotbelow.ss01;
+sub nhookleft by nhookleft.ss01;
+sub ubar by ubar.ss01;
 sub f_f.dlig by f_f.dlig.ss01;
 sub f_f_i.dlig by f_f_i.dlig.ss01;
 sub f_f_l.dlig by f_f_l.dlig.ss01;
@@ -764,7 +765,6 @@ sub Ii-cy by Ii-cy.ss01;
 sub Iishort-cy by Iishort-cy.ss01;
 sub Iigrave-cy by Iigrave-cy.ss01;
 sub Ka-cy by Ka-cy.ss01;
-sub Kadescender-cy by Kadescender-cy.ss01;
 sub El-cy by El-cy.ss01;
 sub Em-cy by Em-cy.ss01;
 sub En-cy by En-cy.ss01;
@@ -785,6 +785,7 @@ sub Je-cy by Je-cy.ss01;
 sub Tshe-cy by Tshe-cy.ss01;
 sub Ya-cy by Ya-cy.ss01;
 sub Dje-cy by Dje-cy.ss01;
+sub Kadescender-cy by Kadescender-cy.ss01;
 sub Endescender-cy by Endescender-cy.ss01;
 sub Chedescender-cy by Chedescender-cy.ss01;
 sub Abreve-cy by Abreve-cy.ss01;
@@ -798,8 +799,8 @@ sub io-cy by io-cy.ss01;
 sub zhe-cy by zhe-cy.ss01;
 sub ii-cy by ii-cy.ss01;
 sub iishort-cy by iishort-cy.ss01;
+sub iigrave-cy by iigrave-cy.ss01;
 sub ka-cy by ka-cy.ss01;
-sub kadescender-cy by kadescender-cy.ss01;
 sub kje-cy by kje-cy.ss01;
 sub el-cy by el-cy.ss01;
 sub em-cy by em-cy.ss01;
@@ -815,10 +816,12 @@ sub shcha-cy by shcha-cy.ss01;
 sub dzhe-cy by dzhe-cy.ss01;
 sub softsign-cy by softsign-cy.ss01;
 sub yeru-cy by yeru-cy.ss01;
+sub lje-cy by lje-cy.ss01;
 sub i-cy by i-cy.ss01;
 sub yi-cy by yi-cy.ss01;
 sub tshe-cy by tshe-cy.ss01;
 sub ya-cy by ya-cy.ss01;
+sub kadescender-cy by kadescender-cy.ss01;
 sub chedescender-cy by chedescender-cy.ss01;
 sub abreve-cy by abreve-cy.ss01;
 sub imacron-cy by imacron-cy.ss01;
@@ -59867,18 +59870,18 @@ AngleInDegrees = "270";
 };
 }),
 (263,-247,o),
-(221,-204,o),
+(219,-204,o),
 (219,-135,cs),
-(218,-88,o),
-(238,-57,o),
+(219,-88,o),
+(240,-54,o),
 (280,-28,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "55.30485";
 };
 }),
-(294,-18,o),
-(354,9,o),
-(377,27,c,{
+(306,-11,o),
+(367,18,o),
+(389,37,c,{
 "Letterink-NibData" = {
 AngleInDegrees = "51.07246";
 };
@@ -59958,8 +59961,8 @@ AngleInDegrees = 58.81503;
 };
 }),
 (345,7,o),
-(368,16,o),
-(384,32,c,{
+(365,24,o),
+(381,40,c,{
 "Letterink-NibData" = {
 AngleInDegrees = 47.29061;
 };
@@ -59993,11 +59996,11 @@ width = 579;
 anchors = (
 {
 name = bottom;
-pos = (333,-258);
+pos = (332,-258);
 },
 {
 name = top;
-pos = (301,504);
+pos = (300,504);
 }
 );
 layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
@@ -60005,57 +60008,57 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(428,-274,o),
-(490,-210,o),
-(490,-108,cs),
-(490,482,l,{
+(427,-274,o),
+(489,-210,o),
+(489,-108,cs),
+(489,482,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(467,489,o),
-(441,498,o),
-(418,501,c),
-(418,-101,ls,{
+(466,489,o),
+(440,498,o),
+(417,501,c),
+(417,-101,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = "183.66779";
 };
 }),
-(418,-168,o),
-(385,-209,o),
-(335,-209,cs,{
+(417,-168,o),
+(384,-209,o),
+(334,-209,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
 }),
-(284,-209,o),
-(247,-174,o),
-(246,-123,cs),
-(246,-80,o),
-(267,-43,o),
-(304,-20,cs,{
+(283,-209,o),
+(246,-174,o),
+(245,-123,cs),
+(245,-80,o),
+(266,-43,o),
+(303,-20,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "55.30485";
 };
 }),
-(337,0,o),
-(366,11,o),
-(384,27,c,{
+(336,0,o),
+(367,13,o),
+(385,29,c,{
 "Letterink-NibData" = {
 AngleInDegrees = "51.07246";
 };
 }),
-(275,15,l),
-(211,-25,o),
-(176,-70,o),
-(176,-126,cs,{
+(274,15,l),
+(210,-25,o),
+(175,-70,o),
+(175,-126,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
-(176,-212,o),
-(236,-274,o),
-(333,-275,cs,{
+(175,-212,o),
+(235,-274,o),
+(332,-275,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -60068,7 +60071,7 @@ pos = (566,504);
 ref = bowl;
 }
 );
-width = 562;
+width = 561;
 }
 );
 metricLeft = o;
@@ -60741,11 +60744,11 @@ shapes = (
 ref = g;
 },
 {
-pos = (214,4);
+pos = (213,4);
 ref = acutecomb;
 }
 );
-width = 562;
+width = 561;
 }
 );
 unicode = 501;
@@ -60838,11 +60841,11 @@ shapes = (
 ref = g;
 },
 {
-pos = (110,4);
+pos = (109,4);
 ref = brevecomb;
 }
 );
-width = 562;
+width = 561;
 }
 );
 unicode = 287;
@@ -60935,11 +60938,11 @@ shapes = (
 ref = g;
 },
 {
-pos = (134,4);
+pos = (133,4);
 ref = caroncomb;
 }
 );
-width = 562;
+width = 561;
 }
 );
 unicode = 487;
@@ -61032,11 +61035,11 @@ shapes = (
 ref = g;
 },
 {
-pos = (133,4);
+pos = (132,4);
 ref = circumflexcomb;
 }
 );
-width = 562;
+width = 561;
 }
 );
 unicode = 285;
@@ -61129,11 +61132,11 @@ shapes = (
 ref = g;
 },
 {
-pos = (224,4);
+pos = (223,4);
 ref = commaturnedabovecomb;
 }
 );
-width = 562;
+width = 561;
 }
 );
 unicode = 291;
@@ -61226,11 +61229,11 @@ shapes = (
 ref = g;
 },
 {
-pos = (186,4);
+pos = (185,4);
 ref = dotaccentcomb;
 }
 );
-width = 562;
+width = 561;
 }
 );
 unicode = 289;
@@ -61323,11 +61326,11 @@ shapes = (
 ref = g;
 },
 {
-pos = (75,-2);
+pos = (74,-2);
 ref = macroncomb;
 }
 );
-width = 562;
+width = 561;
 }
 );
 unicode = 7713;
@@ -84947,7 +84950,7 @@ width = 231;
 {
 glyphname = zacute.ss01;
 kernLeft = z;
-kernRight = c;
+kernRight = z;
 layers = (
 {
 layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
@@ -85048,7 +85051,7 @@ width = 296;
 {
 glyphname = zcaron.ss01;
 kernLeft = z;
-kernRight = c;
+kernRight = z;
 layers = (
 {
 layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
@@ -85196,7 +85199,7 @@ width = 83;
 {
 glyphname = zdotaccent.ss01;
 kernLeft = z;
-kernRight = c;
+kernRight = z;
 layers = (
 {
 layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
@@ -85293,7 +85296,7 @@ unicode = 7827;
 {
 glyphname = zdotbelow.ss01;
 kernLeft = z;
-kernRight = c;
+kernRight = z;
 layers = (
 {
 layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
@@ -91053,7 +91056,7 @@ AngleInDegrees = 90;
 },
 {
 angle = 180;
-pos = (534,513);
+pos = (534,514);
 ref = bowl;
 },
 {
@@ -91067,23 +91070,23 @@ width = 1143;
 anchors = (
 {
 name = bottom_1;
-pos = (280,-260);
+pos = (279,-260);
 },
 {
 name = bottom_2;
-pos = (839,-260);
+pos = (838,-260);
 },
 {
 name = caret_1;
-pos = (559,0);
+pos = (558,0);
 },
 {
 name = top_1;
-pos = (280,500);
+pos = (279,500);
 },
 {
 name = top_2;
-pos = (839,500);
+pos = (838,500);
 }
 );
 layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
@@ -91091,66 +91094,66 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(429,-275,o),
-(490,-212,o),
-(490,-106,cs),
-(490,491,l,{
+(428,-275,o),
+(489,-212,o),
+(489,-106,cs),
+(489,484,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(465,497,o),
-(441,503,o),
-(418,506,c),
-(418,-102,ls,{
+(464,493,o),
+(440,503,o),
+(417,506,c),
+(417,-102,ls,{
 "Letterink-NibData" = {
 AngleInDegrees = 183.66779;
 };
 }),
-(418,-172,o),
-(385,-210,o),
-(336,-211,cs,{
+(417,-172,o),
+(384,-210,o),
+(335,-211,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
 };
 }),
-(283,-210,o),
-(246,-172,o),
-(246,-123,cs),
-(246,-75,o),
-(284,-33,o),
-(329,-5,cs,{
+(282,-210,o),
+(245,-172,o),
+(245,-123,cs),
+(245,-75,o),
+(283,-33,o),
+(328,-5,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 55.30485;
 };
 }),
-(377,27,o),
-(452,52,o),
-(517,88,cs),
-(588,128,o),
-(650,183,o),
-(651,268,c,{
+(376,27,o),
+(451,52,o),
+(516,88,cs),
+(587,128,o),
+(649,183,o),
+(650,268,c,{
 "Letterink-NibData" = {
 AngleInDegrees = 51.07246;
 };
 }),
-(606,283,l),
-(600,210,o),
-(553,179,o),
-(495,141,cs),
-(449,111,o),
-(395,86,o),
-(352,65,cs),
-(245,13,o),
-(177,-47,o),
-(177,-131,cs,{
+(605,283,l),
+(599,210,o),
+(552,179,o),
+(494,141,cs),
+(448,111,o),
+(394,86,o),
+(351,65,cs),
+(244,13,o),
+(176,-47,o),
+(176,-131,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 180;
 };
 }),
-(177,-207,o),
-(233,-275,o),
-(333,-275,cs,{
+(176,-207,o),
+(232,-275,o),
+(332,-275,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -91163,11 +91166,11 @@ pos = (566,507);
 ref = bowl;
 },
 {
-pos = (556,0);
+pos = (555,0);
 ref = g;
 }
 );
-width = 1118;
+width = 1116;
 }
 );
 metricLeft = g;
@@ -92880,7 +92883,7 @@ metricLeft = t;
 metricRight = t;
 },
 {
-glyphname = t_t.dlig.001;
+glyphname = t_t.dlig.ss01;
 kernLeft = t;
 kernRight = t;
 layers = (
@@ -102328,6 +102331,7 @@ unicode = 1066;
 color = 0;
 glyphname = "Lje-cy";
 kernLeft = A;
+kernRight = Soft;
 layers = (
 {
 layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
@@ -102545,6 +102549,7 @@ unicode = 1033;
 color = 0;
 glyphname = "Lje-cy.ss01";
 kernLeft = A;
+kernRight = Soft;
 layers = (
 {
 layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
@@ -102761,6 +102766,7 @@ metricRight = "Softsign-cy";
 },
 {
 glyphname = "Nje-cy";
+kernRight = Soft;
 layers = (
 {
 anchors = (
@@ -104320,7 +104326,7 @@ layers = (
 anchors = (
 {
 name = bottom;
-pos = (303,-10);
+pos = (303,0);
 },
 {
 name = top;
@@ -104576,11 +104582,11 @@ width = 605;
 anchors = (
 {
 name = bottom;
-pos = (321,11);
+pos = (320,11);
 },
 {
 name = top;
-pos = (321,684);
+pos = (320,684);
 }
 );
 background = {
@@ -104808,7 +104814,7 @@ AngleInDegrees = "90";
 );
 }
 );
-width = 642;
+width = 640;
 },
 {
 anchors = (
@@ -105038,7 +105044,7 @@ AngleInDegrees = "90";
 );
 }
 );
-width = 604;
+width = 603;
 },
 {
 anchors = (
@@ -105792,11 +105798,11 @@ layers = (
 anchors = (
 {
 name = bottom;
-pos = (0,-16);
+pos = (309,0);
 },
 {
 name = top;
-pos = (0,684);
+pos = (317,684);
 }
 );
 layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
@@ -105813,7 +105819,7 @@ width = 572;
 anchors = (
 {
 name = bottom;
-pos = (387,11);
+pos = (317,0);
 },
 {
 name = top;
@@ -105834,11 +105840,11 @@ width = 624;
 anchors = (
 {
 name = bottom;
-pos = (235,3);
+pos = (309,0);
 },
 {
 name = top;
-pos = (239,684);
+pos = (320,684);
 }
 );
 layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
@@ -119137,7 +119143,7 @@ layers = (
 anchors = (
 {
 name = top;
-pos = (0,500);
+pos = (333,500);
 }
 );
 layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
@@ -119156,7 +119162,7 @@ width = 666;
 anchors = (
 {
 name = top;
-pos = (357,500);
+pos = (396,500);
 }
 );
 layerId = m004;
@@ -119175,7 +119181,7 @@ width = 792;
 anchors = (
 {
 name = top;
-pos = (280,500);
+pos = (357,500);
 }
 );
 layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
@@ -171587,7 +171593,7 @@ value = (
 "f_t.dlig=f_t.dlig.ss01",
 "fi=fi.ss01",
 "fl=fl.ss01",
-"t_t.dlig=t_t.dlig.001",
+"t_t.dlig=t_t.dlig.ss01",
 "el-cy=el-cy.ss01",
 "El-cy=El-cy.ss01",
 "Lje-cy=Lje-cy.ss01",
@@ -171972,7 +171978,7 @@ value = (
 "f_t.dlig=f_t.dlig.ss01",
 "fi=fi.ss01",
 "fl=fl.ss01",
-"t_t.dlig=t_t.dlig.001",
+"t_t.dlig=t_t.dlig.ss01",
 "el-cy=el-cy.ss01",
 "El-cy=El-cy.ss01",
 "Lje-cy=Lje-cy.ss01",
@@ -172157,7 +172163,7 @@ value = (
 "f_t.dlig=f_t.dlig.ss01",
 "fi=fi.ss01",
 "fl=fl.ss01",
-"t_t.dlig=t_t.dlig.001",
+"t_t.dlig=t_t.dlig.ss01",
 "el-cy=el-cy.ss01",
 "El-cy=El-cy.ss01",
 "Lje-cy=Lje-cy.ss01",
@@ -172367,7 +172373,7 @@ value = (
 "f_t.dlig=f_t.dlig.ss01",
 "fi=fi.ss01",
 "fl=fl.ss01",
-"t_t.dlig=t_t.dlig.001",
+"t_t.dlig=t_t.dlig.ss01",
 "el-cy=el-cy.ss01",
 "El-cy=El-cy.ss01",
 "Lje-cy=Lje-cy.ss01",
@@ -172552,7 +172558,7 @@ value = (
 "f_t.dlig=f_t.dlig.ss01",
 "fi=fi.ss01",
 "fl=fl.ss01",
-"t_t.dlig=t_t.dlig.001",
+"t_t.dlig=t_t.dlig.ss01",
 "el-cy=el-cy.ss01",
 "El-cy=El-cy.ss01",
 "Lje-cy=Lje-cy.ss01",
@@ -172736,7 +172742,7 @@ value = (
 "f_t.dlig=f_t.dlig.ss01",
 "fi=fi.ss01",
 "fl=fl.ss01",
-"t_t.dlig=t_t.dlig.001",
+"t_t.dlig=t_t.dlig.ss01",
 "el-cy=el-cy.ss01",
 "El-cy=El-cy.ss01",
 "Lje-cy=Lje-cy.ss01",
@@ -172921,7 +172927,7 @@ value = (
 "f_t.dlig=f_t.dlig.ss01",
 "fi=fi.ss01",
 "fl=fl.ss01",
-"t_t.dlig=t_t.dlig.001",
+"t_t.dlig=t_t.dlig.ss01",
 "el-cy=el-cy.ss01",
 "El-cy=El-cy.ss01",
 "Lje-cy=Lje-cy.ss01",
@@ -173106,7 +173112,7 @@ value = (
 "f_t.dlig=f_t.dlig.ss01",
 "fi=fi.ss01",
 "fl=fl.ss01",
-"t_t.dlig=t_t.dlig.001",
+"t_t.dlig=t_t.dlig.ss01",
 "el-cy=el-cy.ss01",
 "El-cy=El-cy.ss01",
 "Lje-cy=Lje-cy.ss01",
@@ -173292,7 +173298,7 @@ value = (
 "f_t.dlig=f_t.dlig.ss01",
 "fi=fi.ss01",
 "fl=fl.ss01",
-"t_t.dlig=t_t.dlig.001",
+"t_t.dlig=t_t.dlig.ss01",
 "el-cy=el-cy.ss01",
 "El-cy=El-cy.ss01",
 "Lje-cy=Lje-cy.ss01",
@@ -173477,7 +173483,7 @@ value = (
 "f_t.dlig=f_t.dlig.ss01",
 "fi=fi.ss01",
 "fl=fl.ss01",
-"t_t.dlig=t_t.dlig.001",
+"t_t.dlig=t_t.dlig.ss01",
 "el-cy=el-cy.ss01",
 "El-cy=El-cy.ss01",
 "Lje-cy=Lje-cy.ss01",

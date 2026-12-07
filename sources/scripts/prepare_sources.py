@@ -36,6 +36,7 @@ import fnmatch
 import json
 import logging
 import math
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -324,6 +325,47 @@ def declare_scripts(ufos, default_layer):
         ]
         ufo.features.text = "\n".join(lines)
     return added
+
+
+# Soft-dotted letters that the sources' automatic ccmp misses (it only names i
+# and j), and what each becomes when a top accent follows.
+SOFT_DOTTED = {
+    "i-cy": ["idotless"],
+    "je-cy": ["jdotless"],
+    "iogonek": ["idotless", "ogonekcomb"],
+    "idotbelow": ["idotless", "dotbelowcomb"],
+    "istroke": ["idotless", "strokeshortcomb"],
+}
+
+
+def remove_soft_dots(ufos, default_layer):
+    """Drop the dot of the letters in SOFT_DOTTED before a top accent, as ccmp
+    already does for i and j, using the same list of accents. Returns the
+    letters covered."""
+    rules = {
+        name: parts for name, parts in SOFT_DOTTED.items()
+        if name in default_layer and all(part in default_layer for part in parts)
+    }
+    end = "} ccmp_DFLT_1;"  # the automatic i/j lookup in the sources
+    done = []
+    for ufo in ufos:
+        text = ufo.features.text
+        accents = re.search(r"@CombiningTopAccents = \[([^\]]*)\];", text)
+        if not accents or end not in text:
+            continue
+        lines = [
+            "",
+            "lookup ccmp_softdotted {",
+            f"\t@SoftDottedAccents = [{accents.group(1)}];",
+            "\tlookupflag UseMarkFilteringSet @SoftDottedAccents;",
+            *(f"\tsub {name}' @SoftDottedAccents by {' '.join(parts)};"
+              for name, parts in rules.items()),
+            "} ccmp_softdotted;",
+        ]
+        # right after the i/j lookup, before accents are merged with each other
+        ufo.features.text = text.replace(end, end + "\n".join(["", *lines]), 1)
+        done = list(rules)
+    return done
 
 
 def decompose(layer, glyph, only=None):
@@ -624,6 +666,11 @@ def build_target(glyphs_path, vf_index, out_dir, default_location):
         log.info("  added languagesystem: %s", ", ".join(scripts))
     elif "languagesystem cyrl" not in default_ufo.features.text:
         log.warning("  no 'languagesystem' lines added: check Cyrillic accents")
+    dotless = remove_soft_dots(ufos, default_layer)
+    if dotless:
+        log.info("  dot removed under accents: %s", ", ".join(dotless))
+    else:
+        log.warning("  no dotless rules added: check dots under accents")
     bake_glyphs_filters(ufos)
     apply_decompose(ufos, tf["decompose"])
     swaps = parse_renames(tf["rename"], default_layer)
