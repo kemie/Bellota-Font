@@ -4,6 +4,10 @@ Post-compile step for Bellota / Bellota Text, run by gftools builder on every
 compiled font (variable and static) through `postCompile` in config.yaml,
 before STAT, autohinting and gftools fix.
 
+Static fonts also get a STAT table here (gftools builder only adds one to the
+variable fonts), describing that one style in the same terms as the variable
+fonts: its weight, and Roman or Italic.
+
 Applies the "Remove Glyphs" and "Remove Features" custom parameters of the
 Glyphs variable instances, as collected by prepare_sources.py in
 build/postbuild.json. The fontTools subsetter drops the glyphs and features
@@ -21,7 +25,21 @@ import sys
 from pathlib import Path
 
 from fontTools import subset
+from fontTools.otlLib.builder import buildStatTable
 from fontTools.ttLib import TTFont
+
+ELIDABLE = 0x2
+WEIGHT_NAMES = {
+    100: "Thin",
+    200: "ExtraLight",
+    300: "Light",
+    400: "Regular",
+    500: "Medium",
+    600: "SemiBold",
+    700: "Bold",
+    800: "ExtraBold",
+    900: "Black",
+}
 
 
 def family_and_italic(font):
@@ -30,6 +48,25 @@ def family_and_italic(font):
     style = name.getDebugName(17) or name.getDebugName(2) or ""
     italic = bool(font["OS/2"].fsSelection & 1) or "Italic" in style.split()
     return family, italic
+
+
+def add_static_stat(font, italic):
+    weight_class = font["OS/2"].usWeightClass
+    if weight_class not in WEIGHT_NAMES:
+        sys.exit(f"postcompile: no STAT name for weight {weight_class}")
+    weight = {"value": weight_class, "name": WEIGHT_NAMES[weight_class]}
+    if weight_class == 400:
+        weight.update(flags=ELIDABLE, linkedValue=700)
+    if italic:
+        slant = {"value": 1, "name": "Italic"}
+    else:
+        slant = {"value": 0, "name": "Roman", "flags": ELIDABLE, "linkedValue": 1}
+    axes = [
+        {"tag": "wght", "name": "Weight", "values": [weight]},
+        {"tag": "ital", "name": "Italic", "values": [slant]},
+    ]
+    fallback = "Italic" if italic else "Regular"
+    buildStatTable(font, axes, elidedFallbackName=fallback, macNames=False)
 
 
 def layout_features(font):
@@ -94,6 +131,8 @@ def main(argv=None):
     subsetter.populate(glyphs=keep, unicodes=unicodes)
     subsetter.subset(font)
     font["name"].removeUnusedNames(font)  # orphaned ssXX UI names
+    if "fvar" not in font:
+        add_static_stat(font, italic)
     font.save(args.output)
 
     print(

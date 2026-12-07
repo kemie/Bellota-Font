@@ -31,7 +31,13 @@ v,
 "/_desc_cy.lc.curved/kadescender-cy.ss01",
 "ЫЯо",
 "g/g_g.dlig",
-"Њ and Љ don't have the right-side kerning group that Ь/Ya-cy.ss01/yeru-cy.ss01 g"
+"Њ and Љ don't have the right-side kerning group that Ь/Ya-cy.ss01/yeru-cy.ss01 g",
+"/f_f_l.dlig.ss01",
+"/stem_lc_short",
+"/_smallW",
+"/_smallN",
+"/_smallK",
+"/_smallF"
 );
 axes = (
 {
@@ -88557,10 +88563,10 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(938,2,l),
+(938,0,l),
 (938,707,l),
 (773,707,l),
-(773,2,l,{
+(773,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -165797,7 +165803,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(142,-1,l),
+(142,0,l),
 (142,296,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
@@ -165826,7 +165832,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(72,-1,l,{
+(72,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -166070,7 +166076,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(114,1,l,{
+(114,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 359.91599;
 };
@@ -166085,7 +166091,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(76,1,l,{
+(76,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -166437,17 +166443,17 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(606,-5,l,{
+(606,-10,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
-(606,641,l,{
+(606,643,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(451,641,l),
+(451,643,l),
 (451,342,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 355.66769;
@@ -166496,7 +166502,7 @@ AngleInDegrees = 140.24946;
 };
 }),
 (457,49,l),
-(507,-5,l,{
+(507,-10,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "270";
 };
@@ -166574,12 +166580,12 @@ AngleInDegrees = "270";
 AngleInDegrees = "180";
 };
 }),
-(72,-1,l,{
+(72,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
 }),
-(142,-1,l,{
+(142,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 359.58179;
 };
@@ -166738,7 +166744,7 @@ width = 501;
 anchors = (
 {
 name = bottom;
-pos = (155,0);
+pos = (133,0);
 },
 {
 name = center;
@@ -166817,7 +166823,7 @@ AngleInDegrees = "90";
 {
 closed = 1;
 nodes = (
-(211,-1,l),
+(211,0,l),
 (211,506,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
@@ -166828,7 +166834,7 @@ AngleInDegrees = "90";
 AngleInDegrees = "180";
 };
 }),
-(56,-1,l,{
+(56,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -166928,7 +166934,7 @@ AngleInDegrees = 90;
 {
 closed = 1;
 nodes = (
-(142,-1,l),
+(142,0,l),
 (142,631,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
@@ -166939,7 +166945,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(72,-1,l,{
+(72,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -167445,7 +167451,7 @@ AngleInDegrees = 90;
 {
 closed = 1;
 nodes = (
-(142,-1,l),
+(142,0,l),
 (142,627,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 270;
@@ -167456,7 +167462,7 @@ AngleInDegrees = 270;
 AngleInDegrees = 180;
 };
 }),
-(72,-1,l,{
+(72,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -167804,7 +167810,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(312,1,l,{
+(312,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "17.98951";
 };
@@ -167816,12 +167822,12 @@ AngleInDegrees = "161.9268";
 };
 }),
 (509,553,l),
-(688,1,l,{
+(688,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(734,1,l,{
+(734,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "17.95687";
 };
@@ -167886,7 +167892,7 @@ AngleInDegrees = "251.99584";
 AngleInDegrees = "162.03536";
 };
 }),
-(265,1,l,{
+(265,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -168056,7 +168062,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(320,-1,l,{
+(320,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "17.98951";
 };
@@ -168068,12 +168074,12 @@ AngleInDegrees = "161.9268";
 };
 }),
 (497,493,l),
-(653,-1,l,{
+(653,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(724,-1,l,{
+(724,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "17.95687";
 };
@@ -168138,7 +168144,7 @@ AngleInDegrees = "251.99584";
 AngleInDegrees = "162.03536";
 };
 }),
-(249,-1,l,{
+(249,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
@@ -171365,7 +171371,7 @@ AngleInDegrees = 36.70286;
 };
 }),
 (61,337,l),
-(60,0,l,{
+(61,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
@@ -171395,7 +171401,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(150,-1,l),
+(150,0,l),
 (150,362,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 36.63412;
@@ -171406,7 +171412,7 @@ AngleInDegrees = 36.63412;
 AngleInDegrees = 180;
 };
 }),
-(78,-1,l,{
+(78,0,l,{
 "Letterink-NibData" = {
 AngleInDegrees = 90;
 };
