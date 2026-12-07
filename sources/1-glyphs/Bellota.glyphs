@@ -1,44 +1,6 @@
 {
 .appVersion = "3536";
 .formatVersion = 3;
-DisplayStrings = (
-"/Ka-cy.ss01",
-"/Lje-cy.ss01",
-"/em-cy.ss01",
-"П",
-"Ф",
-"Щ",
-"Ъ",
-"Ю",
-"ю",
-"ы я ъ є",
-"1",
-"74",
-"roroЯgыЯгo",
-"/fl.ss01",
-"Б",
-"/El-cy.ss01",
-"₽",
-"∆",
-"◊",
-v,
-"/y.ss01",
-"/W.swsh",
-"Ṿ/W.swsh",
-"/_desc_cy.curved/_desc_cy.curved Қ/Ka-cy.ss01/_desc_cy.curved/Kadescender-cy.ss01 Ҳқ/kadescender-cy.ss01 ҳ",
-"/_desc_cy.lc.curved қ",
-"/_desc_cy.lc.curved қ",
-"/_desc_cy.lc.curved/kadescender-cy.ss01",
-"ЫЯо",
-"g/g_g.dlig",
-"Њ and Љ don't have the right-side kerning group that Ь/Ya-cy.ss01/yeru-cy.ss01 g",
-"/f_f_l.dlig.ss01",
-"/stem_lc_short",
-"/_smallW",
-"/_smallN",
-"/_smallK",
-"/_smallF"
-);
 axes = (
 {
 name = Weight;
@@ -34029,7 +33991,7 @@ AngleInDegrees = "216.58765";
 AngleInDegrees = "216.58765";
 };
 }),
-(302,459,l,{
+(302,454,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "180";
 };
@@ -34039,14 +34001,14 @@ AngleInDegrees = "180";
 AngleInDegrees = "90";
 };
 }),
-(295,338,o),
-(301,339,o),
-(302,339,cs,{
+(306,338,o),
+(310,338,o),
+(311,338,cs,{
 "Letterink-NibData" = {
 AngleInDegrees = "90";
 };
 }),
-(383,339,o),
+(392,338,o),
 (472,326,o),
 (472,252,cs,{
 "Letterink-NibData" = {
@@ -142696,7 +142658,7 @@ ref = _smallS;
 scale = (-1,1);
 },
 {
-pos = (12,1);
+pos = (13,4);
 ref = doublelines;
 }
 );
@@ -142711,7 +142673,7 @@ ref = _smallS;
 scale = (-1,1);
 },
 {
-pos = (144,9);
+pos = (146,9);
 ref = doublelines;
 }
 );
@@ -142728,7 +142690,7 @@ ref = _smallS;
 scale = (-1,1);
 },
 {
-pos = (25,1);
+pos = (24,1);
 ref = doublelines;
 }
 );
@@ -142825,7 +142787,7 @@ shapes = (
 ref = _libra;
 },
 {
-pos = (-57,-21);
+pos = (-57,-18);
 ref = doublelines;
 scale = (0.7225,1);
 }
@@ -142839,7 +142801,7 @@ shapes = (
 ref = _libra;
 },
 {
-pos = (59,-23);
+pos = (60,-23);
 ref = doublelines;
 scale = (0.75,1);
 }
@@ -142853,7 +142815,7 @@ shapes = (
 ref = _libra;
 },
 {
-pos = (-30,-21);
+pos = (-31,-21);
 ref = doublelines;
 scale = (0.7225,1);
 }
@@ -143277,7 +143239,7 @@ shapes = (
 ref = _smallN;
 },
 {
-pos = (-69,1);
+pos = (-57,-11);
 ref = doublelines;
 scale = (1.3841,1);
 }
@@ -143297,7 +143259,7 @@ shapes = (
 ref = _smallN;
 },
 {
-pos = (134,9);
+pos = (123,-6);
 ref = doublelines;
 scale = (1.15,1);
 }
@@ -143317,7 +143279,7 @@ shapes = (
 ref = _smallN;
 },
 {
-pos = (-39,1);
+pos = (-28,-14);
 ref = doublelines;
 scale = (1.3841,1);
 }
@@ -143436,7 +143398,7 @@ shapes = (
 ref = _smallP;
 },
 {
-pos = (-13,102);
+pos = (-12,105);
 ref = doublelines;
 }
 );
@@ -143455,7 +143417,7 @@ shapes = (
 ref = _smallP;
 },
 {
-pos = (90,79);
+pos = (92,79);
 ref = doublelines;
 }
 );
@@ -143474,7 +143436,7 @@ shapes = (
 ref = _smallP;
 },
 {
-pos = (13,89);
+pos = (12,89);
 ref = doublelines;
 }
 );
@@ -144552,7 +144514,7 @@ shapes = (
 ref = _smallW;
 },
 {
-pos = (-39,1);
+pos = (-30,-8);
 ref = doublelines;
 scale = (1.9157,1);
 }
@@ -144582,7 +144544,7 @@ shapes = (
 ref = _smallW;
 },
 {
-pos = (165,9);
+pos = (174,6);
 ref = doublelines;
 scale = (1.6,1);
 }
@@ -144612,7 +144574,7 @@ shapes = (
 ref = _smallW;
 },
 {
-pos = (12,1);
+pos = (9,-5);
 ref = doublelines;
 scale = (1.85,1);
 }
@@ -144643,7 +144605,7 @@ shapes = (
 ref = _smallY;
 },
 {
-pos = (71,-119);
+pos = (72,-116);
 ref = doublelines;
 scale = (0.7158,1);
 }
@@ -144657,7 +144619,7 @@ shapes = (
 ref = _smallY;
 },
 {
-pos = (148,-81);
+pos = (149,-81);
 ref = doublelines;
 scale = (0.7158,1);
 }
@@ -144671,7 +144633,7 @@ shapes = (
 ref = _smallY;
 },
 {
-pos = (96,-109);
+pos = (95,-109);
 ref = doublelines;
 scale = (0.7158,1);
 }
@@ -166339,7 +166301,7 @@ pos = (328,0);
 },
 {
 name = center;
-pos = (313,333);
+pos = (324,318);
 },
 {
 name = eng;
@@ -166438,7 +166400,7 @@ pos = (337,0);
 },
 {
 name = center;
-pos = (344,333);
+pos = (331,318);
 },
 {
 name = eng;
@@ -166538,7 +166500,7 @@ pos = (330,0);
 },
 {
 name = center;
-pos = (315,333);
+pos = (328,318);
 },
 {
 name = eng;
@@ -167802,7 +167764,7 @@ pos = (490,0);
 },
 {
 name = center;
-pos = (490,333);
+pos = (497,321);
 },
 {
 name = top;
@@ -167927,7 +167889,7 @@ pos = (460,0);
 },
 {
 name = center;
-pos = (458,333);
+pos = (464,330);
 },
 {
 name = top;
@@ -168024,7 +167986,7 @@ AngleInDegrees = "342.7185";
 AngleInDegrees = "252.01267";
 };
 }),
-(61,497,l,{
+(51,497,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "161.56505";
 };
@@ -168054,7 +168016,7 @@ pos = (484,0);
 },
 {
 name = center;
-pos = (486,333);
+pos = (484,327);
 },
 {
 name = top;
@@ -168150,7 +168112,7 @@ AngleInDegrees = "342.13672";
 AngleInDegrees = "251.99584";
 };
 }),
-(70,554,l,{
+(68,554,l,{
 "Letterink-NibData" = {
 AngleInDegrees = "162.03536";
 };
@@ -170871,18 +170833,18 @@ layers = (
 anchors = (
 {
 name = _center;
-pos = (276,332);
+pos = (275,329);
 }
 );
 layerId = "49C16FD3-6177-408B-A733-AEB3898BB77C";
 shapes = (
 {
-pos = (-85,20);
+pos = (-85,15);
 ref = strokeshortcomb;
 scale = (1.6776,1);
 },
 {
-pos = (-85,145);
+pos = (-85,150);
 ref = strokeshortcomb;
 scale = (1.6776,1);
 }
@@ -170893,18 +170855,18 @@ width = 558;
 anchors = (
 {
 name = _center;
-pos = (183,324);
+pos = (181,324);
 }
 );
 layerId = m004;
 shapes = (
 {
-pos = (-232,9);
+pos = (-232,4);
 ref = strokeshortcomb;
 scale = (1.75,0.85);
 },
 {
-pos = (-232,168);
+pos = (-232,173);
 ref = strokeshortcomb;
 scale = (1.75,0.85);
 }
@@ -170915,18 +170877,18 @@ width = 618;
 anchors = (
 {
 name = _center;
-pos = (256,332);
+pos = (257,332);
 }
 );
 layerId = "BDC4F23E-8387-43BA-9F0D-D808B5DC489D";
 shapes = (
 {
-pos = (-121,20);
+pos = (-121,15);
 ref = strokeshortcomb;
 scale = (1.6776,1);
 },
 {
-pos = (-121,145);
+pos = (-121,150);
 ref = strokeshortcomb;
 scale = (1.6776,1);
 }
