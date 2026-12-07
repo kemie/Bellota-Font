@@ -835,6 +835,17 @@ value = "Swash variants";
 tag = ss02;
 },
 {
+code = "sub [ampersand ampersand.swsh] by ampersand.ss03;
+";
+labels = (
+{
+language = dflt;
+value = "Alternate ampersand";
+}
+);
+tag = ss03;
+},
+{
 automatic = 1;
 code = "lookupflag IgnoreMarks;
 sub f i by fi;
@@ -132771,7 +132782,7 @@ width = 53;
 };
 },
 {
-glyphname = ampersand.ss02;
+glyphname = ampersand.ss03;
 kernRight = k;
 layers = (
 {
