@@ -10,7 +10,7 @@ This information should be distributed along with the Bellota fonts and any deri
 Basic Font Information
 ————————————————————————————————
 
-Bellota is an ornamented, low contrast sans-serif with text and swash alernates. It’s just cute enough!
+Bellota is an ornamented, low contrast sans-serif with swash alternates. It’s just cute enough!
 
 Bellota is based on the font "Snippet" by Gesine Todt (www.gesine-todt.de)
 
@@ -21,6 +21,23 @@ To contribute to the project contact Kemie Guaida at hi@letradora.com
 
 Changelog
 ————————————————————————————————
+
+=V 5.006, Dec 2026 (Kemie Guaida)=
++ Added Tajik and Uzbek Cyrillic letters (Ғ ғ Қ қ Ҳ ҳ) and the vertical line below used in Yoruba
++ New Stylistic Set 3: alternate ampersand
++ Looser italic spacing, and spacing and kerning fixes
++ Fixed accent positioning
++ Revised currency signs and cleaned up outlines
+
+=Build update, Nov 2026 (Emma Marichal)=
++ New build process with gftools builder (`build.sh`, `sources/config.yaml`), replacing the TTFs exported from Glyphs.app
++ Bellota Text is now built from the custom parameters of the Glyphs instances (Rename, Decompose and Remove Glyphs, Remove Features), which glyphsLib doesn't support
++ Fonts sorted by family: `fonts/bellota/` and `fonts/bellotatext/` (variable, static TTF, woff2)
++ Italic variable fonts now default to Italic (400) instead of Thin Italic
++ Bellota Text keeps ẞ (U+1E9E), which the Glyphs export dropped
++ Fixed advance widths of Đ, ǅ and ǆ in Bellota Text
++ Fixed the weight of the Bellota Text Thin Italic static and the naming of the ExtraLight Italic statics
++ Static file names now use ExtraLight, SemiBold and ExtraBold
 
 =V 5.05, Jan 2026 (Kemie Guaida)=
 +  Improvements to cyrillic characters

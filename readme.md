@@ -1,25 +1,22 @@
 Bellota & Bellota Text font families
 ==============================
-![Bellota font cover](documentation/images/Bellota_cover.png)
-![Bellota Text font cover](documentation/images/BellotaText_cover.png)
+![Bellota and Bellota Text](documentation/article/cover.png)
 
-Bellota is an ornamented, low contrast sans-serif with swash alternates. It’s just cute enough!
+Bellota is a low-contrast sans serif superfamily that is just cute enough. Its two members share the same bones and play different parts: **Bellota** is the display face, with ornamented letterforms for headlines and branding, and **Bellota Text** is its quieter companion, with simpler shapes for longer reading.
 
+They come in nine weights, from Thin to Black, each with a matching italic, and are available as variable fonts with a weight axis.
 
-It comes in two subfamilies: **Bellota** and **Bellota Text**. Each of these comes in 9 weights (thin, extralight, light, regular, medium, semibold, bold, extrabold, black) with their corresponding italics. Bellota also comes as a variable font. 
+The fonts support a wide range of Latin-script languages, including Vietnamese and Yoruba, and Cyrillic, including Tajik and Uzbek.
 
-Bellota has stylistic alternate sets and ligatures available through opentype features.
+Designed by Kemie Guaida, Bellota is based on [Snippet](https://fonts.google.com/specimen/Snippet) by [Gesine Todt](http://www.gesine-todt.de). *Bellota* is the Spanish word for acorn.
 
-* Stylistic Style1: Text
-* Stylistic Style 2: Swash caps
+## OpenType features
+* Swash capitals (Bellota only): Swash, or Stylistic Set 2
+* Discretionary ligatures
 
-Bellota supports most latin languages and basic cyrillic
-
-Bellota is based on the font "Snippet" by Gesine Todt (www.gesine-todt.de)
-
-
-To contribute to the project contact  Kemie Guaida at [hi@letradora.com](mailto://hi@letradora.com)
-
+![A Bellota headline with a paragraph in Bellota Text](documentation/article/text.png)
+![Nine weights of Bellota and Bellota Text](documentation/article/styles.png)
+![Words set in Latin and Cyrillic](documentation/article/words.png)
 
 # License	  
 The **Bellota Family** is licensed under the [SIL Open Font License Version 1.1](http://scripts.sil.org/OFL). The Open Font License is a free software license, and as such permits the fonts to be used, modified, and distributed freely (so long as the resulting fonts remain under the Open Font License). 
@@ -45,75 +42,19 @@ Bellota Text is defined by the custom parameters of the instances in the Glyphs 
 
 The `.glyphs` files remain the only sources: edit the instance custom parameters in Glyphs.app and run `./build.sh` again. Check the `WARNING` lines of the pre-build step, they point at problems in the sources.
 
-![Bellota font cover](documentation/images/Bellota_waterfall.png)
-![Bellota Text font cover](documentation/images/BellotaText_waterfall.png)
-![Bellota font cover](documentation/images/Bellota_text.png)
-![Bellota Text font cover](documentation/images/BellotaText_text.png)
-![Bellota font cover](documentation/images/Bellota_styles.png)
-![Bellota Text font cover](documentation/images/BellotaText_styles.png)
-![Bellota font cover](documentation/images/Bellota_glyphs.png)
-![Bellota Text font cover](documentation/images/BellotaText_glyphs.png)
-![Bellota font cover](documentation/images/Bellota_basic_charset.png)
-![Bellota Text font cover](documentation/images/BellotaText_basic_charset.png)
-![Bellota font cover](documentation/images/Bellota_words_latin.png)
-![Bellota Text font cover](documentation/images/BellotaText_words_latin.png)
-![Bellota font cover](documentation/images/Bellota_words-cyr.png)
-![Bellota Text font cover](documentation/images/BellotaText_words-cyr.png)
-![Bellota font cover](documentation/images/Bellota_weights.png)
-![Bellota Text font cover](documentation/images/BellotaText_weights.png)
-![Bellota font cover](documentation/images/Bellota_mockup.png)
-![Bellota Text font cover](documentation/images/BellotaText_mockup.png)
 
-# Changelog	
-————————————————————————————————
-## Build update, Nov 2026 (Emma Marichal)
-+ New build process with gftools builder (`build.sh`, `sources/config.yaml`), replacing the TTFs exported from Glyphs.app
-+ Bellota Text is now built from the custom parameters of the Glyphs instances (Rename, Decompose and Remove Glyphs, Remove Features), which glyphsLib doesn't support
-+ Fonts sorted by family: `fonts/bellota/` and `fonts/bellotatext/` (variable, static TTF, woff2)
-+ Italic variable fonts now default to Italic (400) instead of Thin Italic
-+ Bellota Text keeps ẞ (U+1E9E), which the Glyphs export dropped
-+ Fixed advance widths of Đ, ǅ and ǆ in Bellota Text
-+ Fixed the weight of the Bellota Text Thin Italic static and the naming of the ExtraLight Italic statics
-+ Static file names now use ExtraLight, SemiBold and ExtraBold
+# Changelog
+## v5.006, Dec 2026
++ Added Tajik and Uzbek Cyrillic letters (Ғ ғ Қ қ Ҳ ҳ) and the vertical line below used in Yoruba
++ New Stylistic Set 3: alternate ampersand
++ Looser italic spacing, and spacing and kerning fixes
++ Fixed accent positioning
++ Revised currency signs and cleaned up outlines
++ New build process with gftools builder (Emma Marichal)
 
-=V 5.05, Jan 2026 (Kemie Guaida)=
-+  Improvements to cyrillic characters
-
-## V 5.04, Dec 2025
-+ Better spacing
-+ Changed masters medium-->regular
-+ Fixed some outline errors
-
-## v5.0, Sept 2024
-+ Expanded weights: thin to black
-+ Variable font support
-+ Better spacing and kerning
-+ Better consistency on character outlines
-+ Expanded character set 
-
-## v4.1, Jan 2020
-+ Bumped to Google Fonts specs 
-
-## v4.0, Oct  2019 
-+ Basic Cyrillic support
-+ Better Vietnamese diacritics
-+ Wider character coverage
-+ Better spacing and kerning
-+ Better consistency on character outlines
-+ Added Swash characters
-+ Changed Stylistic Set 2 to 1
-
-## v3.0, May 2017
-+ Better spacing and kerning
-+ Fixed some character outlines
-+ Added more characters to Stylistic Set 2
-+ Fixed vertical metrics 
-## v2.5, June 2015
-+ First uploaded to GitHub
-+ Added support for Vietnamese
-+ Minor fixes.
+The full history is in [FONTLOG.TXT](FONTLOG.TXT).
 
 # Questions? Comments?
 The font was made and is maintained by [Kemie Guaida](https://www.letradora.com). 
 
-If you have questions or suggestions, you can open an issue here at github, or ping me via instagram [@kemie](https://www.instagram.com/kemieg/)
+To contribute, or if you have questions or suggestions, [open an issue](https://github.com/kemie/Bellota-Font/issues) here on GitHub, email [hi@letradora.com](mailto:hi@letradora.com), or ping me via Instagram [@kemie](https://www.instagram.com/kemieg/)
