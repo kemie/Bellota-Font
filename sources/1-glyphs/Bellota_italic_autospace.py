@@ -9,7 +9,7 @@
 # Number
 *,Number,Decimal Digit,lower,1.2,x,*,
 *,Number,*,*,1.4,three,*,
-*,Number,Decimal Digit,minor,1.4,one.dnom,.dnom,
+*,Number,*,minor,1.2,eight.numr,.numr,
 
 # Punctuation
 *,Punctuation,*,*,0.75,hyphen,*,
