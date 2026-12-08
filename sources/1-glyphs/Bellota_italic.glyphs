@@ -62,9 +62,13 @@ value = {
 {
 name = "Enforce Compatibility Check";
 value = 1;
+},
+{
+name = "Has WWS Names";
+value = 1;
 }
 );
-date = "2026-12-01 16:31:02 +0000";
+date = "2026-12-08 06:25:37 +0000";
 familyName = Bellota;
 featurePrefixes = (
 {
@@ -175961,10 +175965,6 @@ value = "Kemie Guaida";
 {
 key = manufacturerURL;
 value = "https://www.letradora.com";
-},
-{
-key = uniqueID;
-value = "Kemie Guaida:Bellota:2022";
 }
 );
 settings = {
@@ -178111,5 +178111,5 @@ value = 1.2;
 };
 };
 versionMajor = 5;
-versionMinor = 5;
+versionMinor = 6;
 }

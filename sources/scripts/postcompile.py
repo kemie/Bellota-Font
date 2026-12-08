@@ -8,6 +8,9 @@ Static fonts also get a STAT table here (gftools builder only adds one to the
 variable fonts), describing that one style in the same terms as the variable
 fonts: its weight, and Roman or Italic.
 
+Every glyph is marked as possibly containing overlapping shapes, so that all
+rasterizers fill the overlaps correctly.
+
 Applies the "Remove Glyphs" and "Remove Features" custom parameters of the
 Glyphs variable instances, as collected by prepare_sources.py in
 build/postbuild.json. The fontTools subsetter drops the glyphs and features
@@ -27,6 +30,7 @@ from pathlib import Path
 from fontTools import subset
 from fontTools.otlLib.builder import buildStatTable
 from fontTools.ttLib import TTFont
+from fontTools.ttLib.tables._g_l_y_f import OVERLAP_COMPOUND, flagOverlapSimple
 
 ELIDABLE = 0x2
 WEIGHT_NAMES = {
@@ -67,6 +71,16 @@ def add_static_stat(font, italic):
     ]
     fallback = "Italic" if italic else "Regular"
     buildStatTable(font, axes, elidedFallbackName=fallback, macNames=False)
+
+
+def mark_overlaps(font):
+    glyf = font["glyf"]
+    for name in font.getGlyphOrder():
+        glyph = glyf[name]
+        if glyph.isComposite():
+            glyph.components[0].flags |= OVERLAP_COMPOUND
+        elif glyph.numberOfContours > 0:
+            glyph.flags[0] |= flagOverlapSimple
 
 
 def layout_features(font):
@@ -133,6 +147,7 @@ def main(argv=None):
     font["name"].removeUnusedNames(font)  # orphaned ssXX UI names
     if "fvar" not in font:
         add_static_stat(font, italic)
+    mark_overlaps(font)
     font.save(args.output)
 
     print(
